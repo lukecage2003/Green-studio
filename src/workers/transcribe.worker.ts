@@ -46,6 +46,8 @@ async function handle(e: MessageEvent) {
       const gpuDtype = key === "small" ? (f16 ? { encoder_model: "fp16", decoder_model_merged: "q4f16" } : { encoder_model: "fp32", decoder_model_merged: "q4" })
         : { encoder_model: "fp32", decoder_model_merged: "fp32" };
       let used = id;
+      // Autre modèle demandé : l'ancien est libéré d'abord (mémoire GPU/processeur limitée sur téléphone, deux modèles n'y tiennent pas).
+      if (asr) { const old = asr; asr = null; loaded = ""; vp = null; try { await old.dispose?.(); } catch { /* déjà libéré */ } }
       try { asr = webgpu ? await make(id, "webgpu", gpuDtype) : await make(id, "wasm", "q8"); }
       catch (err) {
         if (webgpu) { try { asr = await make(id, "wasm", "q8"); } catch { asr = null; } } // WebGPU présent mais défaillant

@@ -96,9 +96,8 @@ export class IdbBackend implements Backend {
     await this.tx("chunks", "readwrite", (s) => { s.put(data, `${id}:${String(n).padStart(8, "0")}`); });
   }
   async file(id: string) {
-    const keys = await this.tx<IDBValidKey[]>("chunks", "readonly", (s) => s.getAllKeys(IDBKeyRange.bound(id + ":", id + ":\uffff")));
-    const parts: Blob[] = [];
-    for (const k of keys) parts.push(await this.tx<Blob>("chunks", "readonly", (s) => s.get(k)));
+    // Une seule transaction : getAll renvoie les morceaux dans l'ordre des clés (numéros sur 8 chiffres).
+    const parts = await this.tx<Blob[]>("chunks", "readonly", (s) => s.getAll(IDBKeyRange.bound(id + ":", id + ":\uffff")));
     const mime = this.mimes.get(id) ?? (await this.tx<RecMeta | undefined>("meta", "readonly", (s) => s.get(id)))?.mime;
     return new Blob(parts, { type: mime || "video/webm" });
   }

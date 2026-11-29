@@ -1130,9 +1130,17 @@ async function startNative(facing) {
 }
 function stopNativeUi() { nativeOn = false; document.documentElement.classList.remove("native"); }
 const keepAwake = () => navigator.wakeLock?.request("screen").catch(() => {});
+/* Arrière-plan pendant une prise (web) : l'image du canevas se figerait dans la vidéo. On met l'enregistreur en pause et on
+   reprend au retour ; le temps passé en arrière-plan est retiré du chrono (t0r décalé). La prise native continue côté Android. */
+let recPausedAt = 0;
+const recResumeClock = () => { if (recPausedAt) { t0r += performance.now() - recPausedAt; recPausedAt = 0; } };
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible") { if (running) keepAwake(); }
-  else if (rec) toast("L’application est passée en arrière-plan : la vidéo enregistrée s’est figée pendant ce temps.", 8000);
+  if (document.visibilityState === "visible") {
+    if (running) keepAwake();
+    if (rec && !rec.native && rec.state === "paused") { recResumeClock(); try { rec.resume(); } catch {} toast("Prise reprise.", 2500); }
+  } else if (rec && !rec.native && rec.state === "recording") {
+    try { rec.requestData?.(); rec.pause(); recPausedAt = performance.now(); } catch { toast("L’application est passée en arrière-plan : la vidéo enregistrée s’est figée pendant ce temps.", 8000); }
+  }
 });
 /* ---------- Commandes ---------- */
 $("bClose").onclick = () => ($("panel").hidden = true);
@@ -1317,7 +1325,7 @@ async function startRecInner() {
   recTimer = setInterval(() => { const s = ((performance.now() - t0r) / 1000) | 0; $("recChip").textContent = `${String((s / 60) | 0).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`; }, 250);
 }
 function stopRec() { if (pres) { const pd = pres.recStop((performance.now() - t0r) / 1000); try { pd ? localStorage.setItem("gs.pres.pending", JSON.stringify(pd)) : localStorage.removeItem("gs.pres.pending"); } catch {} }
-  window.gsRecEnd = performance.now(); clearInterval(recTimer); if (rec.state !== "inactive") rec.stop(); $("rec").classList.remove("on"); $("recChip").hidden = true; }
+  recResumeClock(); window.gsRecEnd = performance.now(); clearInterval(recTimer); if (rec.state !== "inactive") rec.stop(); $("rec").classList.remove("on"); $("recChip").hidden = true; }
 async function finishRec() {
   const type = recMime.split(";")[0], ext = type === "video/mp4" ? "mp4" : "webm";
   rec = null; let blob;
