@@ -1,4 +1,4 @@
-# Green Studio 3.1 — état réel (beta.29)
+# Green Studio 3.1 — état réel (beta.30)
 
 Décor en direct sans fond vert, téléprompteur, profils, et **montage par le texte**. Tout reste sur le téléphone.
 
@@ -14,7 +14,7 @@ Décor en direct sans fond vert, téléprompteur, profils, et **montage par le t
 - Projet natif : `android/` (Capacitor 8) ; plugin `GalleryPlugin.java` (MediaStore).
 
 ## Tests
-- `npm test` : tests unitaires (Node 22) — 21/21.
+- `npm test` : tests unitaires (Node 22) — 52/52.
 - `npm run test:browser` (avec `npx vite --port 5173` lancé) : tests dans Chromium, caméra simulée.
   - `media.e2e` : vraie vidéo MediaRecorder → extraction audio, export avec coupe (durée exacte), annulation.
   - `live.e2e` (et `LANDSCAPE=1` : caméra limitée au 4:3 paysage) : caméra plein écran ; zone analysée par l'IA limitée au visible ; micro affiché ; changement de décor mesuré (≈ 0–1 ms) ; modèle Précis chargé en arrière-plan ; prompteur qui avance avec la voix et s'arrête au silence.
@@ -45,6 +45,15 @@ Décor en direct sans fond vert, téléprompteur, profils, et **montage par le t
 - **Démarrage rapide** : IA préparée dès l'ouverture de la page, caméra affichée sans attendre l'IA, montage et bibliothèque préchargés.
 - **Micro** : choix mémorisé, puce « 🎙 » en haut (toucher = choisir), micro branché utilisé automatiquement, retour au micro du téléphone s'il est débranché — sans couper l'enregistrement.
 - **Lecture du montage sans pause** : deux lecteurs, l'un déjà calé sur la suite ; vérification image par image (`requestVideoFrameCallback`).
+
+## 3.1.0-beta.30 — fiabilité
+- **Enregistrement** : un 2ᵉ appui pendant le démarrage ne lance plus une 2ᵉ prise jamais arrêtée ; une fin de prise ratée affiche un message et ouvre « Mes prises » (prise récupérable) ; capture du canevas libérée après chaque prise.
+- **Arrière-plan (web)** : la prise se met en pause et reprend au retour (plus de passage figé), chrono corrigé.
+- **Micro** : changements de micro traités un par un (plus de flux micro resté ouvert après un branchement Bluetooth).
+- **Montage** : sauvegardé dans IndexedDB quand le localStorage est plein (avertissement si rien n'a pu être écrit) ; montages des prises « en mémoire » purgés au démarrage.
+- **Service worker** : cache de l'app par version (les anciens fichiers sont supprimés), cache séparé et conservé pour MediaPipe et les modèles, réponses partielles jamais mises en cache.
+- **Transcription** : l'ancien modèle Whisper est libéré avant d'en charger un autre. **IndexedDB** : prise relue en une transaction.
+- **Code** : le script de l'écran de prise est sorti de `index.html` vers `src/main.js` ; `.npmrc` (`npm ci` sans les fichiers CUDA d'onnxruntime-node).
 
 ## 3.1.0-beta.29 — bulles, double appui, silences naturels
 - **Cases et bulles différenciées** : la classe « texte » du détecteur repère bulles de dialogue et cartouches ; une « case » qui est surtout une bulle est écartée (cases en trop sur le banc : 10 → 8, cases trouvées inchangées 13/16). Bulles affichées en pointillés bleus (ouverture d'une planche, correction ✎).

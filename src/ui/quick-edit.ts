@@ -1431,7 +1431,6 @@ export async function openEditor(o: EditorOptions) {
       case "keep": if (sg) { session.restore(sg.range); commit(); } break;
       case "ign": if (sg) { ignored.has(sg.id) ? ignored.delete(sg.id) : ignored.add(sg.id); commit(); } break;
       case "hear": if (sg) playRange(sg.range.start - 1, sg.range.end + 1); break;
-      case "safe": { const r = precise(sugs.filter((s) => !ignored.has(s.id) && !covered(s.range) && s.confidence >= SAFE)); if (r.length) { session.addCuts(r); commit(); toast(`${r.length} coupe(s) appliquée(s). ↶ pour annuler.`, 3000); } break; }
       case "clean": cleanAll(); break;
       case "take": bestTake(); break;
       case "verbPref": { const c = (t as HTMLInputElement).checked; try { localStorage.setItem("gs.verbatim", c ? "1" : "0"); } catch { /* */ } break; }
