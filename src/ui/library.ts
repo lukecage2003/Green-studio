@@ -1,6 +1,7 @@
 /** Bibliothèque « Mes prises » : toutes les prises stockées sur l'appareil, avec vignette, durée, taille, espace utilisé.
  *  Revoir, monter, télécharger, supprimer ; nettoyage en un geste des prises déjà téléchargées. */
 import type { Backend, RecMeta } from "../core/storage.ts";
+import { editDel } from "./editstore.ts";
 
 const CSS = `
 .lib .asm[hidden]{display:none}
@@ -90,7 +91,8 @@ export async function openLibrary(o: LibraryOptions) {
   };
   const del = async (m: RecMeta) => {
     await o.backend.remove(m.id).catch(() => {});
-    try { localStorage.removeItem("gs.qe." + m.id); localStorage.removeItem("gs.th." + m.id); } catch { /* */ }
+    await editDel("gs.qe." + m.id);
+    try { localStorage.removeItem("gs.th." + m.id); } catch { /* */ }
   };
 
   async function render() {

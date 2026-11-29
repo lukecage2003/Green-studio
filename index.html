@@ -452,7 +452,7 @@ let nativeFailed = null; try { nativeFailed = sessionStorage.getItem("gs.nativeF
 if (nativeFailed && ENGINE === "native") ENGINE = "web"; // le moteur natif a échoué pendant cette session : moteur web jusqu'au prochain lancement
 if (NATIVE) document.documentElement.classList.add("app");
 let nativeOn = false, nativeCam = null, St = null;
-if (!NATIVE && "serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("/sw.js").catch(() => {});
+if (!NATIVE && "serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("/sw.js?v=" + encodeURIComponent(APP_VERSION)).catch(() => {});
 /** Enregistre une vidéo : Galerie (app Android) ou téléchargement (navigateur). */
 async function saveBlob(blob, name) {
   if (!NATIVE) { const u = URL.createObjectURL(blob), a = document.createElement("a"); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000); return; }
@@ -1158,7 +1158,10 @@ const MIC_SVG = '<svg class="i" viewBox="0 0 24 24" style="width:16px;height:16p
 let knownMics = new Set();
 const listMics = async () => (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === "audioinput");
 const shortMic = (l) => (!l || /^(default|défaut|built-in|internal)/i.test(l) ? "Micro du téléphone" : l).replace(/\s*\([0-9a-f]{4}:[0-9a-f]{4}\)/i, "").slice(0, 28);
-async function initMic(id = micId) {
+// Appels en file : plusieurs « devicechange » d'affilée (micro Bluetooth) ne laissent pas un flux micro ouvert pour rien.
+let micChain = Promise.resolve();
+function initMic(id = micId) { const p = micChain.then(() => initMicNow(id)); micChain = p.catch(() => {}); return p; }
+async function initMicNow(id) {
   try {
     micStream?.getTracks().forEach((t) => t.stop());
     const get = (dev) => navigator.mediaDevices.getUserMedia({ video: false, audio: { deviceId: dev ? { exact: dev } : undefined, noiseSuppression: $("ns").checked, echoCancellation: false, autoGainControl: false, channelCount: 1 } });
@@ -1242,6 +1245,7 @@ $("rec").onclick = async () => {
   buzz(18);
   if (rec) return stopRec();
   if (cdTimer) return countdown.cancel();
+  if (recStarting) return; // l'enregistreur se prépare : un 2ᵉ appui lancerait une 2ᵉ prise jamais arrêtée
   if ($("cdOn").checked && !(await countdown())) return;
   await startRec(); if (!rec) $("rec").classList.remove("on");
   if (rec && $("cdOn").checked && $("tpShow").checked) { tpRestart(); if (!tpOn) tpToggle(); }
@@ -1306,7 +1310,7 @@ async function startRecInner() {
   rec = r;
   r.ondataavailable = (e) => (writer ? writer.write(e.data, performance.now() - t0r) : e.data.size && chunks.push(e.data));
   r.onerror = (e) => toast("Erreur d’enregistrement : " + (e.error?.message ?? "inconnue"));
-  r.onstop = finishRec;
+  r.onstop = () => { vs.getVideoTracks().forEach((t) => t.stop()); finishRec(); }; // la capture du canevas ne reste pas ouverte (pistes audio partagées : gardées)
   await actx?.resume();
   r.start(1000); t0r = performance.now(); pres?.recStart();
   recPeak = 0; $("rec").classList.add("on"); $("recChip").hidden = false;
@@ -1319,8 +1323,14 @@ async function finishRec() {
   rec = null; let blob;
   if (deferredModel) setModel(deferredModel); // changement de modèle reporté pendant la prise
   let id = null;
-  if (writer) { const meta = await writer.finish(performance.now() - t0r); id = meta.id; blob = await (await backendP).file(meta.id); } // adossé au disque
-  else { blob = new Blob(chunks, { type }); chunks = []; }
+  try {
+    if (writer) { const meta = await writer.finish(performance.now() - t0r); id = meta.id; blob = await (await backendP).file(meta.id); } // adossé au disque
+    else { blob = new Blob(chunks, { type }); chunks = []; }
+  } catch (e) {
+    logEvent("erreur", "fin de prise : " + (e?.message ?? e));
+    toast("La prise n’a pas pu être finalisée" + (id || writer ? " : elle reste récupérable dans « Mes prises »." : "."), 8000);
+    if (writer) library(); return;
+  }
   if (id) refreshLibThumb(blob, id);
   openPreview(blob, id, `${W}×${H} · ${type} · ${(blob.size / 1e6).toFixed(1)} Mo — téléchargez avant de fermer.`);
 }
@@ -1384,6 +1394,7 @@ async function refreshLibThumb(blob, id) {
   } catch { /* miniature facultative */ }
 }
 refreshLibThumb();
+import("/src/ui/editstore.ts").then((m) => m.editPurgeMem()).catch(() => {}); // montages de prises « en mémoire » : inutilisables après un rechargement
 /** Petite vibration de confirmation (déclencheur, objectifs, décors). */
 const buzz = (ms = 8) => { try { navigator.vibrate?.(ms); } catch {} };
 /* ---------- Mes prises ---------- */

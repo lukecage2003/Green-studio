@@ -6,6 +6,7 @@ import { clipsOf, snapSplit, hitAt, trimEdge, wavePeaks } from "../core/derush.t
 import { compose, drawTitle, activeAt, activeMarks, drawMark, sfxFromWords, SFX, type Mark, clipTime, zoomRect, zoomEase, pathDuration, ANIMS, drawSafeZones, drawProgress, drawLabel, setCharColors, type OverlayAnim, type Overlay, type OverlayMode, type Title, type Freeze, type ZoomTarget } from "../core/overlay.ts";
 
 import { mediaPut, mediaGet } from "./mediastore.ts";
+import { editGet, editPut } from "./editstore.ts";
 import { takeReport } from "../core/coach.ts";
 import { applyDictionary, findPhrase, type DictEntry } from "../core/dictionary.ts";
 import { TICS, RHYTHM, type Rhythm, type SnapMode, snapToQuiet, refineCuts, withBounds, tightenWords, dropCrumbs, cleanTranscript, analyze, analyzeAudio, type Suggestion, type IssueType } from "../core/speech-analysis.ts";
@@ -207,7 +208,7 @@ export async function openEditor(o: EditorOptions) {
 
   /* ---------- État ---------- */
   const storeKey = "gs.qe." + o.key;
-  let saved: Saved | null = null; try { saved = JSON.parse(localStorage.getItem(storeKey) || "null"); } catch { /* */ }
+  const saved = await editGet<Saved>(storeKey);
   let duration = saved?.duration ?? 0;
   try { duration = (await probe(o.file)).duration || duration; } catch { /* repli : métadonnées du lecteur */ }
   if (!duration || !isFinite(duration)) { await new Promise((r) => (video.onloadedmetadata = r)); duration = isFinite(video.duration) ? video.duration : 0; }
@@ -264,9 +265,12 @@ export async function openEditor(o: EditorOptions) {
   let worker: Worker | null = null, raf = 0, closed = false, curWord = -1, follow = true;
   const ctl = new AbortController();
 
+  let saveWarned = false;
   const save = () => {
     const s: Saved = { v: 1, marks, freezes, hook, tight, splits, enWords, capLang, duration, words, cuts: session.cuts, ignored: [...ignored], style, norm, q720, voice, zooms, overlays, titles, peaks: pk ? Array.from(pk, (x) => Math.round(x * 255)) : undefined };
-    try { localStorage.setItem(storeKey, JSON.stringify(s)); } catch { /* quota localStorage : on garde en mémoire */ }
+    editPut(storeKey, s).then((ok) => { // localStorage plein : IndexedDB ; sinon on prévient (une fois) au lieu de perdre le montage en silence
+      if (ok) saveWarned = false; else if (!saveWarned) { saveWarned = true; toast("⚠ Montage non sauvegardé : stockage plein. Exportez-le, ou supprimez d’anciennes prises.", 8000); }
+    });
   };
   const covered = (r: Range) => session.cuts.some((c) => c.start <= r.start + 0.02 && c.end >= r.end - 0.02);
   const inCut = (t: number) => session.cuts.find((c) => t >= c.start - EPS && t < c.end - 0.01);
