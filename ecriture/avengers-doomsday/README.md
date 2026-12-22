@@ -8,7 +8,7 @@ Texte de démonstration écrit à titre personnel, sans but commercial. Les pers
 
 | Fichier | Contenu |
 |---|---|
-| `pdf/Avengers-Doomsday-dossier-presentation.pdf` | Le dossier de présentation en 2 pages : accroche, fiche, trois moments forts, résumé et intention d'auteur. C'est le document à montrer en premier. |
+| `pdf/Avengers-Doomsday-dossier-presentation-v2.pdf` | Le dossier de présentation en 3 pages : accroche, fiche, quatre moments forts (dont le visage sous le masque), résumé avec Cassie et les Young Avengers, intention d'auteur et annonce de *Secret Wars*. C'est le document à montrer en premier. La ligne d'auteur de la couverture est à remplir à la main. |
 | `pdf/Avengers-Doomsday-scenario-final-v20.pdf` | Le scénario complet, dans sa dernière version. |
 | `pdf/Avengers-Doomsday-dossier-final-v18.pdf` | Le dossier final de travail : les moments qui marquent, les coupes, le minutage, les personnages, les douze places, la continuité, les changements et les décisions. |
 | `pdf/Avengers-Secret-Wars-scenario-v4-2h50.pdf` | Le scénario complet de *Secret Wars*, v4 : cinq actes et la scène post-générique, 2 h 50 avec titre et générique. T'Challa vient de la même Terre que Reed : le Wakanda y vivait caché, il a étudié à l'étranger avec Reed et Victor ; le dernier soir, il est sorti du Wakanda pour aller aider Reed, et c'est pour ça qu'il est le seul survivant. |
