@@ -1,6 +1,6 @@
 = INT. WATCHTOWER — SALLE DES OPÉRATIONS — PLUS TARD
 Les écrans montrent l'autre Terre. Sur une carte, des dizaines de points rouges : les villes de l'autre côté.
-Reed et LE FAUVE, côte à côte devant la console, comme deux collègues de toujours. Charles les a envoyés, lui et Forge, par un portail d'America. Forge démonte déjà un panneau pour voir ce qu'il y a derrière. Shuri le regarde faire, les bras croisés.
+Reed et LE FAUVE, côte à côte devant la console, comme deux collègues de toujours. Charles les a envoyés, lui et Forge, par un portail d'America. Forge démonte déjà un panneau. Shuri le regarde faire, les bras croisés.
 @Shuri: Ça, c'est le système de climatisation.
 @Forge: Je sais. Il est mal fait.
 @Shuri: (un temps) Il est très mal fait.
@@ -42,7 +42,7 @@ Shang-Chi arrive à côté d'elle. Il pose sa main sur son épaule. Ses anneaux 
 — Steve, dans un immeuble qui s'effondre à moitié. Il porte une vieille dame sur son dos. Il descend un escalier qui n'existe plus à moitié.
 @La vieille dame: Vous êtes qui, jeune homme ?
 @Steve: Personne, madame. Je travaille ici.
-Dans la rue, un bus scolaire flotte au-dessus du trottoir, l'arrière en l'air. Des enfants à l'intérieur. Steve pose la vieille dame. Il court vers le bus. Il ne peut pas l'atteindre. Il est trop haut.
+Dans la rue, un bus scolaire flotte au-dessus du trottoir, des enfants à l'intérieur. Steve pose la vieille dame et court. Le bus est trop haut.
 Steve s'arrête. Il ne peut rien faire.
 Le portail le plus proche se referme. America est tombée à genoux, à un kilomètre de là.
 @Sam: (radio) Steve, on perd les portes. On n'a plus le temps.
@@ -52,7 +52,7 @@ Steve regarde le bus. Les enfants le regardent à travers les vitres.
 = EXT. TERRE DES X-MEN — LA NOUVELLE-ORLÉANS — CONTINU
 Un pont suspendu au-dessus du Mississippi. Des milliers de gens dessus, à pied, des valises, des poussettes, des animaux. Au bout du pont, un portail d'America, petit, qui clignote.
 Le pont gémit. La gravité tire ses câbles vers le ciel. Un des piliers commence à se soulever de son socle.
-GAMBIT est sous le pilier, dans l'eau jusqu'aux genoux. Il plaque les deux mains contre le béton. Le béton se met à rougeoyer, de plus en plus fort, chargé d'énergie. Il ne le fait pas exploser : il le tient. Le pilier se fige.
+GAMBIT est sous le pilier, dans l'eau jusqu'aux genoux. Il plaque les mains contre le béton, qui se met à rougeoyer. Il ne le fait pas exploser : il le tient. Le pilier se fige.
 @Gambit: (entre ses dents) Allez… allez, cher pont… tu as tenu deux cents ans, tu peux tenir dix minutes…
 Sur le pont, Mystique, sous l'apparence d'une policière, fait avancer la foule.
 @Mystique: Ne courez pas. Avancez. Ne regardez pas l'eau.
@@ -112,7 +112,7 @@ Doom ne répond pas. Il éteint l'écran.
 = INT. LA CITADELLE, AU-DELÀ DU TEMPS — CONTINU
 Le trône. Les branches de lumière vertes qui montent tout autour. Beaucoup sont éteintes. Plus qu'avant.
 Loki, assis. Le visage tiré. Devant lui, sans un bruit, une branche se ternit, puis une autre.
-Au pied du trône, Thor, assis sur une marche, son bras de bois posé sur les genoux. Il est là depuis des semaines. Il ne s'est pas rasé. Le bandeau sur son œil. Sur l'écorce, la mousse a commencé à pousser.
+Au pied du trône, Thor, assis sur une marche, son bras de bois sur les genoux. Il est là depuis des semaines. Le bandeau sur son œil. Sur l'écorce, la mousse a commencé à pousser.
 @Loki: Ils ont besoin de toi.
 @Thor: Toi aussi.
 @Loki: Moi, j'ai besoin que tu arrêtes de me regarder comme si j'allais tomber.

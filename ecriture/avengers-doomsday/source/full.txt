@@ -2248,16 +2248,16 @@ Le bras gauche de Bucky se lève tout seul. Le métal veut rejoindre Magneto. Bu
 Bucky
 (les dents serrées)
 Pas… encore… ce bras.
-Il tend le bras vers Joaquin au lieu de résister. Magneto le tire, et Bucky attrape Joaquin au passage par le col. Magneto sent ce qu'il vient de faire. Il ouvre la main. Ils retombent ensemble sur une pile de sacs-poubelle.
+Il tend le bras vers Joaquin au lieu de résister. Magneto le tire, et Bucky attrape Joaquin au passage par le col. Magneto ouvre la main. Ils retombent sur une pile de sacs-poubelle.
 Joaquin
 Merci.
 Bucky
 Remercie le vieux. Il a lâché.
 Magneto regarde Bucky. Quelque chose comme du respect.
 — Un bruit énorme. Tout le monde lève la tête.
-Un camion-citerne s'est soulevé du sol, poussé par la gravité qui hésite. Il tourne lentement sur lui-même au-dessus de la foule qui fuit vers le portail d'America. La citerne se fissure. De l'essence coule en pluie.
+Un camion-citerne s'est soulevé du sol. Il tourne lentement au-dessus de la foule qui fuit vers le portail d'America. La citerne se fissure. De l'essence coule en pluie.
 Personne ne donne d'ordre.
-Cyclope tire et coupe le câble sous la citerne avant l'étincelle. Sam pousse la citerne vers le haut, loin des gens. Diablo apparaît au milieu de la foule, prend deux enfants, disparaît. Bucky retient une voiture qui allait rouler sur une poussette. Gambit charge une carte, hésite, la range.
+Cyclope tire et coupe le câble sous la citerne avant l'étincelle. Sam pousse la citerne vers le haut, loin des gens. Diablo apparaît au milieu de la foule, prend deux enfants, disparaît. Bucky retient une voiture qui allait rouler sur une poussette.
 Pendant dix secondes, deux équipes qui se battaient sauvent les mêmes personnes, côte à côte, sans se regarder.
 La citerne retombe dans l'Hudson, loin, dans une gerbe d'eau.
 Silence.
@@ -2362,7 +2362,7 @@ Steve
 Je vais chercher les gens.
 INT. WATCHTOWER — SALLE DES OPÉRATIONS — PLUS TARD
 Les écrans montrent l'autre Terre. Sur une carte, des dizaines de points rouges : les villes de l'autre côté.
-Reed et LE FAUVE, côte à côte devant la console, comme deux collègues de toujours. Charles les a envoyés, lui et Forge, par un portail d'America. Forge démonte déjà un panneau pour voir ce qu'il y a derrière. Shuri le regarde faire, les bras croisés.
+Reed et LE FAUVE, côte à côte devant la console, comme deux collègues de toujours. Charles les a envoyés, lui et Forge, par un portail d'America. Forge démonte déjà un panneau. Shuri le regarde faire, les bras croisés.
 Shuri
 Ça, c'est le système de climatisation.
 Forge
@@ -2433,7 +2433,7 @@ La vieille dame
 Vous êtes qui, jeune homme ?
 Steve
 Personne, madame. Je travaille ici.
-Dans la rue, un bus scolaire flotte au-dessus du trottoir, l'arrière en l'air. Des enfants à l'intérieur. Steve pose la vieille dame. Il court vers le bus. Il ne peut pas l'atteindre. Il est trop haut.
+Dans la rue, un bus scolaire flotte au-dessus du trottoir, des enfants à l'intérieur. Steve pose la vieille dame et court. Le bus est trop haut.
 Steve s'arrête. Il ne peut rien faire.
 Le portail le plus proche se referme. America est tombée à genoux, à un kilomètre de là.
 Sam
@@ -2448,7 +2448,7 @@ Steve regarde le bus. Les enfants le regardent à travers les vitres.
 EXT. TERRE DES X-MEN — LA NOUVELLE-ORLÉANS — CONTINU
 Un pont suspendu au-dessus du Mississippi. Des milliers de gens dessus, à pied, des valises, des poussettes, des animaux. Au bout du pont, un portail d'America, petit, qui clignote.
 Le pont gémit. La gravité tire ses câbles vers le ciel. Un des piliers commence à se soulever de son socle.
-GAMBIT est sous le pilier, dans l'eau jusqu'aux genoux. Il plaque les deux mains contre le béton. Le béton se met à rougeoyer, de plus en plus fort, chargé d'énergie. Il ne le fait pas exploser : il le tient. Le pilier se fige.
+GAMBIT est sous le pilier, dans l'eau jusqu'aux genoux. Il plaque les mains contre le béton, qui se met à rougeoyer. Il ne le fait pas exploser : il le tient. Le pilier se fige.
 Gambit
 (entre ses dents)
 Allez… allez, cher pont… tu as tenu deux cents ans, tu peux tenir dix minutes…
@@ -2537,7 +2537,7 @@ Doom ne répond pas. Il éteint l'écran.
 INT. LA CITADELLE, AU-DELÀ DU TEMPS — CONTINU
 Le trône. Les branches de lumière vertes qui montent tout autour. Beaucoup sont éteintes. Plus qu'avant.
 Loki, assis. Le visage tiré. Devant lui, sans un bruit, une branche se ternit, puis une autre.
-Au pied du trône, Thor, assis sur une marche, son bras de bois posé sur les genoux. Il est là depuis des semaines. Il ne s'est pas rasé. Le bandeau sur son œil. Sur l'écorce, la mousse a commencé à pousser.
+Au pied du trône, Thor, assis sur une marche, son bras de bois sur les genoux. Il est là depuis des semaines. Le bandeau sur son œil. Sur l'écorce, la mousse a commencé à pousser.
 Loki
 Ils ont besoin de toi.
 Thor
@@ -3302,11 +3302,15 @@ Doom
 Non.
 Il ramasse la moitié du masque. Il la regarde, elle, pas eux.
 Doom
-Mon visage, je l'ai laissé dans un laboratoire, à vingt ans. Celui-là, je l'ai pris chez vous. Le seul homme du multivers qui ait claqué des doigts contre la fin de tout.
-Steve
-Il en est mort.
+Chaque monde a un homme qui le tient debout. Quand il tombe, son monde commence à mourir. Le vôtre a commencé le jour où il a claqué des doigts.
 Doom
-Je voulais son visage. Pas sa fin.
+Ceux qui comptent les mondes ne regardent pas les visages. Ils cherchent ce qui tient. (un temps) Alors j'ai pris ce qui tenait.
+Steve
+Tu as pris un mort.
+Doom
+Loki t'a caché sous un fil, Rogers. Moi, sous un visage. Eux ne voient pas la différence.
+Doom
+Le mien, je l'ai laissé dans un laboratoire, à vingt ans. Je voulais le sien. Pas sa fin.
 Il remet le métal en place. Il se referme mal. Une fissure reste, du front au menton.
 Il se redresse.
 Doom
@@ -3553,14 +3557,14 @@ Thor regarde sa main. Puis le marteau noir. Puis, doucement, il se met à rire. 
 Doom se retourne enfin.
 Thor
 Il ne veut pas de moi. (il rit) Tu entends, Victor ? Il ne veut pas de moi !
-Il rit encore. Et dans le bois mort de son bras, quelque chose craque. Pas une fissure : un bourgeon. Une feuille sort de l'écorce grise. Verte. Puis une autre. Le bois reprend sa couleur, de l'épaule jusqu'aux doigts. Les doigts se referment. Au bout, la lame de Stormbreaker se rallume, dans un coup de tonnerre qui fait trembler toute la ville.
+Il rit encore. Et dans le bois mort de son bras, quelque chose craque. Pas une fissure : un bourgeon. Une feuille sort de l'écorce grise. Verte. Le bois reprend sa couleur jusqu'aux doigts, qui se referment. Au bout, la lame de Stormbreaker se rallume, dans un coup de tonnerre qui fait trembler toute la ville.
 Bucky
 (un souffle)
 Il est digne.
 Thor
 (à Doom)
 Tu t'es trompé de marteau.
-À côté de lui, Bob ferme les yeux. La lumière monte en lui : de l'or, éblouissant, la lumière du Sentry, celle qu'il a toujours eu peur de montrer. Et derrière lui, son ombre s'étend : le Néant, immense, qui pour une fois ne lui fait plus peur. Les deux ensemble. Enfin d'accord.
+À côté de lui, Bob ferme les yeux. La lumière monte en lui : de l'or, éblouissant, la lumière du Sentry, celle qu'il a toujours eu peur de montrer. Et derrière lui, son ombre s'étend : le Néant, immense, qui pour une fois ne lui fait plus peur.
 Bob
 On va mourir aujourd'hui.
 Thor
@@ -3727,7 +3731,7 @@ Maintenant.
 Owen ferme les yeux. Autour de lui, sur le toit, un cercle de trois mètres garde ses couleurs. Un petit cercle de couleurs, de béton ordinaire, au milieu d'un monde qui s'efface.
 Doom fait un pas et entre dans le cercle. Strange, Clea, les trois sorcières et Banner y entrent derrière lui, sans un mot. Banner en dernier. Il se retourne une seconde vers Steve, Mjolnir à la main. Puis il baisse les yeux.
 Loin en bas, au fond d'une avenue effondrée, un cratère. Au fond du cratère, une forme grise, fendue comme une statue. Elle respire encore. Autour d'elle, une ombre se referme, comme une main autour d'une bougie.
-Au-dessus du toit, les Beyonders s'arrêtent. Quelque chose dans leur géométrie change. Ils regardent. Peut-être.
+Au-dessus du toit, les Beyonders s'arrêtent. Quelque chose dans leur géométrie change. Ils le regardent, lui. Comme on vérifie un nom sur une liste.
 Doom lève les deux mains vers eux.
 Leur lumière se plie. Elle descend vers lui en spirale, comme de l'eau vers un siphon. Elle passe dans ses gants, ceux que Banner a dessinés, puis dans ses bras, dans le masque fissuré. Le masque se répare.
 Les formes, dans le ciel, pâlissent. Elles deviennent grises. Elles s'immobilisent.
