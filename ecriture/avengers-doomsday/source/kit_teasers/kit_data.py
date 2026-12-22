@@ -60,7 +60,7 @@ CHARS = [
 ]
 
 # Plans : (id, début, durée s, cadrage, action FR, prompt image EN, prompt animation EN, son/répliques FR, texte écran)
-# Les répliques marquées PROPOSITION sont écrites pour le teaser et ne sont pas dans le scénario.
+# Les répliques marquées PROPOSITION ou VALIDÉ sont écrites pour le teaser et ne sont pas dans le scénario.
 DD = {
  'title': "AVENGERS : DOOMSDAY — « Tout meurt »",
  'logline': "« Tout meurt » revient trois fois, dans trois bouches et avec trois sens : Reed le constate, Doom s'en sert pour tout justifier, Steve le lui renvoie comme une menace. Entre les trois, la tension ne retombe jamais. Les actions sont immenses, mais chaque plan coupe avant de montrer la fin.",
@@ -121,15 +121,15 @@ DD = {
    ('D13','',8,'Révélation, plan rapproché','Noir presque complet. Une silhouette se lève lentement. Un éclair accroche d\'abord le métal du masque, puis la capuche verte. On ne le voit jamais en entier.',
     "[DOOM] in near total darkness inside a ruined hall, only the edge of his riveted iron mask and green hood caught by a cold rim light, rain falling through a broken roof",
     "he slowly rises from a stone seat into the light, the mask emerges from the darkness, one lightning flash",
-    "PROPOSITION — Doom (lent, jamais fort) : « Tu me l'as appris, Reed. » — coup grave.", ''),
+    "VALIDÉ — Doom (lent, jamais fort) : « Tu me l'as appris, Reed. » — coup grave.", ''),
    ('D14','',4,'Flash-back, plan moyen','Vingt ans plus tôt. Deux étudiants devant un tableau. L\'un des deux a le visage dans l\'ombre.',
     "a university classroom twenty years earlier in warm sepia light, two young students at a chalkboard covered in equations, one tall and lanky with dark hair, the other in the back row with his face hidden in shadow by the window",
     "the young man in shadow turns his head away from the light, chalk dust falls slowly",
-    "PROPOSITION — Doom (voix off) : « Tout meurt. » — coup grave.", ''),
+    "VALIDÉ — Doom (voix off) : « Tout meurt. » — coup grave.", ''),
    ('D15','',5,'Insert, très gros plan','Un gantelet de fer se referme sur une lumière impossible.',
     "extreme close-up of a heavy dark iron gauntlet closing slowly around a swirling impossible white-gold light, sparks, green reflections on the metal",
     "the fingers close slowly, the light spins inside like water in a bucket and leaks between the fingers",
-    "PROPOSITION — Doom : « Alors je choisirai ce qui reste. » — coup grave.", ''),
+    "VALIDÉ — Doom : « Alors je choisirai ce qui reste. » — coup grave.", ''),
    ('D16','',4,'Gros plan','Steve, dans une salle de crise. Un voyant rouge clignote derrière lui.',
     "[STEVE] in a dim war room, his face half lit, staring hard at someone off-screen, a red warning light pulsing on a console behind him",
     "the red light pulses, he takes one step forward toward the camera",
@@ -171,7 +171,7 @@ DD = {
    ('D25','',3,'Contre-plongée, de dos','Doom au bord d\'un toit, les bras levés. Au-dessus de lui, le ciel se fissure comme du verre.',
     "[DOOM] seen from behind and below at the edge of a rooftop in the storm, arms raised, the sky above him cracking like glass with white light behind the cracks",
     "the cracks race across the sky, white light pours through, his cloak whips in the wind",
-    "PROPOSITION — Doom (voix off, calme au milieu du vacarme) : « Il y aura un monde. Avec ceux que je choisirai. »", ''),
+    "VALIDÉ — Doom (voix off, calme au milieu du vacarme) : « Il y aura un monde. Avec ceux que je choisirai. »", ''),
    ('D26','',5,'Grand plan large, téléobjectif, ralenti','Le plan où tout le monde charge. Sous l\'orage, Sam en tête, les héros courent ensemble vers la caméra, sur un toit inondé.',
     "telephoto shot of [SAM] leading a line of heroes running together toward the camera across a flooded rooftop under a violent night storm: a huge warrior with a tattered red cloak, a soldier with a metal arm, a big bearded man in a red uniform, all in motion, lightning splitting the sky behind them",
     "the heroes charge toward the camera in slow motion, rain splashing under their feet, lightning flashes behind them",
@@ -179,7 +179,7 @@ DD = {
    ('D27','',4,'Très gros plan, pluie','Steve sous la pluie, le visage levé vers quelqu\'un qu\'on ne voit pas.',
     "[STEVE] extreme close-up in heavy rain at night, soaked, looking up at someone off-screen, lightning reflected in his eyes, perfectly calm",
     "rain streams down his face, a lightning flash, he does not blink",
-    "PROPOSITION — Steve (calme, presque bas) : « Tout meurt, Victor. » (un temps) « Toi aussi. » — la musique s'arrête net sur « aussi ».", ''),
+    "VALIDÉ — Steve (calme, presque bas) : « Tout meurt, Victor. » (un temps) « Toi aussi. » — la musique s'arrête net sur « aussi ».", ''),
    ('D28','',2,'Très gros plan','La foudre frappe le masque de Doom. Il se fend. Une lumière chaude passe par la fissure. On coupe AVANT de voir ce qu\'il y a dessous.',
     "[DOOM] close-up of his riveted iron mask on a rain-soaked rooftop, struck by lightning, a thin crack running down the middle, warm golden light shining from inside the crack, nothing behind it visible",
     "lightning flash, the crack spreads with sparks, the shot ends on the flash before anything inside can be seen",

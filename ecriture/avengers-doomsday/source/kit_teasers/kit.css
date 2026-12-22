@@ -51,3 +51,4 @@ ul.dots{padding-left:18px;margin:4px 0}ul.dots li{margin:0 0 4px}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .keep{break-inside:avoid}
 .prop{display:inline-block;background:#1b1b1b;color:#ffd34d;font-size:7pt;font-weight:700;letter-spacing:.08em;padding:0 4px;border-radius:2px;margin-right:4px;vertical-align:1px}
+.prop.ok{background:#1f5f3a;color:#fff}

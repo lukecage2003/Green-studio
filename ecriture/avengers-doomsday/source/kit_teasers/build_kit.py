@@ -35,7 +35,9 @@ def shot_html(s, film):
         h += f'<div class="pr"><b>ANIMATION</b><code>{E(mot)}</code></div>'
     else:
         h += '<div class="pr none"><b>À GÉNÉRER</b>Rien : je le fais au montage.</div>'
-    if snd.startswith('PROPOSITION — '):
+    if snd.startswith('VALIDÉ — '):
+        h += f'<div class="snd"><b>SON</b><span><span class="prop ok">VALIDÉ</span> {E(snd[9:])}</span></div>'
+    elif snd.startswith('PROPOSITION — '):
         h += f'<div class="snd"><b>SON</b><span><span class="prop">PROPOSITION</span> {E(snd[14:])}</span></div>'
     else:
         h += f'<div class="snd"><b>SON</b>{E(snd)}</div>'
@@ -66,7 +68,7 @@ def build(out):
     h = ['<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Kit de production – Teasers animés</title>',
          '<link rel="stylesheet" href="../logo.css"><style>', css, '</style></head><body>']
     # Couverture
-    h.append(f'''<section class="cover"><div class="ck">KIT DE PRODUCTION · v4</div>
+    h.append(f'''<section class="cover"><div class="ck">KIT DE PRODUCTION · v5</div>
 <div class="cl">{logo("dd",150)}</div><div class="cl">{logo("sw",150)}</div>
 <div class="ct">Deux teasers façon blockbuster</div>
 <div class="cs">Analyse du teaser d'Infinity War · découpage plan par plan · prompts image et animation · fiches personnages · voix · musique · montage</div>
@@ -107,7 +109,7 @@ def build(out):
 <li>Les costumes sont décrits avec nos propres mots : les outils refusent souvent de copier les designs exacts.</li>
 <li>Pas de clonage de voix d'acteurs ou de doubleurs : uniquement des voix créées de zéro.</li>
 <li>Les prompts sont en anglais parce que les outils le comprennent mieux. Les répliques restent en français.</li>
-<li>Les répliques marquées <span class="prop">PROPOSITION</span> ont été écrites pour les teasers et ne sont pas dans les scénarios. Elles attendent ta validation.</li></ul></section>''')
+<li>Certaines répliques ont été écrites pour les teasers et ne sont pas dans les scénarios. <span class="prop ok">VALIDÉ</span> : tu les as acceptées. <span class="prop">PROPOSITION</span> : elles attendent encore ta validation.</li></ul></section>''')
     # Analyse
     h.append("""<section class="pb"><h1>Ce qu'on apprend du teaser d'Infinity War</h1>
 <p class="lead">J'ai mesuré la vidéo que tu m'as envoyée : les coupes, le volume du son seconde par seconde et chaque réplique. Voici ce qui la rend efficace, et où on le reprend dans nos deux teasers.</p>
