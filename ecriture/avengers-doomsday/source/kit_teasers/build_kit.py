@@ -68,7 +68,7 @@ def build(out):
     h = ['<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Kit de production – Teasers animés</title>',
          '<link rel="stylesheet" href="../logo.css"><style>', css, '</style></head><body>']
     # Couverture
-    h.append(f'''<section class="cover"><div class="ck">KIT DE PRODUCTION · v5</div>
+    h.append(f'''<section class="cover"><div class="ck">KIT DE PRODUCTION · v6</div>
 <div class="cl">{logo("dd",150)}</div><div class="cl">{logo("sw",150)}</div>
 <div class="ct">Deux teasers façon blockbuster</div>
 <div class="cs">Analyse du teaser d'Infinity War · découpage plan par plan · prompts image et animation · fiches personnages · voix · musique · montage</div>
@@ -81,7 +81,7 @@ def build(out):
 <li><b>Les fiches personnages.</b> Génère d'abord une fiche par personnage (page « Fiches personnages »). Garde la meilleure image de chacun : c'est ta référence pour tout le reste.</li>
 <li><b>Les images clés.</b> Pour chaque plan, colle le prompt IMAGE, ajoute le bloc STYLE du film, et joins l'image de référence des personnages présents. </li>
 <li><b>L'animation.</b> Mets chaque image dans l'outil vidéo (mode « image vers vidéo ») avec le prompt ANIMATION. Les outils font souvent 5 s minimum : ce n'est pas grave, je coupe.</li>
-<li><b>Les voix.</b> Crée une voix originale par personnage (page « Voix ») et enregistre les répliques, une par fichier.</li>
+<li><b>Les voix.</b> Crée une voix originale par personnage (page « Voix »), puis fais dire chaque réplique par l'IA, une par fichier. Tu n'as rien à enregistrer toi-même.</li>
 <li><b>Le montage.</b> Envoie-moi tout. Je monte selon les minutages du kit.</li>
 </ol>
 <h2>Les outils</h2>
@@ -101,7 +101,7 @@ def build(out):
 <h2>Ce que tu m'envoies</h2>
 <ul class="dots">
 <li>Les plans animés, nommés avec leur numéro : <code class="in">D02.mp4</code>, <code class="in">S07.mp4</code>…</li>
-<li>Les voix, une réplique par fichier : <code class="in">D02_reed.mp3</code>, <code class="in">S07_tchalla_1.mp3</code>…</li>
+<li>Les voix, une réplique par fichier : <code class="in">D02_reed.mp3</code>, <code class="in">S10_shuri.mp3</code>…</li>
 <li>La musique si tu en as fait une.</li></ul>
 <h2>Les règles</h2>
 <ul class="dots">
@@ -109,7 +109,7 @@ def build(out):
 <li>Les costumes sont décrits avec nos propres mots : les outils refusent souvent de copier les designs exacts.</li>
 <li>Pas de clonage de voix d'acteurs ou de doubleurs : uniquement des voix créées de zéro.</li>
 <li>Les prompts sont en anglais parce que les outils le comprennent mieux. Les répliques restent en français.</li>
-<li>Certaines répliques ont été écrites pour les teasers et ne sont pas dans les scénarios. <span class="prop ok">VALIDÉ</span> : tu les as acceptées. <span class="prop">PROPOSITION</span> : elles attendent encore ta validation.</li></ul></section>''')
+<li>Les répliques marquées <span class="prop ok">VALIDÉ</span> ont été écrites pour le teaser de Doomsday et acceptées. Toutes les autres viennent des scénarios.</li></ul></section>''')
     # Analyse
     h.append("""<section class="pb"><h1>Ce qu'on apprend du teaser d'Infinity War</h1>
 <p class="lead">J'ai mesuré la vidéo que tu m'as envoyée : les coupes, le volume du son seconde par seconde et chaque réplique. Voici ce qui la rend efficace, et où on le reprend dans nos deux teasers.</p>
@@ -123,24 +123,24 @@ def build(out):
 <p>En tout : 2 min 24, format 2.39:1, une soixantaine de plans, et seulement <b>une centaine de mots de dialogue</b>. Plus de la moitié du teaser n'a aucune voix.</p>
 <h2>Les dialogues : sept techniques</h2>
 <table class="ov"><tr><th>Technique</th><th>Dans Infinity War</th><th>Chez nous</th></tr>
-<tr><td><b>1. Une phrase partagée</b></td><td>La mission des héros est une seule phrase, commencée par une voix et finie par une autre (0:03 – 0:28).</td><td>« Tout meurt » passe de bouche en bouche à travers tout le teaser : Reed le constate (D01), Doom s'en sert comme excuse (D14), Steve le lui renvoie comme une menace (D27).</td></tr>
-<tr><td><b>2. Des mots universels</b></td><td>Pas de noms, pas d'intrigue : une idée, des gens remarquables, des batailles.</td><td>Reed : « Vous. Moi. Cette planète. » (D02). Doom : « Il n'y a plus de fin. » (S02).</td></tr>
-<tr><td><b>3. Le méchant parle à « toi »</b></td><td>Le méchant s'adresse à quelqu'un qu'on ne voit pas : le spectateur se sent visé.</td><td>Doom : « Tu me l'as appris, Reed. » (D13). « Tu viens leur reprendre quoi ? » (S09).</td></tr>
-<tr><td><b>4. La règle de trois</b></td><td>Trois phrases de deux ou trois mots, chacune sur un coup de musique, à 3 s d'écart (1:01, 1:04, 1:07).</td><td>Doom en trois temps, chacun sur un coup grave (D13, D14, D15). Doom : « Un ciel. Une mémoire. Un dieu. » (S09).</td></tr>
-<tr><td><b>5. L'appel aux armes avec une chute</b></td><td>Deux ordres militaires, puis un troisième qui surprend et récompense le fan (1:17 – 1:25).</td><td>On ne garde pas la chute drôle, pour ne pas casser la tension : Sam lance la charge d'une seule phrase (D26).</td></tr>
-<tr><td><b>6. Le méchant calme pendant le chaos</b></td><td>En pleine action, le méchant reprend la parole doucement, presque amusé (1:37 – 1:49).</td><td>Doom, calme sous le ciel qui se fissure : « Il y aura un monde. Avec ceux que je choisirai. » (D25). « Ici, c'est moi qui décide de ce qui existe. » (S14).</td></tr>
-<tr><td><b>7. La scène bonus drôle</b></td><td>Après le titre, deux groupes qui ne se connaissent pas se rencontrent (2:16).</td><td>Doomsday garde la tension : un face-à-face Reed et Doom (D30). Secret Wars garde l'humour : Johnny après le départ de Strange (S21).</td></tr></table>
+<tr><td><b>1. Une phrase partagée</b></td><td>La mission des héros est une seule phrase, commencée par une voix et finie par une autre (0:03 – 0:28).</td><td>« Tout meurt » passe de bouche en bouche à travers tout le teaser : Reed le constate (D01), Doom s'en sert comme excuse (D14), Steve le lui renvoie comme une menace (D27). Dans Secret Wars, c'est « Debout » : Doom l'ordonne au monde (S01), Sam le demande aux vivants (S20), et les morts se lèvent (S28).</td></tr>
+<tr><td><b>2. Des mots universels</b></td><td>Pas de noms, pas d'intrigue : une idée, des gens remarquables, des batailles.</td><td>Reed : « Vous. Moi. Cette planète. » (D02). Doom : « Ici, rien ne meurt. » (S08).</td></tr>
+<tr><td><b>3. Le méchant parle à « toi »</b></td><td>Le méchant s'adresse à quelqu'un qu'on ne voit pas : le spectateur se sent visé.</td><td>Doom : « Tu me l'as appris, Reed. » (D13). « Je ne peux pas te rendre Franklin… » (S07).</td></tr>
+<tr><td><b>4. La règle de trois</b></td><td>Trois phrases de deux ou trois mots, chacune sur un coup de musique, à 3 s d'écart (1:01, 1:04, 1:07).</td><td>Doom en trois temps, chacun sur un coup grave (D13, D14, D15). Doom : « Je ne crois pas aux morts. » / « Je n'ai rien à faire chez les morts. » / « Brûlez-le. » (S16, S17, S18).</td></tr>
+<tr><td><b>5. L'appel aux armes avec une chute</b></td><td>Deux ordres militaires, puis un troisième qui surprend et récompense le fan (1:17 – 1:25).</td><td>On ne garde pas la chute drôle, pour ne pas casser la tension : Sam lance la charge d'une seule phrase (D26). Dans Secret Wars, Sam parle à une ville entière : « Je ne vous demande pas de vous battre. Je vous demande de rester debout. » (S19 – S20).</td></tr>
+<tr><td><b>6. Le méchant calme pendant le chaos</b></td><td>En pleine action, le méchant reprend la parole doucement, presque amusé (1:37 – 1:49).</td><td>Doom, calme sous le ciel qui se fissure : « Il y aura un monde. Avec ceux que je choisirai. » (D25). « Ici, c'est moi qui décide de ce qui existe. » (S26).</td></tr>
+<tr><td><b>7. La scène bonus drôle</b></td><td>Après le titre, deux groupes qui ne se connaissent pas se rencontrent (2:16).</td><td>Doomsday garde la tension : un face-à-face Reed et Doom (D30). Secret Wars aussi : Doom et Reed seuls sur la colline (S31).</td></tr></table>
 <p class="note">Un détail utile pour nous : presque toutes les répliques sont en <b>voix off</b>, posées sur des images où personne ne parle. On voit rarement des lèvres bouger. C'est parfait pour l'IA : la synchronisation des lèvres est le point faible des outils vidéo. Nos découpages font pareil, sauf pour quelques plans courts.</p>
 <h2>La façon de filmer</h2>
 <ul class="dots">
 <li><b>L'ouverture dans l'espace.</b> Un plan presque immobile sur le bord d'une planète, avec un reflet de soleil (0:00 – 0:05). → D01, D05, S02.</li>
 <li><b>Les contre-jours.</b> Visages à moitié dans l'ombre, lumière chaude derrière les personnages (0:05). → D02, D07.</li>
-<li><b>La menace hors champ.</b> On montre la réaction avant le danger : les poils du bras de Peter qui se dressent dans le bus, puis seulement la ville (0:48 – 0:56). → D06 (la foule lève la tête), D17, S13.</li>
-<li><b>Les plans de groupe symétriques.</b> Les héros alignés sur des marches, face caméra (0:46). → D03, S08.</li>
-<li><b>Le méchant qui sort du noir.</b> Écran presque noir, puis un lent travelling avant jusqu'au gros plan (vers 1:08 – 1:15). → D13, S04.</li>
-<li><b>Les inserts de mains.</b> Un gant qui se referme dit le pouvoir mieux qu'une explication. → D15, D23.</li>
-<li><b>L'échelle.</b> Vues aériennes de villes et d'armées pour montrer l'enjeu (0:56, puis 1:55 – 1:58). → D03, D18, D20, D24, D25, S02, S19.</li>
-<li><b>Le plan de charge au téléobjectif.</b> Une ligne de héros court vers la caméra, l'arrière-plan écrasé, au ralenti (1:59 – 2:02). → D26, S19.</li>
+<li><b>La menace hors champ.</b> On montre la réaction avant le danger : les poils du bras de Peter qui se dressent dans le bus, puis seulement la ville (0:48 – 0:56). → D06 (la foule lève la tête), D17, S20 (la foule sur le pont), S28 (les morts regardent quelqu'un hors champ).</li>
+<li><b>Les plans de groupe symétriques.</b> Les héros alignés sur des marches, face caméra (0:46). → D03, S28.</li>
+<li><b>Le méchant qui sort du noir.</b> Écran presque noir, puis un lent travelling avant jusqu'au gros plan (vers 1:08 – 1:15). → D13, S16.</li>
+<li><b>Les inserts de mains.</b> Un gant qui se referme dit le pouvoir mieux qu'une explication. → D15, D23, S17.</li>
+<li><b>L'échelle.</b> Vues aériennes de villes et d'armées pour montrer l'enjeu (0:56, puis 1:55 – 1:58). → D03, D18, D20, D24, D25, S02, S19, S22, S28.</li>
+<li><b>Le plan de charge au téléobjectif.</b> Une ligne de héros court vers la caméra, l'arrière-plan écrasé, au ralenti (1:59 – 2:02). → D26, S29.</li>
 <li><b>Le son.</b> D'abord bas avec de vrais silences (vers 0:18, 0:26 et 0:29), puis un volume plein à partir de 0:32, qui ne retombe qu'une fois : le silence avant la scène bonus (2:14). → la colonne « Ce qu'on entend » de nos découpages.</li></ul>
 <h2>Ce qu'on ne reprend pas</h2>
 <ul class="dots"><li>Le logo du studio et la date de sortie.</li><li>Le défilé d'images des anciens films : nous n'avons pas d'anciens films à montrer.</li><li>Les répliques elles-mêmes : nos teasers reprennent les techniques, pas les phrases.</li></ul></section>""")
@@ -165,7 +165,7 @@ def build(out):
 <li><b>Le thème éclate.</b> La musique héroïque arrive enfin : des plans d'action de plus en plus courts.</li>
 <li><b>Tout le monde charge.</b> Un grand plan large au ralenti où les héros courent ensemble vers la caméra.</li>
 <li><b>Le titre sort du noir.</b> Une lumière glisse sur le métal du logo.</li>
-<li><b>La scène bonus.</b> Après le titre, une dernière réplique : inquiétante pour Doomsday, drôle pour Secret Wars.</li></ol>
+<li><b>La scène bonus.</b> Après le titre, une dernière réplique, inquiétante : un face-à-face entre Reed et Doom dans les deux teasers.</li></ol>
 <h2>Les règles d'image</h2>
 <ul class="dots">
 <li><b>Le format cinéma.</b> Génère en 16:9 en gardant l'action dans la bande du milieu : j'ajoute les bandes noires pour le format 2.39:1.</li>
@@ -181,10 +181,10 @@ def build(out):
     h.append(teaser(DD, 'dd', 1))
     h.append(teaser(SW, 'sw', 2))
     # Voix
-    h.append('<section class="pb"><h1>Les voix</h1><p class="lead">Dans ElevenLabs, utilise « Voice Design » : tu décris la voix et l\'outil en crée une nouvelle. Une voix par personnage, réutilisée dans les deux teasers.</p><table class="ov"><tr><th>Personnage</th><th>Description de la voix (à traduire en anglais dans l\'outil si besoin)</th></tr>')
+    h.append('<section class="pb"><h1>Les voix</h1><p class="lead">Les voix sont faites par l\'IA, pas par toi. Dans ElevenLabs, utilise « Voice Design » : tu décris la voix et l\'outil en crée une nouvelle. Une voix par personnage, réutilisée dans les deux teasers. Ensuite, tu colles chaque réplique dans « Text to Speech » avec la bonne voix.</p><table class="ov"><tr><th>Personnage</th><th>Description de la voix (à traduire en anglais dans l\'outil si besoin)</th></tr>')
     for n, d in VOICES:
         h.append(f'<tr><td><b>{E(n)}</b></td><td>{E(d)}</td></tr>')
-    h.append('</table><h2>Comment enregistrer</h2><ul class="dots"><li>Une réplique par fichier, nommée avec le numéro du plan.</li><li>Fais 3 prises de chaque réplique avec des réglages un peu différents : je choisirai au montage.</li><li>Pas d\'effet, pas de musique : je fais le mixage (un peu d\'écho pour la voix off de Reed, écho dans la salle du conseil, effet de masque pour Doom, souffle froid dans la cité des morts).</li><li>Pour « Yibambe ! », enregistre la même ligne avec 5 ou 6 voix différentes : je les superpose pour faire l\'armée.</li></ul></section>')
+    h.append('</table><h2>Comment faire dire les répliques à l\'IA</h2><ul class="dots"><li>Colle une seule réplique à la fois, sans le nom du personnage ni les indications entre parenthèses : seulement les mots entre « ».</li><li>Pour le ton, ajoute un mot entre crochets au début, en anglais : <code class="in">[calm]</code>, <code class="in">[whispers]</code>, <code class="in">[tired]</code>, <code class="in">[shouting]</code>. L\'IA le joue sans le lire.</li><li>Pour un « (un temps) », coupe la réplique en deux fichiers : je mets le silence au montage.</li><li>Génère chaque réplique 3 fois : je choisirai la meilleure au montage. Nomme les fichiers avec le numéro du plan : <code class="in">S16_doom_1.mp3</code>.</li><li>Pas d\'effet, pas de musique : je fais le mixage (un peu d\'écho pour la voix off de Reed, effet de masque pour Doom, haut-parleur pour Sam en S19 – S20, souffle froid dans la cité des morts).</li><li>Les cris de la foule (S20) et les coups des morts sur le sol (S28) ne sont pas des répliques : ce sont des bruitages, je m\'en occupe.</ul></section>')
     # Musique
     h.append('<section class="pb"><h1>La musique et le son</h1>')
     for T, film, num in ((DD,'dd',1),(SW,'sw',2)):
@@ -220,16 +220,18 @@ def build(out):
 <li>Steve, Peggy et James à la fin du film.</li>
 <li>Les Young Avengers dans Doomsday : ils restent une surprise.</li>
 <li>T'Challa : il n'est dans aucun des deux teasers à visage découvert. Dans Secret Wars, on ne voit qu'une silhouette encapuchonnée, de dos, sans voix.</li>
-<li>Qui mène l'armée des morts : on entend « Yibambe ! », crié par l'armée seule.</li>
-<li>Les derniers mots de Secret Wars.</li></ul>
-<h2>La liste de contrôle</h2>
+<li>Qui mène l'armée des morts : on ne l'entend jamais, et « Yibambe ! » reste pour le film. Les morts ne parlent pas, ils frappent le sol.</li>
+<li>Le visage sous le masque : le masque tombe dans l'herbe (S30), on ne voit pas de qui.</li>
+<li>Ce qui arrive à l'arbre, à Ben et à Bob : chaque plan coupe avant la fin.</li>
+<li>La réponse de Reed après « Oui » : le bonus coupe au noir.</li></ul>
+<h2 style="break-before:page">La liste de contrôle</h2>
 <table class="ov chk"><tr><th></th><th>Étape</th><th>Quantité</th></tr>
 <tr><td>☐</td><td>Fiches personnages</td><td>{len(CHARS)}</td></tr>
 <tr><td>☐</td><td>Images clés Doomsday</td><td>{nd}</td></tr>
 <tr><td>☐</td><td>Images clés Secret Wars</td><td>{ns}</td></tr>
 <tr><td>☐</td><td>Plans animés</td><td>{nshots}</td></tr>
 <tr><td>☐</td><td>Voix créées</td><td>{len(VOICES)}</td></tr>
-<tr><td>☐</td><td>Répliques enregistrées</td><td>une par ligne « SON »</td></tr>
+<tr><td>☐</td><td>Répliques générées par l'IA</td><td>une par ligne « SON »</td></tr>
 <tr><td>☐</td><td>Musique (optionnel)</td><td>2</td></tr>
 <tr><td>☐</td><td>Tout envoyé pour le montage</td><td></td></tr></table></section>''')
     h.append('</body></html>')
