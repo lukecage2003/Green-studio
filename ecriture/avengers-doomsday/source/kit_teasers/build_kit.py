@@ -35,7 +35,10 @@ def shot_html(s, film):
         h += f'<div class="pr"><b>ANIMATION</b><code>{E(mot)}</code></div>'
     else:
         h += '<div class="pr none"><b>À GÉNÉRER</b>Rien : je le fais au montage.</div>'
-    h += f'<div class="snd"><b>SON</b>{E(snd)}</div>'
+    if snd.startswith('PROPOSITION — '):
+        h += f'<div class="snd"><b>SON</b><span><span class="prop">PROPOSITION</span> {E(snd[14:])}</span></div>'
+    else:
+        h += f'<div class="snd"><b>SON</b>{E(snd)}</div>'
     if txt:
         h += f'<div class="snd"><b>À L\'ÉCRAN</b><span class="cap">{E(txt)}</span></div>'
     return h + '</div>'
@@ -63,10 +66,10 @@ def build(out):
     h = ['<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Kit de production – Teasers animés</title>',
          '<link rel="stylesheet" href="../logo.css"><style>', css, '</style></head><body>']
     # Couverture
-    h.append(f'''<section class="cover"><div class="ck">KIT DE PRODUCTION · v2</div>
+    h.append(f'''<section class="cover"><div class="ck">KIT DE PRODUCTION · v3</div>
 <div class="cl">{logo("dd",150)}</div><div class="cl">{logo("sw",150)}</div>
 <div class="ct">Deux teasers façon blockbuster</div>
-<div class="cs">Découpage plan par plan · prompts image et animation · fiches personnages · voix · musique · montage</div>
+<div class="cs">Analyse du teaser d'Infinity War · découpage plan par plan · prompts image et animation · fiches personnages · voix · musique · montage</div>
 <div class="cf">Scénario original écrit par : ______________________<br><span>Fan-fiction · document de travail non commercial · personnages Marvel : leurs ayants droit</span></div></section>''')
     # Mode d'emploi
     h.append(f'''<section class="pb"><h1>Comment utiliser ce kit</h1>
@@ -103,7 +106,42 @@ def build(out):
 <li>Pas de logo Marvel, pas de date de sortie, pas de visage d'acteur réel.</li>
 <li>Les costumes sont décrits avec nos propres mots : les outils refusent souvent de copier les designs exacts.</li>
 <li>Pas de clonage de voix d'acteurs ou de doubleurs : uniquement des voix créées de zéro.</li>
-<li>Les prompts sont en anglais parce que les outils le comprennent mieux. Les répliques restent en français.</li></ul></section>''')
+<li>Les prompts sont en anglais parce que les outils le comprennent mieux. Les répliques restent en français.</li>
+<li>Les répliques marquées <span class="prop">PROPOSITION</span> ont été écrites pour les teasers et ne sont pas dans les scénarios. Elles attendent ta validation.</li></ul></section>''')
+    # Analyse
+    h.append("""<section class="pb"><h1>Ce qu'on apprend du teaser d'Infinity War</h1>
+<p class="lead">J'ai mesuré la vidéo que tu m'as envoyée : les coupes, le volume du son seconde par seconde et chaque réplique. Voici ce qui la rend efficace, et où on le reprend dans nos deux teasers.</p>
+<h2>Les chiffres</h2>
+<table class="ov"><tr><th>Partie</th><th>Temps</th><th>Durée moyenne d'un plan</th><th>Ce qui se passe</th></tr>
+<tr><td><b>L'ouverture</b></td><td>0:00 – 0:32</td><td>environ 5 s</td><td>L'espace, une voix off, des visages. Son bas, avec de vrais silences.</td></tr>
+<tr><td><b>La menace</b></td><td>0:33 – 1:20</td><td>environ 3,5 s</td><td>Les héros se préparent, le méchant sort de l'ombre. Le son monte et ne redescend plus.</td></tr>
+<tr><td><b>L'action</b></td><td>1:20 – 2:02</td><td>environ 1,5 s</td><td>Combats, armées, plan de charge. Coupes sur la musique.</td></tr>
+<tr><td><b>Le titre</b></td><td>2:02 – 2:14</td><td>un seul plan</td><td>Le logo met plus de 10 s à sortir du noir.</td></tr>
+<tr><td><b>La scène bonus</b></td><td>2:14 – 2:20</td><td>2 plans</td><td>3 s de silence, puis une rencontre drôle.</td></tr></table>
+<p>En tout : 2 min 24, format 2.39:1, une soixantaine de plans, et seulement <b>une centaine de mots de dialogue</b>. Plus de la moitié du teaser n'a aucune voix.</p>
+<h2>Les dialogues : sept techniques</h2>
+<table class="ov"><tr><th>Technique</th><th>Dans Infinity War</th><th>Chez nous</th></tr>
+<tr><td><b>1. Une phrase partagée</b></td><td>La mission des héros est une seule phrase, commencée par une voix et finie par une autre (0:03 – 0:28).</td><td>Sam commence « On rappelle les Avengers… », Reed finit « …tous ceux qui ont déjà porté ce nom » (D07 – D08).</td></tr>
+<tr><td><b>2. Des mots universels</b></td><td>Pas de noms, pas d'intrigue : une idée, des gens remarquables, des batailles.</td><td>Reed : « Les gens. Les étoiles. Les mondes. » (D02). Doom : « Il n'y a plus de fin. » (S02).</td></tr>
+<tr><td><b>3. Le méchant parle à « toi »</b></td><td>Le méchant s'adresse à quelqu'un qu'on ne voit pas : le spectateur se sent visé.</td><td>Doom : « Tu as passé ta vie à chercher une solution… » (D12). « Tu viens leur reprendre quoi ? » (S09).</td></tr>
+<tr><td><b>4. La règle de trois</b></td><td>Trois phrases de deux ou trois mots, chacune sur un coup de musique, à 3 s d'écart (1:01, 1:04, 1:07).</td><td>Doom en trois temps (D12, D13, D14). T'Challa : « Levez-vous. Prenez vos lances… » (S18).</td></tr>
+<tr><td><b>5. L'appel aux armes avec une chute</b></td><td>Deux ordres militaires, puis un troisième qui surprend et récompense le fan (1:17 – 1:25).</td><td>Sam : « Videz la ville. Tout ce qui vole, en l'air… Et trouvez-lui un costume. » quand Steve revient (D18 – D19).</td></tr>
+<tr><td><b>6. Le méchant calme pendant le chaos</b></td><td>En pleine action, le méchant reprend la parole doucement, presque amusé (1:37 – 1:49).</td><td>Doom au milieu de la guerre : « Ici, c'est moi qui décide de ce qui existe. » (S14).</td></tr>
+<tr><td><b>7. La scène bonus drôle</b></td><td>Après le titre, deux groupes qui ne se connaissent pas se rencontrent (2:16).</td><td>Johnny dans la cuisine de Steve (D25). Johnny après le départ de Strange (S21).</td></tr></table>
+<p class="note">Un détail utile pour nous : presque toutes les répliques sont en <b>voix off</b>, posées sur des images où personne ne parle. On voit rarement des lèvres bouger. C'est parfait pour l'IA : la synchronisation des lèvres est le point faible des outils vidéo. Nos découpages font pareil, sauf pour quelques plans courts.</p>
+<h2>La façon de filmer</h2>
+<ul class="dots">
+<li><b>L'ouverture dans l'espace.</b> Un plan presque immobile sur le bord d'une planète, avec un reflet de soleil (0:00 – 0:05). → D01, S02.</li>
+<li><b>Les contre-jours.</b> Visages à moitié dans l'ombre, lumière chaude derrière les personnages (0:05). → D02, D06.</li>
+<li><b>La menace hors champ.</b> On montre la réaction avant le danger : les poils du bras de Peter qui se dressent dans le bus, puis seulement la ville (0:48 – 0:56). → D05 (la foule lève la tête), D16, S13.</li>
+<li><b>Les plans de groupe symétriques.</b> Les héros alignés sur des marches, face caméra (0:46). → D03, S08.</li>
+<li><b>Le méchant qui sort du noir.</b> Écran presque noir, puis un lent travelling avant jusqu'au gros plan (vers 1:08 – 1:15). → D12, S04.</li>
+<li><b>Les inserts de mains.</b> Un gant qui se referme dit le pouvoir mieux qu'une explication. → D14, D21.</li>
+<li><b>L'échelle.</b> Vues aériennes de villes et d'armées pour montrer l'enjeu (0:56, puis 1:55 – 1:58). → D05, D17, S02, S19.</li>
+<li><b>Le plan de charge au téléobjectif.</b> Une ligne de héros court vers la caméra, l'arrière-plan écrasé, au ralenti (1:59 – 2:02). → D22, S19.</li>
+<li><b>Le son.</b> D'abord bas avec de vrais silences (vers 0:18, 0:26 et 0:29), puis un volume plein à partir de 0:32, qui ne retombe qu'une fois : le silence avant la scène bonus (2:14). → la colonne « Ce qu'on entend » de nos découpages.</li></ul>
+<h2>Ce qu'on ne reprend pas</h2>
+<ul class="dots"><li>Le logo du studio et la date de sortie.</li><li>Le défilé d'images des anciens films : nous n'avons pas d'anciens films à montrer.</li><li>Les répliques elles-mêmes : nos teasers reprennent les techniques, pas les phrases.</li></ul></section>""")
     # Bible de style
     h.append(f'''<section class="pb"><h1>La bible de style</h1>
 <p class="lead">L'idée : des teasers construits comme celui d'Infinity War. Du cinéma réaliste, des plans larges et sombres, beaucoup de silence, et une montée qui explose à la fin. Les images, les visages et la musique restent les nôtres.</p>
@@ -172,7 +210,7 @@ def build(out):
 <p class="small">Pour la version verticale, je recadre au centre de l'image. Si tu veux un cadrage vertical parfait, génère aussi les plans de la version courte directement en 9:16 et garde le personnage au centre de l'image.</p>
 <h2>Ce que les teasers ne montrent jamais</h2>
 <p class="lead">Un bon teaser donne envie sans rien gâcher. Ces éléments sont gardés pour la salle :</p>
-<ul class="dots"><li>Le visage sous le masque de Doom : le plan D21 coupe sur l'éclair, avant qu'on voie quoi que ce soit.</li>
+<ul class="dots"><li>Le visage sous le masque de Doom : le plan D23 coupe sur l'éclair, avant qu'on voie quoi que ce soit.</li>
 <li>Qui monte dans le Radeau, et qui reste.</li>
 <li>Ce qui arrive à Thor et à Bob. Le bras de bois n'apparaît qu'une seconde, sans explication.</li>
 <li>Steve, Peggy et James à la fin du film.</li>

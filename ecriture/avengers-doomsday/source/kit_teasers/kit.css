@@ -50,3 +50,4 @@ ul.dots{padding-left:18px;margin:4px 0}ul.dots li{margin:0 0 4px}
 .cf{margin-top:auto;font-size:10pt;color:#ddd}.cf span{font-size:8pt;color:#8d887e}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .keep{break-inside:avoid}
+.prop{display:inline-block;background:#1b1b1b;color:#ffd34d;font-size:7pt;font-weight:700;letter-spacing:.08em;padding:0 4px;border-radius:2px;margin-right:4px;vertical-align:1px}
