@@ -1,0 +1,3771 @@
+
+@page { size: A4; margin: 22mm 24mm; }
+body { font-family: "Courier Prime", "Courier New", "DejaVu Sans Mono", monospace; font-size: 11pt; line-height: 1.42; color: #111; }
+.cover { height: 230mm; display: flex; flex-direction: column; justify-content: center; text-align: center; break-after: page; }
+.cover h1 { font-size: 22pt; margin: 0 0 8px; letter-spacing: 1px; }
+.cover p { margin: 4px 0; }
+.act { text-align: center; font-weight: bold; margin: 26px 0 10px; text-decoration: underline; break-after: avoid; }
+.sc { font-weight: bold; text-transform: uppercase; margin: 18px 0 6px; break-after: avoid; }
+.a { margin: 0 0 9px; }
+.d { margin: 0 0 9px 26%; width: 52%; break-inside: avoid; }
+.d .n { display: block; margin-left: 22%; text-transform: uppercase; }
+.d .p { display: block; margin-left: 12%; font-style: italic; }
+.tr { text-align: right; text-transform: uppercase; margin: 6px 0 12px; break-before: avoid; }
+.note { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9.5pt; border: 1px solid #999; padding: 10px 12px; margin-top: 24px; break-inside: avoid; }
+.note ul { margin: 4px 0; padding-left: 18px; }
+.card{ text-align:center; font-weight:bold; font-size:14pt; margin:10px 0; letter-spacing:2px; }
+.fin{ text-align:center; font-weight:bold; margin:30px 0; }
+AVENGERS : DOOMSDAY
+ma version
+Scénario complet — version finale
+Durée : environ 2 h 48, générique compris
+PROLOGUE
+EXT. TERRE DES X-MEN — WESTCHESTER — NUIT
+Un ciel qui n'est plus un ciel. Une deuxième Terre occupe la moitié de l'horizon : ses océans, ses nuages, les lumières de ses villes.
+Des traînées de feu montent vers l'autre Terre. D'autres en redescendent. Une explosion éclaire l'horizon, loin, sans bruit.
+Dans les rues, les gens ne crient plus. Ils regardent en l'air, c'est tout. Les deux Terres se tirent dessus depuis trois jours.
+EXT. MANOIR X — TERRASSE — NUIT
+Sur la terrasse du manoir, un échiquier. Deux verres de vin auxquels personne n'a touché. CHARLES, dans son fauteuil. En face, ERIK LEHNSHERR. MAGNETO. Sans casque, ce soir.
+Au-dessus d'eux, l'autre Terre. Une traînée de feu la traverse en silence.
+Erik avance une tour. Sans la toucher : la pièce glisse toute seule sur l'échiquier.
+Charles
+Tu triches.
+Erik
+Je joue avec ce que j'ai. Toi aussi. Tu lis dans mes pensées depuis le début de la partie.
+Charles
+Pas ce soir. Ce soir, j'ai trop peur de ce que j'y trouverais.
+Erik relève les yeux. Ça, il ne s'y attendait pas.
+Erik
+Ils ont tiré les premiers, Charles. Leurs missiles sont tombés sur Boston. Sur Lyon. Sur Osaka.
+Charles
+Et les nôtres sont tombés sur leur New York. Sur des enfants qui ne savaient même pas que nous existions.
+Erik
+Les humains ne savent jamais que nous existons. Jusqu'au jour où ils ont besoin de quelqu'un à haïr.
+Charles déplace sa reine. Il la met en prise. Exprès.
+Erik fixe la pièce. Il pourrait la prendre. Il ne le fait pas tout de suite.
+Erik
+Tu me donnes ta reine.
+Charles
+Parfois, on sacrifie la reine pour sauver la partie.
+Erik
+(doucement)
+Et parfois, on la sacrifie et on perd quand même.
+Il prend la reine. Il la tient un moment dans sa paume, comme un objet fragile.
+Erik
+Le Blackbird est parti, n'est-ce pas ?
+Charles ne répond pas. C'est une réponse.
+Erik
+Logan. Et l'autre, le bavard.
+Charles
+Ils se sont portés volontaires.
+Erik
+Évidemment. Les seuls d'entre nous qui ne meurent pas facilement. (un temps) Tu les envoies faire ce que tu m'as toujours interdit de faire.
+Charles
+Je les envoie faire ce que je n'ai pas le courage de faire moi-même.
+Un long silence. Erik repose la reine sur le bord de l'échiquier, hors du jeu.
+Erik
+Je serai là quand ils reviendront.
+Charles
+Ils ne reviendront pas.
+Erik
+Alors je serai là quand ils ne reviendront pas.
+Il se lève. Il pose une main sur l'épaule de Charles. Puis il rentre. Charles reste seul devant l'échiquier, avec une reine en moins et deux mondes dans le ciel.
+INT. MANOIR X — LABORATOIRE — NUIT
+Des outils encore chauds. Des schémas épinglés partout. Au centre, un support vide, à la forme d'un cylindre. Ce qui était là est déjà parti.
+Le FAUVE, lunettes sur le museau, fixe le support. FORGE débranche lentement sa main mécanique d'un terminal.
+Forge
+Le confinement tiendra. Je l'ai calibrée pour une planète. Pas une de plus.
+Le Fauve
+(sans le regarder)
+Une fois armée, elle s'enfonce seule jusqu'au noyau.
+Le Fauve
+Il y a des jours où je regrette qu'on soit si doués, mon ami.
+INT. MANOIR X — SALLE DE GUERRE — NUIT
+Un écran de communication. Grésillement. Personne ne répond. Sur la table, des semaines de calculs raturés.
+CHARLES XAVIER, dans son fauteuil, face à l'écran vide. CYCLOPE debout à côté de lui. MAGNETO à l'autre bout de la table. Contre le mur, GAMBIT bat un jeu de cartes. Dans un coin, DIABLO, un chapelet entre ses doigts bleus, prie à voix basse. Près de la fenêtre, MYSTIQUE regarde l'autre Terre.
+Sur un deuxième écran, un point lumineux monte vers le ciel : le BLACKBIRD. Déjà en route.
+Sur les autres écrans, les chaînes d'info : des missiles, des interceptions, des cartes couvertes de cercles rouges.
+Charles
+Quarante jours. Quarante jours qu'on leur a parlé. Pas pour choisir qui allait mourir. Pour que personne ne meure.
+Cyclope
+Parker refusait de sacrifier une seule vie. Il avait trouvé quelqu'un pour le suivre. Octavius.
+Charles
+Et leur plan était bon. Il leur a manqué du temps. Nous ne leur en avons pas laissé.
+Magneto
+(montre les écrans)
+Et depuis, les humains font ce qu'ils savent faire. Des deux côtés.
+Mystique
+Des missiles contre une planète. Un jour, l'un des deux camps trouvera plus gros.
+Magneto
+Nous l'avons trouvé.
+Cyclope
+Le Blackbird approche de la frontière.
+Mystique
+Ils savent qu'ils ne reviendront pas ?
+Cyclope
+(un temps)
+C'est pour ça qu'ils se sont portés volontaires.
+Silence. On n'entend plus que la prière de Diablo. Charles ferme les yeux.
+Diablo
+(doucement)
+Pour eux aussi, Professeur. Je prie pour eux aussi.
+Charles
+Je les ai entendus, chaque nuit. Huit milliards d'esprits. Ils ont peur, exactement comme nous.
+Charles
+(presque pour lui-même)
+Pardonnez-nous.
+Mystique
+Et s'ils échouent ?
+Magneto
+Alors j'irai moi-même.
+EXT. ENTRE LES DEUX CIELS — CONTINU
+Le Blackbird monte. Plus haut. Encore plus haut. On ne voit pas le cockpit. À un moment, le haut et le bas s'inversent : l'autre Terre n'est plus au-dessus, elle est en dessous. Le jet bascule et plonge dans l'autre ciel.
+INT. LABORATOIRE D'OTTO OCTAVIUS — TERRE DE PETER PARKER — NUIT
+Un hangar sur les quais. Au centre, une sphère de métal suspendue dans des anneaux : le même réacteur qui a failli détruire New York il y a vingt ans. En plus petit. En plus prudent.
+OTTO OCTAVIUS, soixante-dix ans, lunettes rondes, une tasse de café froid. Dans son dos, quatre bras de métal. Ils ne bougent que quand il le leur demande. Sur sa nuque, une petite puce clignote, sagement.
+PETER PARKER, la quarantaine, assis sur un établi, le costume ouvert, le masque posé à côté de lui. Il mange un sandwich.
+Otto
+Une étoile, Peter. Une toute petite étoile entre les deux Terres. Assez de gravité pour les tenir à distance. Le temps qu'on trouve mieux.
+Peter
+Pour combien de temps ?
+Otto
+Six mois. Peut-être un an.
+Peter
+C'est un an de plus que ce que tout le monde nous donne.
+Un des bras attrape un tournevis avant qu'Otto le demande. Otto le regarde. Le bras repose le tournevis, penaud.
+Otto
+Pardon. Ils s'impatientent. Moi aussi.
+Peter suit un calcul du doigt, sur le tableau. Il s'arrête.
+Peter
+Otto. Ici. Si la sphère dépasse la masse critique…
+Otto
+Elle avalera les deux Terres au lieu de les séparer. Je sais. (un temps) La dernière fois, c'est toi qui me l'as dit, et je ne t'ai pas écouté. Cette fois, je vérifie trois fois.
+Peter
+Tu en es à combien ?
+Otto
+Deux.
+Peter
+Otto.
+Otto
+Je fais la troisième pendant que tu finis ton sandwich.
+Une alarme. Sur l'écran, un point lumineux descend de l'autre Terre vers New York. Un avion noir.
+Peter pose le sandwich. Il met le masque dans sa poche, pas sur son visage.
+Peter
+Ils ont envoyé quelqu'un.
+Otto
+Pour parler ?
+Peter
+(déjà à la fenêtre)
+On vient pas parler en avion de guerre.
+Otto
+Peter.
+Peter se retourne.
+Otto
+Si ça ne marche pas… merci. Pour la deuxième chance. Tout le monde n'en a pas.
+Peter
+Finis ton étoile. Je reviens.
+Il saute par la fenêtre. Les quatre bras se tournent vers la fenêtre, tous ensemble, comme des chiens qui regardent partir quelqu'un.
+Otto
+(doucement)
+Au travail.
+EXT. NEW YORK, TERRE DE PETER PARKER — NUIT
+Sirènes. Embouteillages. Les batteries antiaériennes tirent vers le ciel. Un missile de l'autre Terre est intercepté au-dessus de l'Hudson. Huit millions de personnes sous une planète qui n'est pas la leur.
+Le Blackbird se pose sur un chantier en plein Manhattan. Les moteurs sifflent. La rampe s'abaisse dans un nuage de vapeur.
+Une silhouette. Des griffes qui sortent dans un bruit de métal. WOLVERINE. La bombe sanglée sur le dos.
+Derrière lui, une deuxième silhouette, en rouge, deux katanas croisés dans le dos. DEADPOOL.
+Il regarde autour de lui. La ville. L'autre Terre dans le ciel, la leur.
+Deadpool
+Bon. Aller simple, donc.
+Wolverine
+Laisse tourner les moteurs.
+Deadpool
+Pour qui ? On rentre pas.
+Wolverine
+Pour se raconter qu'on rentre.
+Il avance vers le puits de forage.
+Deadpool
+Petite question. On est les gentils, là ? Parce que d'habitude, les gentils ne font pas sauter des planètes.
+Wolverine
+D'habitude, les gentils ont le choix.
+En haut d'une grue, une silhouette. PETER PARKER. Le costume rapiécé, le masque à la main.
+Peter
+Vous auriez pu sonner.
+Wolverine
+T'as arrêté de répondre.
+Peter
+Parce que vous aviez arrêté de chercher.
+Wolverine
+Ton plan avec Octavius a raté, petit.
+Peter
+Otto y a cru jusqu'à la dernière seconde. Il est encore dans son labo, en ce moment. Il cherche encore.
+Wolverine
+Pendant que vos missiles tombent sur nos villes.
+Peter
+Et les vôtres sur les nôtres. C'est pas moi qui les envoie. C'est pas vous non plus.
+Wolverine
+Non. Mais c'est nous qui allons y mettre fin.
+Peter regarde la bombe sur le dos de Wolverine. Il comprend tout.
+Peter
+Ici. Au milieu de tout le monde.
+Deadpool
+Si ça peut te consoler, c'est pas personnel. C'est cosmique.
+Peter
+(il enfile le masque)
+Pour eux, c'est personnel.
+Il saute.
+EXT. NEW YORK — LE COMBAT — NUIT
+Spider-Man ne frappe pas pour tuer. Il frappe pour gagner du temps. Une toile arrache la bombe du dos de Wolverine. Les griffes tranchent la toile avant que la bombe touche le sol.
+Deadpool tire. Peter esquive sans regarder, le sens d'araignée hurlant dans son crâne.
+Wolverine
+T'es vieux, petit. T'es fatigué. Laisse tomber.
+Peter
+J'ai passé ma vie à me relever. C'est pas ce soir que j'arrête.
+Une griffe lui ouvre le flanc. Il recule, s'accroche au mur d'un immeuble, repart.
+Dans la bagarre, le bras de la grue cède. Il tombe vers la rue, vers les voitures coincées. Peter lâche le combat, tire deux toiles et retient les tonnes d'acier, les bras tendus, les pieds qui glissent.
+Wolverine pourrait frapper. Il ne frappe pas. Deadpool non plus.
+Peter repose la grue. Il se retourne vers eux, à bout de souffle.
+Deadpool
+(plus bas)
+Peter… il y a des gosses chez nous aussi.
+Peter
+Je sais. C'est pour ça qu'on aurait dû chercher ensemble. Jusqu'à la dernière seconde.
+Wolverine
+Elle est là, la dernière seconde.
+Ils repartent à l'attaque. Peter tombe. Se relève. Tombe encore. Le masque déchiré, du sang dans la bouche. Il finit debout entre eux et la bombe. Il ne peut plus lever les bras.
+Peter
+Quand j'étais gamin, mon oncle m'a dit qu'avec un grand pouvoir venaient de grandes responsabilités.
+Peter
+Il a jamais précisé envers qui. (un temps) Alors c'est envers tout le monde. Vous aussi.
+Wolverine
+Alors tu vas mourir.
+Peter
+Peut-être. Mais pas à genoux.
+Wolverine
+Bouge, Parker.
+Peter
+Non. C'est vous qui bougez.
+Un rire. Aigu. Puis dix. Puis cent.
+EXT. NEW YORK — CIEL — CONTINU
+Ils tombent des nuages. Des planeurs. Des masques verts, des yeux jaunes. Une ARMÉE DE GOBELINS. Des soldats sous sérum, en formation, le logo d'Oscorp peint sur les ailes. La réponse de cette Terre à la guerre.
+Peter
+(dans un souffle)
+Non… Non, ils n'ont pas fait ça.
+Les bombes citrouilles pleuvent. Sur Wolverine, sur Deadpool. Sur Peter. Sur la rue, sur les voitures, sur les gens qui n'ont pas fui. Les Gobelins ne font aucune différence.
+Le Blackbird explose derrière eux. Une boule de feu. Plus de retour possible, même pour se le raconter.
+Deadpool
+Bon. Ça règle la question des moteurs.
+Une bombe citrouille frappe le cylindre de plein fouet. Étincelles. Le panneau du détonateur fond. Le voyant vert s'éteint.
+Pendant une seconde, plus personne ne se bat pour la bombe. Peter regarde les Gobelins tirer sur un bus. Les soldats de son propre monde.
+Il saute vers le bus.
+Wolverine le regarde partir. Puis il se plante devant la bombe, griffes sorties. Deadpool se met dos à lui, un katana dans chaque main.
+La vague verte s'abat sur eux.
+C'est un massacre. Wolverine tranche des planeurs en plein vol. Deadpool se relève de blessures qui tueraient dix hommes, et se relève encore. Ils ne reculent pas d'un pas. Autour d'eux, la rue brûle.
+Plus loin, Peter arrache des gens aux carcasses, les uns après les autres. Une bombe citrouille lui brise l'épaule. Il continue d'une main.
+EXT. ENTRE LES DEUX CIELS — CONTINU
+Le vide. Le silence. Là où le haut et le bas s'inversent, une silhouette flotte seule, la cape immobile. MAGNETO. Le casque sur la tête, cette fois. Il est venu sans avion. Il n'en a jamais eu besoin.
+Sous lui, la Terre de Peter Parker. Au-dessus, la sienne. Il tend la main vers le bas et ferme les yeux. Il sent le métal de toute une ville. Le cylindre. Et, juste à côté, un squelette d'adamantium qui se bat encore.
+Wolverine
+(V.O., radio, haletant)
+Le détonateur est mort. Elle partira pas toute seule.
+Magneto
+Je peux l'armer d'ici. Il me faut une minute.
+Deadpool
+(V.O.)
+Une minute ? Ici, une minute c'est très, très long.
+Magneto
+Éloignez-vous de la bombe.
+Wolverine
+(V.O.)
+Si on la lâche, ils la récupèrent.
+Magneto comprend. Sa main tremble.
+Magneto
+Logan…
+Wolverine
+(V.O.)
+Fais-le, Erik.
+Deadpool
+(V.O.)
+Et dis au gamin à l'écran que c'était un honneur. Pas toi. Lui, là. Celui qui regarde.
+Magneto tend les deux bras. Le métal du détonateur fondu se tord, se ressoude, à des milliers de kilomètres de lui. Ses dents saignent sous l'effort.
+EXT. NEW YORK — CONTINU
+Le voyant de la bombe se rallume. Vert. La chaussée s'ouvre sous elle. Elle commence à s'enfoncer.
+Wolverine tombe à genoux à côté, transpercé, les griffes encore sorties. Deadpool s'assoit à côté de lui, dos contre le cylindre. Les Gobelins tournent au-dessus d'eux.
+Deadpool
+Aller simple. Je l'avais dit.
+Wolverine
+(presque un sourire)
+Ferme-la.
+Le sol tremble. Une façade se fissure au-dessus d'une file de gens qui fuient. Peter, une épaule brisée, bondit et la retient sur son dos. Seul. Les genoux qui plient.
+Sous lui, une PETITE FILLE, figée.
+Peter
+Hé. Hé. Tu aimes les araignées ?
+Elle secoue la tête, terrifiée.
+Peter
+Moi non plus. On va s'entendre.
+Elle le regarde. Il sourit sous le masque déchiré.
+La lumière monte du sol.
+INT. LABORATOIRE D'OTTO OCTAVIUS — CONTINU
+Au-dessus de la sphère, une petite lumière s'allume. Une étoile, grosse comme un poing. Stable. Parfaite.
+Otto la regarde. Ses quatre bras se figent.
+Elle marchait. Il sourit.
+Trop tard.
+EXT. ENTRE LES DEUX CIELS — CONTINU
+La Terre de Peter Parker devient blanche. Pas d'explosion. Pas de bruit.
+Puis l'onde arrive. Elle frappe Magneto de plein fouet et le projette en arrière comme une feuille. Son casque se fend. Il tombe, inconscient, vers sa propre Terre.
+Derrière lui, des étoiles. Là où il y avait un monde.
+INT. CÉRÉBRO — CONTINU
+Charles, le casque sur la tête. Dans la sphère, des milliards de points lumineux : les esprits de l'autre Terre.
+Ils s'éteignent. Presque tous en même temps.
+Un seul brille une seconde de plus, tout contre celui d'une petite fille. Il lui dit encore que ça va aller. Puis il s'éteint aussi.
+Et deux autres, que Charles connaît. Assis côte à côte. Ils s'éteignent aussi.
+Charles retire le casque. Derrière lui, Cyclope ne dit rien.
+EXT. MANOIR X — PARC — AUBE
+Un cratère fumant dans l'herbe. Magneto au fond, la cape en lambeaux, le casque fendu à côté de lui. Vivant.
+Mystique descend vers lui. Gambit reste au bord, une carte entre les doigts qu'il ne bat plus.
+Mystique
+Logan ? Wade ?
+Magneto secoue la tête.
+Magneto
+Ils n'ont pas lâché la bombe. Et Parker n'a pas lâché ses gens. Personne n'a lâché.
+Il lève les yeux. Le ciel est vide, pour la première fois depuis des semaines. Juste des étoiles.
+En haut des marches, Charles, dans son fauteuil.
+Magneto
+Nous avons gagné, Charles.
+Charles
+Non, Erik. Nous avons survécu.
+Coupe au noir.
+GÉNÉRIQUE
+Sur fond noir, le titre : AVENGERS : DOOMSDAY.
+PREMIER ACTE
+INT. SALLE DU CONSEIL — NUIT
+Noir. Une voix calme, fatiguée.
+Reed (hors champ)
+Tout meurt.
+Lumière. Gros plan sur REED RICHARDS. Le visage d'un homme qui n'a pas dormi depuis des jours.
+Reed
+Vous. Moi. Cette pièce. Cette planète. Tout ce qui a commencé finira. Ça, je l'ai toujours su. Ce que je ne savais pas, c'est que la règle valait aussi pour les univers.
+Reed
+Il n'y a pas un monde. Il y en a une infinité, empilés les uns sur les autres. Chacun a sa Terre. Chacun a ses héros. Et ces mondes sont en train de se toucher.
+Reed
+Quand deux univers se rencontrent, leurs deux Terres apparaissent dans le même ciel. J'appelle ça une incursion. D'abord, on la voit grossir pendant des semaines. Puis elles se touchent. Quelques heures plus tard, les deux sont détruites.
+Reed
+(un temps)
+Sauf si l'une des deux disparaît avant.
+Reed
+Des univers entiers s'éteignent en ce moment même. Sans bruit. Sans témoin. Et un jour, ce sera le nôtre.
+La caméra recule lentement.
+Reed n'est pas seul. Il est debout au bout d'une immense table. Autour : SHURI, NAMOR, et tous ceux qui comptent sur cette Terre. Personne ne parle.
+Fondu au noir.
+QUELQUES SEMAINES PLUS TÔT
+EXT. STADE DE BASEBALL — TERRE-828 — JOUR
+Un monde rétro-futuriste, des voitures volantes au-dessus du stade. Une journée parfaite.
+Dans les gradins, Reed, SUE STORM et leur fils FRANKLIN, quatre ans, qui ne regarde pas le match : il regarde les étoiles, en plein jour. JOHNNY STORM et BEN GRIMM se disputent un paquet de cacahuètes.
+Le batteur frappe. La foule se lève.
+Reed, lui, ne bouge pas. Il fixe le ciel. Les poils de son bras se dressent. Un bourdonnement que lui seul entend.
+Sue
+Reed ?
+Reed
+(sans quitter le ciel des yeux)
+Quelque chose vient de bouger.
+Ben
+Ouais. La balle. C'est le principe.
+Reed ne rit pas.
+INT. BAXTER BUILDING — LABORATOIRE — NUIT
+Des simulations partout. Deux sphères qui se rapprochent, encore et encore. Reed essaie une solution : les sphères s'écartent… puis reviennent. Une autre : elles s'écartent un peu plus longtemps… puis reviennent.
+Chaque solution ne fait que repousser le problème.
+Reed reste immobile. Puis il ouvre un canal qu'il n'a pas utilisé depuis des années. Un seul nom sur l'écran : VICTOR.
+INT. LABORATOIRE DE VICTOR — LATVÉRIE — NUIT
+Au fond de la salle, trois femmes encapuchonnées allument des bougies devant des grimoires ouverts. Elles ne lèvent pas les yeux. Personne ne les présente.
+Un laboratoire immense, gothique et ultramoderne à la fois. Des projections de la Terre flottent dans l'air. Reed entre.
+VICTOR se tient devant deux planètes holographiques qui se rapprochent. On ne voit jamais complètement son visage : un profil, une main, une silhouette à contre-jour.
+Reed
+J'ai besoin de ton aide.
+Victor
+Vingt ans que tu n'as pas prononcé cette phrase. Répète-la. Lentement.
+Reed
+Deux univers entrent en collision. Et ce n'est pas un phénomène isolé. Ça se produit partout.
+Victor
+Ce qui m'étonne, c'est que tu aies mis si longtemps à le remarquer.
+Reed
+(relève les yeux)
+Depuis combien de temps ?
+Victor
+Assez longtemps pour savoir que tes simulations sont incomplètes. Certaines réalités disparaissent avant même que tes instruments détectent la collision. Tu regardes le ciel, Reed. Tu ne regardes jamais ce qu'il y a sous tes pieds.
+Reed
+Pourquoi tu ne m'as rien dit ?
+Victor
+Parce que tu aurais immédiatement voulu sauver tout le monde.
+Reed
+C'est précisément le but.
+Victor
+Non, Reed. C'est ton vice. Tu le portes comme une vertu.
+Silence.
+Reed
+Il y a une solution. Je ne l'ai pas encore trouvée, c'est tout.
+Victor
+Peut-être. Mais tu cherches une solution gratuite. Il n'y en a jamais eu.
+Reed
+Je ne condamnerai pas des milliards de gens parce que les mathématiques disent que c'est le plus simple.
+Victor
+Et si la solution, c'était de choisir laquelle des deux meurt ?
+Reed
+Alors je continuerais à chercher.
+Victor
+(regarde les deux Terres)
+Tu chercheras encore quand il n'y aura plus rien à sauver. Tu es le seul homme que je connaisse capable de mourir en vérifiant ses calculs.
+Reed
+Tu as quelque chose que je n'ai pas ?
+Victor
+Pas encore.
+Il éteint les projections. Le laboratoire plonge dans la pénombre.
+Reed
+Victor. On peut encore travailler ensemble.
+Victor
+Tu veux un assistant, Reed. Tu en as toujours voulu un. Moi, je voulais un égal.
+Reed
+Je veux retrouver mon ami.
+Victor s'arrête. Une seconde. Il ne se retourne pas.
+Victor
+Alors espère que tu n'auras jamais à choisir entre ton monde et le reste du multivers.
+Il sort. Reed reste seul au milieu des machines éteintes.
+FLASH-BACK
+INT. UNIVERSITÉ D'ÉTAT, TERRE-828 — LABORATOIRE — NUIT — VINGT ANS PLUS TÔT
+Un laboratoire d'étudiants, trop petit pour ce qu'on y construit. Au milieu, une machine faite de pièces volées, de câbles et de cuivre. Une porte. Ou ce qui veut en devenir une.
+REED, vingt ans, maigre, les manches roulées, une craie à la main. Et VICTOR VON DOOM, vingt ans. Pour la seule fois du film, on voit son visage en entier : beau, sérieux, des yeux qui n'ont jamais appris à se reposer.
+Victor serre les derniers boulons. Il parle sans lever la tête.
+Victor
+Dans mon village, on disait que ma mère était une sorcière. Qu'elle parlait aux morts. Ils l'ont tuée pour ça. J'avais sept ans.
+Reed
+Victor…
+Victor
+Je ne crois pas aux morts, Reed. Je crois aux endroits. Si elle est quelque part, il existe une porte. Et cette machine est la porte.
+Reed est devant le tableau noir, couvert d'équations. Il s'arrête sur une ligne. Il la relit. Il la relit encore.
+Reed
+Il y a une erreur.
+Victor
+Il n'y a pas d'erreur.
+Reed
+Ici. La boucle de rétroaction. Si l'énergie revient plus vite que prévu, elle n'aura nulle part où aller. Tout va exploser.
+Victor vient voir. Il regarde la ligne. Une seconde. Il sait que Reed a raison. On le voit. Et il décide de ne pas le savoir.
+Victor
+Tu as peur.
+Reed
+Oui. J'ai peur. C'est pour ça que je vérifie.
+Victor
+Tu vérifies parce que tu ne supportes pas qu'un autre ait raison avant toi.
+Reed
+Victor, s'il te plaît. Une nuit. Donne-moi une nuit pour corriger.
+Victor
+Ma mère attend depuis treize ans. Elle ne peut pas attendre une nuit de plus.
+Il abaisse le levier.
+La machine s'allume. Un bourdonnement. Une lumière bleue au cœur de la porte. Pendant une seconde, magnifique, quelque chose s'ouvre. Victor avance d'un pas, la main tendue.
+Victor
+(un souffle)
+Mama…
+Puis la boucle revient. Exactement comme Reed l'avait écrit.
+L'explosion souffle les vitres. Reed est projeté contre le tableau. Quand il relève la tête, le laboratoire brûle. Victor est au sol, les mains sur le visage.
+Reed se jette dans les flammes. Il l'attrape par le col. Il le traîne dehors.
+INT. HÔPITAL — CHAMBRE — PLUS TARD
+Victor, dans un lit. Le visage entièrement couvert de bandages. Seuls les yeux. Reed, assis à côté, les mains brûlées, bandées elles aussi.
+Un long silence.
+Victor
+Tu avais raison.
+Reed
+Je m'en fiche d'avoir raison.
+Victor
+Non. Tu ne t'en fiches pas. C'est ce que je déteste le plus chez toi.
+Il tourne la tête vers la fenêtre.
+Victor
+Je ne te pardonnerai jamais d'avoir eu raison, Reed.
+FIN DU FLASH-BACK
+INT. LABORATOIRE DE VICTOR — LATVÉRIE — NUIT
+Reed, seul, au milieu des machines éteintes. Vingt ans plus tard. Il regarde ses mains. Les cicatrices sont presque invisibles, aujourd'hui.
+Il sort sans se retourner.
+INT. BAXTER BUILDING — APPARTEMENT — NUIT
+Sue ne dort pas. Franklin dort contre elle. Reed s'assoit au bord du lit, encore en manteau.
+Sue
+Il a dit non ?
+Reed
+Je lui ai proposé de travailler ensemble. Pour arrêter les incursions. Il a refusé.
+Sue
+C'est tout ?
+Reed
+(un temps)
+Il a dit que j'échouerais. Parce que je cherche une solution qui ne coûte rien à personne.
+Sue
+Et tu le crois ?
+Reed
+Victor ne s'est jamais trompé sur moi. Seulement sur lui-même.
+Il se relève. Il retourne au laboratoire.
+INT. BAXTER BUILDING — LABORATOIRE — PLUS TARD
+Des dizaines d'écrans. Reed ne regarde plus le ciel. Il balaie la planète elle-même, comme Victor l'a dit, à la recherche d'une anomalie. Rien. Encore rien.
+Puis un point. Minuscule. Dans une petite ville de banlieue.
+Une signature d'énergie qui ne correspond à rien de connu. Reed l'analyse. Elle ne vient pas de cet univers.
+Reed agrandit l'image satellite : une maison. Un jardin. Une balançoire.
+Il croise les données avec l'état civil. Un nom apparaît.
+STEVEN GRANT. MARGARET GRANT. JAMES GRANT, onze ans. Des papiers parfaitement en règle. Trop parfaits. Avant leur arrivée, il y a onze ans : rien.
+EXT. MAISON DE STEVE — BANLIEUE — JOUR
+Reed sur le perron. Seul. Il sonne.
+La porte s'ouvre sur STEVE ROGERS. Plus âgé que dans nos souvenirs, une barbe courte, un torchon sur l'épaule. Derrière lui, JAMES, onze ans, traverse le couloir en courant. Au fond, une femme lève les yeux : PEGGY.
+Steve regarde Reed. Il n'a pas l'air surpris. Plutôt soulagé.
+Reed
+Vous n'êtes pas d'ici.
+Steve
+(un temps)
+Non.
+Steve
+Entrez. J'ai fait du café. Ça fait onze ans que j'en fais une tasse de trop, au cas où.
+INT. MAISON DE STEVE — CUISINE — JOUR
+Deux tasses. Par la fenêtre, James joue dans le jardin. Peggy reste debout, appuyée au chambranle. Elle ne s'assoit pas.
+Reed
+Racontez-moi.
+Steve
+Chez moi, on a perdu la moitié de l'univers. On est allés la rechercher. Pour ça, on a emprunté des pierres au passé. Il fallait les rendre.
+Steve
+J'ai rendu la dernière. Et je ne suis pas rentré. 1949. Il y avait une femme qui m'attendait.
+Peggy
+Il n'avait que quelques années de retard.
+Steve
+(un temps)
+Un an après, on avait une maison. Puis un fils. Pendant deux semaines, j'ai cru que l'histoire s'arrêtait là.
+Steve
+Et un soir, quelqu'un a frappé à la porte.
+Peggy
+C'est moi qui ai ouvert.
+Fondu enchaîné.
+FLASH-BACK
+EXT. MAISON DE CAMPAGNE — BRANCHE DE 1949 — 1951 — FIN DE JOURNÉE
+Le soleil disparaît derrière les arbres. Une petite maison isolée. Une lumière chaude aux fenêtres.
+INT. MAISON DE CAMPAGNE — SALON — CONTINU
+STEVE, plus jeune, dans un fauteuil, berce son NOUVEAU-NÉ. PEGGY range la cuisine. Pour la première fois depuis des décennies, Steve semble en paix.
+Un silence agréable. Puis : TOC. TOC. TOC.
+Peggy
+Tu attends quelqu'un ?
+Steve
+Non.
+TOC. TOC. TOC. Peggy s'essuie les mains et va vers l'entrée.
+Steve
+Peggy, attends.
+Trop tard. Elle ouvre.
+Un homme grand, manteau sombre, une expression étrangement tranquille. LOKI.
+Loki
+Bonsoir. Peggy Carter, je présume ?
+Peggy
+Qui êtes-vous ?
+Loki
+Loki.
+Rien. Le nom ne lui dit rien.
+Loki
+(patient)
+Le frère de Thor.
+Là, son visage change. Steve lui a tout raconté. New York. Le sceptre. Les morts.
+Peggy
+Qu'est-ce que vous faites ici ?
+Loki
+Excellente question. Malheureusement, nous n'avons pas le temps d'y répondre.
+Elle commence à refermer. Loki pose calmement la main sur la porte.
+Loki
+Je vous le déconseille. Et je préférerais sincèrement ne pas entrer sans invitation.
+Peggy
+Alors partez.
+Steve
+(off)
+Peggy ? Qui est-ce ?
+Loki aperçoit Steve par-dessus l'épaule de Peggy. Un léger sourire.
+Loki
+Ah. Captain America. Cela fait longtemps.
+Steve se fige. Puis il se place entre Peggy et la porte.
+Steve
+Éloignez-vous de ma femme.
+Loki
+Toujours aussi chaleureux.
+Steve
+Qu'est-ce que vous voulez ?
+Loki
+Vous aider. Je sais, c'est difficile à croire. Nous parlerons de cette crise de confiance plus tard.
+Le regard de Loki glisse derrière Steve. Le berceau. Le nouveau-né.
+Loki se tait. Longtemps. C'est le seul moment où il ne joue pas.
+Loki
+(doucement)
+Vous avez un enfant.
+Steve
+N'approchez pas.
+Loki
+Je n'en ai aucune intention.
+Loki
+Une organisation appelée la TVA a repéré ton saut dans le temps. Elle surveille les anomalies. Tu en es une. Et elle est en route.
+Peggy
+Steve, est-ce qu'on peut lui faire confiance ?
+Steve
+(sans quitter Loki des yeux)
+Non.
+Loki
+(un soupir)
+Au moins, nous sommes d'accord sur quelque chose.
+INT. LA CITADELLE, AU-DELÀ DU TEMPS — SIMULTANÉMENT
+Un trône, au cœur d'un arbre de lumière. Des milliers de branches s'étendent autour de lui : chacune est un univers.
+Sur le trône, LOKI. Le vrai. Celui qui frappe à la porte n'est que sa projection.
+Au loin, sur une branche, une lueur rouge avance : la TVA.
+Loki (trône)
+Ils ont accéléré leur recherche…
+Il tend la main et serre une branche entre ses doigts.
+Loki (trône)
+Tiens bon.
+INT. MAISON DE CAMPAGNE — SALON — CONTINU
+Steve tient maintenant son fils dans ses bras.
+Steve
+Vous voulez nous emmener ailleurs. Très bien. Comment vous comptez faire pour qu'ils ne nous retrouvent pas ?
+Loki
+Voilà enfin une question intéressante. Tu crois vraiment que je serais venu en personne si un simple portail suffisait ?
+Il tend la main. Un hologramme vert apparaît : des univers reliés par des branches de lumière.
+Loki
+La TVA ne cherche pas des personnes. Elle cherche des signatures. Chaque être laisse une empreinte qui permet de le suivre à travers le temps. La tienne est particulièrement voyante. Et ta famille y est attachée.
+Steve
+Alors effacez-la.
+Loki
+(secoue la tête)
+Si je détruisais vos signatures, je détruirais aussi ce qui vous rattache à votre propre existence. Je ne suis pas venu vous sauver pour vous effacer.
+Trois fils de lumière apparaissent entre ses doigts.
+Loki
+Je vais faire quelque chose de beaucoup plus subtil. Un ancrage fantôme.
+Loki
+(premier fil)
+Ta trace temporelle reste ici, dans cette branche. La TVA verra que tu es passé. Elle ne saura jamais où tu es allé.
+Loki
+(deuxième fil)
+Vos corps, je les installe dans un autre univers. Un monde où ni toi ni Peggy n'avez jamais existé. Vous ne remplacerez personne. Vous n'effacerez personne.
+Loki
+(troisième fil)
+Et votre histoire commence le jour où vous arrivez. Votre fils grandira là-bas comme n'importe quel enfant de ce monde. Pas comme une anomalie.
+Steve
+Donc vous allez nous fabriquer une fausse histoire.
+Loki
+Non. Je vais vous permettre d'en construire une vraie. Il y a une différence.
+Steve
+Pourquoi cet univers-là ?
+Loki
+Parce que je ne cherche pas un endroit où vous cacher. Je cherche un endroit où vous pourrez vivre.
+Loki
+(regarde le bébé)
+Cet enfant ne doit pas passer sa vie à fuir les choix de son père.
+INT. LA CITADELLE — SIMULTANÉMENT
+Loki, sur le trône, saisit trois branches et les fait converger. Une lumière immense les traverse. Son bras tremble. La lueur rouge de la TVA est tout près.
+Loki (trône)
+(les dents serrées)
+La signature est stabilisée.
+INT. MAISON DE CAMPAGNE — SALON — CONTINU
+Un bruit sourd, au loin. Loki se retourne vers la fenêtre.
+Loki
+Nous n'avons plus le temps.
+Steve
+Une dernière question. Cette protection, vous la tiendrez combien de temps ?
+Loki
+Aussi longtemps que je tiendrai ce trône.
+Steve
+Pourquoi vous faites ça pour nous ?
+Loki
+(un silence)
+Parce que je sais ce que c'est, de ne jamais avoir eu le choix de sa propre destinée.
+Loki
+Il n'aura aucune dette envers moi. Aucun destin à accomplir. Aucune mission à terminer. Il sera simplement votre fils.
+Loki
+Comment s'appelle-t-il ?
+Peggy
+James.
+Loki
+(un regard vers Steve)
+Évidemment.
+Il ouvre un portail vert au milieu du salon. Steve tend James à Peggy. Elle prend quelques affaires, serre le bébé contre elle et franchit le passage.
+Steve s'arrête sur le seuil.
+Steve
+(il se retourne une dernière fois)
+Pourquoi nous ?
+Loki
+Parce que tu as rendu les pierres. Personne ne rend jamais rien. (un temps) Ça m'a intrigué.
+Steve disparaît. Loki reste seul dans le salon vide. Le fauteuil. Le berceau.
+Loki
+Bonne chance, petit.
+Le portail se referme.
+INT. LA CITADELLE — SIMULTANÉMENT
+Loki rouvre les yeux. Sur une branche, une petite lumière s'est déplacée, et plus rien ne la relie à l'endroit d'où elle vient. La lueur rouge passe à côté sans la voir.
+Loki (trône)
+(un léger sourire)
+Enfin…
+Il retourne à son travail.
+Fondu enchaîné.
+FIN DU FLASH-BACK
+INT. MAISON DE STEVE — CUISINE — JOUR
+Reed n'a pas touché à son café. Il sort un petit appareil et le pointe vers Steve. Un hologramme : la signature de Steve, entourée de trois couches distinctes.
+Reed
+(montre la dernière couche)
+Une empreinte temporelle étrangère. Une stabilisation dimensionnelle artificielle. Et ça…
+Reed
+Une signature… magique, faute d'un meilleur mot. Extrêmement ancienne. Et elle est reliée à ce qui maintient le temps lui-même.
+Reed
+Ce n'est pas une simple cachette. Quelqu'un a littéralement réécrit la manière dont le multivers vous identifie.
+Reed
+J'aimerais surtout savoir qui est capable de faire une chose pareille.
+Steve
+(un temps)
+Vous ne le croiriez probablement pas.
+Reed tourne un bouton. L'hologramme change : deux sphères qui se rapprochent.
+Reed
+Sous toutes ces couches, il reste une cicatrice, le jour de votre arrivée. Quand je l'ai trouvée, j'ai cru que c'était vous, la cause.
+Steve
+La cause de quoi ?
+Reed
+De ça.
+Les deux sphères se touchent presque.
+Reed
+Une autre Terre arrive. Elle est déjà dans notre ciel. Pâle. Les gens la prennent pour une deuxième lune. Elle va grossir, pendant des semaines. Et le jour où elles se toucheront, les deux mondes mourront.
+Reed
+Mais si c'était vous, ça serait arrivé il y a onze ans, le jour de votre arrivée. Donc ce n'est pas vous.
+Reed
+(un temps)
+C'est pire que vous.
+Steve
+Combien de temps ?
+Reed
+Pas assez.
+Steve
+Et il y a une solution.
+Ce n'est pas une question. Reed ne répond pas tout de suite.
+Reed
+Les deux Terres meurent… sauf si l'une disparaît avant le contact.
+Steve
+Vous voulez détruire l'autre.
+Reed
+Je veux sauver la mienne. Sue. Franklin. Peggy. Votre fils, Steve.
+Steve
+Il y a des enfants là-haut aussi. Des milliards.
+Silence. Dans le jardin, un rire d'enfant.
+Steve
+Je ne vous dirai pas quoi faire pour votre monde. Mais je ne vous aiderai pas à en tuer un autre.
+Il pose sa tasse.
+Steve
+Trouvez autre chose. Et je vous aide.
+EXT. MAISON DE STEVE — JARDIN — CRÉPUSCULE
+Steve et James se lancent une balle de baseball. Dans le ciel, à côté de la Lune, une deuxième lune, pâle. Un peu plus grosse que la semaine dernière.
+James lance trop fort. Steve rattrape quand même.
+James
+C'est vrai qu'on va mourir ?
+Steve garde la balle dans sa main.
+Steve
+Qui t'a dit ça ?
+James
+Tout le monde le dit. Même la maîtresse. Elle a pleuré pendant la dictée.
+Steve s'accroupit devant lui.
+Steve
+Il y a un problème. Un gros. Des gens très intelligents cherchent une solution. Moi, je leur apporte le café. (un temps) Et je pose des questions bêtes. Des fois, ça les aide.
+James
+Et si vous trouvez pas ?
+Steve
+Alors on cherchera ailleurs.
+James réfléchit. Il a les sourcils de Peggy quand il réfléchit.
+James
+T'as déjà perdu, toi ?
+Steve
+Souvent.
+James
+Et après ?
+Steve
+Après, il y avait toujours un copain pour me ramasser.
+Il lui rend la balle. James la relance. Moins fort, cette fois. Sur le seuil, Peggy les regarde. Elle ne sourit pas. Elle regarde la deuxième lune.
+INT. BAXTER BUILDING — LABORATOIRE — SÉRIE DE PLANS
+Reed, Sue, Johnny, Ben et Steve. Ils essaient tout.
+Un champ de force autour de la planète : il cède. Un moteur pour dévier l'orbite : il fond. Une onde pour repousser l'autre Terre : elle se perd dans le vide.
+Dans le ciel, la deuxième Terre grossit. Semaine après semaine. Au début, ce n'est qu'une lune pâle. Puis elle occupe la moitié du ciel.
+Sur le tableau blanc de Reed, une colonne de jours barrés. Puis une deuxième. Puis une troisième.
+Reed s'effondre sur un tabouret.
+Reed
+C'est fini.
+Steve
+Pas encore. Chez moi, il y a des gens qui ont perdu la moitié de l'univers, et qui sont allés la rechercher. Un monde de plus ne leur fera pas peur.
+Reed
+Votre univers n'est même pas sur nos cartes…
+Steve
+Vous avez trouvé ma trace. Suivez-la dans l'autre sens.
+Reed lève la tête. Il regarde Sue. Elle tient Franklin contre elle.
+Il comprend ce qu'on lui demande : abandonner sa Terre. Laisser mourir ceux qu'il ne pourra pas emmener.
+INT. BAXTER BUILDING — LABORATOIRE — PLUS TARD
+Les autres chargent le vaisseau. Reed, seul, ouvre le canal une dernière fois.
+Reed
+Victor. On part. Il y a de la place pour toi. Réponds-moi.
+Rien. Il lance une recherche. Les dernières coordonnées de Victor s'affichent : son laboratoire, en Latvérie. À leur place, l'écran ne montre plus qu'une anomalie dimensionnelle. Une déchirure nette, déjà refermée.
+Désintégré ? Téléporté ? Parti de lui-même ? Les données ne disent rien.
+Reed copie tout sur un petit cristal de données et le glisse dans sa poche.
+EXT. BAXTER BUILDING — TOIT — NUIT
+Johnny, assis au bord du toit, les jambes dans le vide. L'autre Terre remplit la moitié du ciel. Sue s'assoit à côté de lui.
+Sue
+Tu as fait ton sac ?
+Johnny
+J'ai pas de sac. J'ai des vestes. Elles prennent feu.
+Elle attend. Elle le connaît.
+Johnny
+Il y a huit milliards de personnes en dessous, Suzie. Et demain, on va partir en leur faisant coucou par le hublot.
+Sue
+Je sais.
+Johnny
+Quelqu'un devrait rester. Leur dire au revoir. Leur dire que c'est pas leur faute.
+Sue
+Et ce quelqu'un, c'est toi ?
+Johnny
+Pourquoi pas ? Toute ma vie, j'ai été celui qui part le premier. Le premier en l'air, le premier dans les flammes, le premier à faire une blague. Juste une fois, j'aimerais être celui qui reste.
+Sue prend sa main. Elle est chaude, comme toujours.
+Sue
+Non.
+Johnny
+Suzie…
+Sue
+Tu es mon petit frère. Je t'ai appris à faire tes lacets. Je ne t'ai pas appris à mourir. Tu montes dans ce vaisseau.
+Johnny ne répond pas. Il regarde les lumières de la ville.
+Johnny
+(tout bas)
+Un jour, ce sera toi qui voudras rester. Et ce jour-là, j'aurai le droit de te dire non ?
+Sue ne répond pas. Elle garde sa main dans la sienne jusqu'à ce que les lumières de la ville commencent à s'éteindre, une à une.
+EXT. YANCY STREET — NUIT
+Une rue de briques, de linge qui sèche, d'escaliers de secours. Sur un mur, un graffiti délavé : une caricature de Ben, avec écrit en dessous « LA CHOSE PUE ».
+Ben avance dans la rue. Des gamins sont assis sur les marches. Ceux qui, pendant des années, lui ont jeté des tomates et des boulons.
+Gamin
+Hé, la Chose ! C'est vrai que vous partez ?
+Ben s'arrête. Les gamins se lèvent. Ils ne rient pas, ce soir.
+Ben
+Qui t'a dit ça ?
+Gamin
+Tout le monde. Ma mère dit que les héros s'en vont toujours en premier.
+Ben s'accroupit. Même accroupi, il est plus grand qu'eux.
+Ben
+Ta mère a raison. Et c'est pas juste.
+Gamin
+On peut venir ?
+Ben ouvre la bouche. Rien ne sort. Il regarde le graffiti sur le mur.
+Ben
+Vous savez quoi ? Il est raté, votre dessin. Mon nez est bien plus beau que ça.
+Le gamin rit, malgré lui. Ben retire sa vieille casquette, celle qu'il porte depuis toujours, et la pose sur la tête du gamin. Elle lui tombe jusqu'au menton.
+Ben
+Garde la rue pour moi.
+Gamin
+Jusqu'à quand ?
+Ben se relève. Il ne répond pas. Il part. Derrière lui, les gamins restent sur les marches, et personne ne lui lance rien.
+EXT. NEW YORK, TERRE-828 — CRÉPUSCULE
+Un vaisseau décolle. À son bord : les Quatre Fantastiques, Franklin, Steve, Peggy et James.
+En dessous, la ville. Au-dessus, l'autre Terre qui remplit tout le ciel.
+Reed regarde par le hublot jusqu'à ce qu'il n'y ait plus rien à regarder.
+INT. UN CHÂTEAU DE PIERRE — QUELQUE PART — NUIT
+Aucune indication de l'univers où l'on se trouve. Des instruments que personne d'autre ne possède : moitié machines, moitié grimoires. Des cartes du multivers gravées dans la pierre.
+Une main gantée de métal effleure un écran. Sur l'écran, un petit vaisseau quitte une Terre condamnée.
+À côté du vaisseau, un chiffre : 5. Cinq signatures à bord.
+Il y a huit passagers dans ce vaisseau. La machine ne le sait pas.
+La main ne fait rien pour l'arrêter. Elle note l'heure. Puis elle passe à l'écran suivant.
+Dans l'ombre, derrière le fauteuil, un homme en manteau de sorcier étudie une carte gravée dans la pierre. Son visage est caché par un masque de métal lisse, sans traits. Il ne parle pas.
+DEUXIÈME ACTE
+EXT. CIEL AU-DESSUS DE NEW YORK — TERRE-616 — JOUR
+Le vaisseau déchire l'atmosphère dans une traînée de feu.
+Un éclair. THOR l'intercepte en plein vol. Il s'agrippe à la coque et la force à ralentir.
+INT. VAISSEAU — CONTINU
+La porte saute. Thor entre, Stormbreaker à la main.
+Johnny s'enflamme. Ben se met devant Franklin et James. Sue lève un champ de force. Reed tend le bras vers Thor.
+Thor ne les regarde même pas. Il regarde Steve.
+Thor
+Non. C'est impossible.
+Steve
+Bonjour, Thor.
+Thor
+Steve Rogers est revenu. Vieux. Il a vécu toute sa vie dans le passé. Il a donné son bouclier à Sam Wilson. J'en ai entendu parler. Tout le monde en a entendu parler.
+Steve devient blême.
+Steve
+Il a… quoi ?
+Thor décroche Mjolnir de sa ceinture et le pose sur le sol du vaisseau, entre eux.
+Thor
+Alors on va régler ça comme des gens civilisés.
+Steve s'approche. Il hésite une seconde. Puis il referme la main sur le manche.
+Et il soulève Mjolnir.
+Thor le fixe longtemps. Il ne sourit pas.
+Thor
+Tu l'as déjà soulevé une fois. Contre Thanos. Je m'en souviens.
+Thor
+Ça ne me dit pas qui tu es. Le marteau se fiche des noms. Ça me dit seulement que tu le mérites.
+Steve
+Et ça te suffit ?
+Thor reprend Mjolnir. Il le soupèse, comme s'il venait de lui apprendre quelque chose.
+Thor
+Pour aujourd'hui.
+Steve
+Il n'est plus tout à fait le même. Le marteau.
+Thor
+Il a été brisé. Puis reforgé. C'était celui de Jane. (un temps) Quand elle est partie, il est revenu vers moi.
+Reed
+(à lui-même)
+Deux signatures…
+Tout le monde se tourne vers lui.
+Reed
+Vous ne vous êtes pas trompé de destination, Steve. Votre saut a ouvert deux branches. Dans la première, vous êtes arrivé en 1949. Elle a vécu sa vie. C'est le vieil homme dont il parle.
+Reed
+La seconde, personne n'aurait dû la voir. Une anomalie. Et quelqu'un l'a sortie de là avant qu'on l'efface. Jusqu'à mon monde.
+Steve
+Lequel des deux est le vrai ?
+Thor
+(désignant Mjolnir)
+Le marteau ne s'est jamais posé la question.
+Thor
+Mais qui t'a amené là-bas ?
+Steve regarde Peggy. Elle hoche la tête.
+Steve
+Ton frère.
+Thor se fige.
+Thor
+Loki est mort. Je l'ai vu mourir.
+Steve
+Pas celui-là. Celui-là tient le temps tout entier.
+Thor
+(un temps, plus bas)
+Celui-là aussi est mon frère.
+Un long silence. Le dieu du tonnerre a les yeux qui brillent.
+Thor
+(à voix basse)
+Il a fait ça. Pour toi.
+Steve
+(regarde James)
+Pour lui.
+INT. WATCHTOWER — NUIT
+La tour est pleine. SAM WILSON, avec le bouclier. JOAQUIN TORRES, le nouveau Faucon, perché sur une rambarde. Les THUNDERBOLTS, à l'écart, méfiants : YELENA BELOVA, RED GUARDIAN, JOHN WALKER, GHOST, et BOB, qui sourit trop poliment pour quelqu'un qui pourrait raser la ville. Et BUCKY BARNES. Shuri, arrivée du Wakanda. Namor, arrivé sans prévenir.
+Steve s'arrête dans le hall. Au mur, là où il y avait un grand A, il y a un W.
+Steve
+C'était la Tour Stark.
+Yelena
+Maintenant, c'est la Watchtower. Et nous, c'est les New Avengers.
+Sam
+(sans se retourner)
+Non.
+GHOST traverse le mur du couloir, s'arrête net devant Steve, le dévisage, et repart à travers le mur d'en face sans un mot.
+Bucky voit Steve entrer. Il ne bouge pas. Il ne dit rien. Il le regarde comme on regarde un fantôme.
+Bucky
+Je t'ai vu sur un banc. Vieux. Je t'ai dit au revoir.
+Steve
+C'était moi. Et c'était pas moi. C'est long à expliquer.
+Bucky
+On a le temps ?
+Steve
+Pas vraiment.
+Bucky s'approche. Il le serre contre lui, d'un bras de métal et d'un bras de chair.
+Steve
+(à voix basse)
+Mon fils s'appelle James.
+Bucky ne répond pas. Il ne peut pas.
+Sam et Steve face à face. Le bouclier entre eux.
+Sam
+Il m'a dit que c'était à moi, maintenant.
+Steve
+Il avait raison.
+Reed se place au centre de la pièce.
+Reed
+J'ai besoin de tout le monde. De tous ceux qui ont déjà porté ce nom.
+Sam
+On rappelle les Avengers. Tous.
+Steve
+Et Banner ?
+Sam
+Disparu. Après l'histoire avec le petit Spider-Man, on l'avait mis à l'abri, dans un bunker. Il cherchait un moyen de ne plus jamais se transformer. Il y a trois mois, le bunker était vide. Ses lunettes sur la table. Rien d'autre.
+INT. WATCHTOWER — SALLE D'ENTRAÎNEMENT — NUIT
+Sam, seul. Il lance le bouclier contre le mur. Il revient. Il le relance. Plus fort. Le bouclier revient. Plus fort encore.
+Steve est à la porte. Depuis un moment.
+Steve
+Tu le lances trop à plat.
+Sam
+Je le lance comme je veux.
+Steve
+C'est vrai.
+Sam rattrape le bouclier. Il le regarde. Puis il le tend à Steve.
+Sam
+Tiens.
+Steve
+Non.
+Sam
+Demain, au conseil, quand ça va mal tourner, ils vont tous chercher Steve Rogers des yeux. Autant que ce soit lui qui tienne le truc.
+Steve
+J'ai lu ce que tu as fait. La Maison-Blanche. Le Président, devenu un monstre rouge. Sans sérum.
+Sam
+J'étais pas tout seul.
+Steve
+On ne l'est jamais. C'est ça, le travail.
+Il repousse doucement le bouclier contre la poitrine de Sam.
+Steve
+La dernière fois que j'ai décidé pour tout le monde, je me suis réveillé dans le mauvais univers. Garde-le. Et garde la décision qui va avec.
+Sam
+Quelle décision ?
+Steve
+Tu la reconnaîtras. Ce sera le moment où ils te chercheront des yeux. Toi. Pas moi.
+Un temps. Sam fait tourner le bouclier sur son bras.
+Sam
+Tu le lançais trop à plat, toi aussi.
+Steve sourit.
+EXT. BROOKLYN — UNE RUE — NUIT
+Une rue de Brooklyn. Elle n'a plus rien de 1940 : des cafés, des vélos, des immeubles de verre. Steve et Bucky marchent. James, entre eux, une glace à la main.
+Ils s'assoient sur les marches d'un perron. James mange sa glace un peu plus bas, en comptant les taxis.
+Steve
+Tu étais au Congrès, d'après Sam.
+Bucky
+Député. Un costume. Des réunions. J'avais enfin une vie normale, Steve. Tu te rends compte ? Moi.
+Steve
+Et tu as démissionné.
+Bucky
+Quand ils ont commencé à parler de la fin du monde à la télévision, je me suis dit que ma place n'était pas dans une commission budgétaire.
+Un temps. Steve regarde James.
+Steve
+Buck. Je vais te demander quelque chose.
+Bucky
+Non.
+Steve
+Tu ne sais même pas ce que c'est.
+Bucky
+Je te connais depuis cent ans. C'est le ton que tu prends juste avant de faire quelque chose de stupide.
+Steve
+S'il m'arrive quelque chose, je voudrais que tu sois là pour lui. Son parrain. Comme on aurait dû l'être l'un pour l'autre, si on avait eu des enfants dans le bon siècle.
+Bucky ne répond pas. Il regarde James qui compte les taxis à voix haute. Il se trompe dans les chiffres.
+Bucky
+Il ne t'arrivera rien.
+Steve
+Promets.
+Un long moment.
+Bucky
+Je reste avec lui. Quoi qu'il arrive. Où qu'il soit.
+James
+(sans se retourner)
+Quarante-trois taxis !
+Bucky
+Quarante-deux. Le jaune, là, c'était une ambulance.
+James se retourne, vexé. Bucky sourit. Presque.
+INT. WATCHTOWER — ARCHIVES — NUIT
+Une petite salle sans fenêtre. Peggy, seule devant un écran. Elle a tapé son propre nom.
+MARGARET « PEGGY » CARTER. 1921 – 2016. Cofondatrice du S.H.I.E.L.D.
+Des photos. Une jeune femme en uniforme. Une femme de cinquante ans à la tête d'une agence. Une vieille dame dans un lit, à côté d'un bouquet.
+Puis une vidéo. Des funérailles à Londres. Une église. Un cercueil recouvert d'un drapeau. Et parmi les porteurs, un homme en costume noir. STEVE ROGERS. L'autre. Celui de ce monde. Les yeux rouges.
+Peggy arrête la vidéo sur son visage.
+Steve est entré sans bruit. Il voit l'écran. Il ne dit rien.
+Peggy
+Elle a fondé le S.H.I.E.L.D. Elle a eu une vie. Une vraie. Sans toi.
+Steve
+Je sais.
+Peggy
+Et lui, il a porté son cercueil.
+Steve
+Il est arrivé trop tard pour elle. Moi, je suis arrivé à l'heure.
+Peggy se tourne vers lui. Elle cherche quelque chose sur son visage. Elle le trouve.
+Peggy
+Tu es sûr de toi, Steve Rogers ? Ici, tout le monde a une autre version de nous.
+Steve
+Ici, ils ont un vieil homme sur un banc. Et une vieille dame dans un cercueil. (un temps) Moi, j'ai une femme qui tape son nom sur un ordinateur à minuit parce qu'elle a peur. Je garde la mienne.
+Elle rit malgré elle. Elle éteint l'écran.
+Peggy
+On va devoir apprendre à James que dans ce monde-là, sa mère est morte.
+Steve
+Dans ce monde-là, elle n'a jamais eu de fils. (un temps) C'est pour ça qu'on est partis.
+INT. WATCHTOWER — CUISINE COMMUNE — NUIT
+Une cuisine trop grande pour des gens qui ne savent pas cuisiner. Red Guardian fait des crêpes. Personne ne lui en a demandé.
+Au bout de la table, Red Guardian pose le coude devant Ben.
+Red Guardian
+Bras de fer. Le Russe contre le caillou.
+Ben soupire. Ils s'empoignent. La table se fend en deux.
+Red Guardian
+Match nul.
+Ben
+J'avais pas commencé.
+Namor, debout près de la fenêtre. Il n'a touché à rien.
+Red Guardian
+Tu ne manges pas, le poisson ?
+Namor
+Je ne mange pas avec des gens qui pourraient me trahir demain.
+Red Guardian
+Alors tu ne manges jamais avec personne !
+Namor le regarde. Le coin de sa bouche bouge. Presque.
+Peggy, une tasse de thé à la main, observe Walker qui raconte une histoire trop fort à des gens qui ne l'écoutent pas.
+Peggy
+(à Yelena)
+Celui-là. Il veut qu'on l'aime.
+Yelena
+Vous avez deviné ça en dix secondes ?
+Peggy
+J'ai passé une guerre entière avec des garçons comme lui. Les meilleurs soldats. Les pires après.
+Walker se tourne vers Sam, qui vient d'entrer, le bouclier dans le dos.
+Walker
+Demain, quand il faudra commander, ce sera qui ? Toi ? Ou le papy ?
+Yelena
+John.
+Walker
+Quoi ? C'est une vraie question.
+Sam
+Moi.
+Steve, adossé à la porte, ne dit rien. Il hoche la tête. Walker n'insiste pas.
+Bucky s'assoit à côté de Yelena.
+Yelena
+Monsieur le député.
+Bucky
+Démissionnaire.
+À l'écart, au bout de la table, Bob. Seul. Les ampoules au-dessus de lui baissent un peu chaque fois qu'il respire trop vite.
+James s'assoit à côté de lui, avec son assiette.
+James
+Tu as peur de quoi ?
+Bob
+De moi.
+James
+Mon père aussi, il dit ça, des fois.
+Bob
+C'est vrai ?
+James
+Non. Mais ça avait l'air de te faire du bien.
+Bob rit. Un vrai rire. Les ampoules se rallument d'un coup.
+Red Guardian
+(de loin, fier)
+Il est modeste ! Une fois, il a avalé New York !
+Bob
+(tout bas, à James)
+C'est vrai. Je l'ai mise dans le vide. Le vide, je connais. Mais je l'ai rendue.
+Sue passe derrière eux, Franklin dans les bras. Franklin, quatre ans, tend la main vers Bob. Bob n'ose pas. Puis il tend un doigt. Franklin l'attrape et ne le lâche plus.
+Sue les regarde. Elle ne dit rien. Elle s'en souviendra.
+Steve, à la porte, regarde toute la pièce. Des gens qui ne se connaissaient pas hier. Qui se disputent. Qui rient.
+Il connaît ce bruit. C'était le bruit de la tour, avant.
+EXT. WATCHTOWER — TOIT — NUIT
+Le vent. La ville en dessous. THOR, seul au bord du toit, Stormbreaker à la main. Il n'a pas dit un mot depuis le vaisseau.
+Steve le rejoint. Il ne dit rien non plus, pendant un long moment.
+Thor
+Je l'ai pleuré trois fois. Sur Asgard. Sur Svartalfheim. Sur le vaisseau, quand Thanos…
+Thor
+(un temps)
+Et pendant tout ce temps, il était là-haut. Seul. À tenir tout ce qui existe pour que nous puissions continuer à exister.
+Steve
+Il ne pouvait pas venir.
+Thor
+Je sais. C'est ça le pire. Il est vivant, et je ne peux pas le ramener.
+Un grondement, très loin. Pas un orage. Le ciel lui-même. Pendant une seconde, Thor voit à travers : des racines de lumière, immenses, qui tremblent.
+Thor
+Ses branches tremblent.
+Steve
+Tu y vas seul.
+Thor
+C'est mon frère.
+Steve
+Alors pose-lui une question pour moi.
+Thor
+Laquelle ?
+Steve
+Il m'a donné onze ans. La TVA ne m'a jamais trouvé. Demande-lui si on peut les donner à quelqu'un d'autre.
+Thor
+(un temps)
+Tu veux rendre un cadeau de Loki. Personne n'a jamais essayé. En général, on court.
+Steve
+Et reviens.
+Thor lève Stormbreaker. Le Bifrost s'ouvre. Mais au lieu de monter, la lumière s'enfonce, et suit les racines.
+EXT. LES RACINES D'YGGDRASIL — HORS DU TEMPS
+Un paysage qui n'en est pas un. Des racines de lumière verte, chacune grosse comme une montagne, chacune faite de temps. Thor marche dessus. Sous ses pieds défilent des vies, des guerres, des mondes.
+Par endroits, une racine noircit, se fend, et s'éteint.
+Thor s'arrête. Sous ses pieds, une racine plus claire que les autres. Il y voit un jardin.
+EXT. ASGARD — JARDINS DU PALAIS — IL Y A TRÈS LONGTEMPS
+Un jardin doré. Des fontaines. THOR, huit ans, une épée de bois à la main, poursuit LOKI, son petit frère, à travers les haies.
+Thor enfant
+Tu ne m'échapperas pas, mon frère !
+Loki s'arrête au milieu d'une allée. Il sourit. Un petit serpent vert apparaît à ses pieds.
+Loki enfant
+Regarde, Thor. Un serpent.
+Thor enfant
+J'adore les serpents !
+Thor ramasse le serpent. Le serpent redevient Loki, d'un coup, et lui plante un petit couteau dans la main.
+Thor hurle. Loki éclate de rire.
+Sur un banc, FRIGGA a tout vu. Elle ne gronde personne. Elle prend la main de Thor, souffle dessus. La blessure se referme.
+Frigga
+Loki. Viens ici.
+Loki approche, méfiant. Frigga les prend tous les deux contre elle.
+Frigga
+Un jour, l'un de vous deux portera un poids que l'autre ne pourra pas porter.
+Thor enfant
+Ce sera moi. Je suis le plus fort.
+Frigga
+(souriant)
+La force n'a rien à voir là-dedans, mon chéri.
+Loki ne dit rien. Il regarde sa mère. Il est le seul des deux à avoir compris.
+EXT. LES RACINES D'YGGDRASIL — HORS DU TEMPS
+Thor, seul sur la racine. Il regarde la paume de sa main. Une minuscule cicatrice, qu'il n'avait jamais remarquée.
+Thor
+(tout bas)
+Tu le savais déjà, Mère.
+Il repart, plus vite.
+INT. LA CITADELLE, AU-DELÀ DU TEMPS — CONTINU
+Le trône. L'arbre. Et LOKI, assis, les bras tendus, des branches enroulées autour des doigts. Le vrai, cette fois. Pas de projection.
+Il ouvre les yeux. Il voit Thor. Il ne bouge pas : il ne peut pas.
+Thor
+Tu aurais pu me le dire.
+Loki
+Je n'avais pas exactement le loisir de passer te voir.
+Thor
+Tu as porté tout ça seul.
+Loki
+C'était nécessaire.
+Thor
+Tu es mon frère. Tu n'as jamais eu à mériter que je vienne te chercher.
+Loki ne répond pas tout de suite.
+Loki
+Tu as frappé avant d'entrer. Tu es malade ?
+Thor
+J'ai appris les bonnes manières. Il fallait bien que l'un de nous deux s'y mette.
+Un petit sourire de Loki. Puis une branche tremble violemment. Le bras de Loki tremble avec elle. Il serre les dents.
+Thor
+Combien de temps peux-tu tenir ?
+Loki
+Je ne sais pas.
+Thor
+Alors on va trouver une solution.
+Loki
+Il n'y a pas de solution qui me permette de partir. Si je lâche les branches, elles s'effondrent.
+Thor fait un pas vers le trône. Puis s'arrête. Il comprend : il peut retrouver son frère. Il ne peut pas le ramener à la vie qu'ils avaient.
+Loki
+Ne fais pas cette tête. Tu vas faire trembler le multivers plus que moi.
+EXT. LES RACINES D'YGGDRASIL — PLUS TARD
+Thor repart le long d'une racine. Il s'arrête.
+Quelqu'un l'attend. Debout sur la racine, là où personne ne devrait pouvoir se tenir. Une cape verte. Un masque de métal. DOOM.
+Doom
+Le fils d'Odin. On t'entend arriver depuis trois univers.
+Thor
+Et toi, on ne t'entend pas du tout. Qui es-tu ?
+Doom
+Quelqu'un qui a étudié l'héritage de ton père. Et ce que les fils font d'un pouvoir qu'ils ne comprennent pas.
+Thor
+Tu parles beaucoup pour quelqu'un qui se cache derrière un masque.
+Doom
+Et tu plaisantes beaucoup pour quelqu'un qui a perdu presque tout ce qu'il aimait.
+Thor s'avance. Des éclairs courent sur Stormbreaker.
+Thor
+Mon frère n'est pas un sujet de conversation.
+Doom
+Alors parlons d'arithmétique. Ton frère porte le multivers sur ses épaules. Combien de temps crois-tu qu'il tiendra ?
+Thor
+Tout le monde m'a dit qu'il était mort. Trois fois. Je l'ai retrouvé trois fois.
+Doom
+Tu cours après ceux que tu aimes comme un chien après une charrette. Un jour, la charrette tombe dans le ravin. Et le chien avec.
+Thor
+Tu parles comme quelqu'un qui n'a jamais couru après personne.
+Doom ne répond pas. Il regarde Thor encore un instant, comme on mesure quelque chose.
+Derrière lui, dans l'ombre de la racine, une silhouette en manteau de sorcier, le visage caché par un masque lisse. Thor ne l'avait pas vue.
+Thor
+Et lui ? Qui est ton serviteur ?
+Doom
+Un homme qui a déjà essayé de sauver tout le monde.
+La silhouette trace un cercle dans l'air. Des étincelles orange. Un passage s'ouvre, crépitant. Doom le franchit. Le sorcier masqué le suit. Le cercle se referme. Il n'y a plus personne.
+Thor reste seul sur la racine, avec une question qu'il n'avait jamais eu besoin de se poser : la force suffit-elle à sauver ceux qu'on aime ?
+INT. LE CHÂTEAU DE PIERRE — NUIT
+La main gantée. Des centaines d'écrans : des Terres qui se rapprochent, des racines qui s'éteignent, plus vite que tous les calculs de Reed. Doom les regarde l'une après l'autre.
+Sur un écran à part, une Terre rétro-futuriste. Des voitures volantes au-dessus d'une ville. TERRE-828. L'enregistrement date de quelques jours. Une autre Terre la touche. Une lumière blanche. Plus rien.
+Doom relance l'enregistrement. Il le regarde encore jusqu'au bout. Sur la console, à côté de sa main, un fichu de femme, brodé à la main, brûlé sur un coin. Il pose deux doigts dessus.
+Doom
+(aux sorcières, sans se retourner)
+La Latvérie comptait onze millions d'âmes. Je les ai laissées derrière moi. Retenez le chiffre. Il faudra bien que quelqu'un s'en souvienne.
+Il éteint l'écran. Il ne garde pas le fichu sur la console. Il le noue à son poignet, sous le gant.
+Un seul point, sur une seule Terre, ne bouge pas. Tout tremble autour de lui. Lui, jamais.
+Doom le regarde très longtemps.
+Derrière lui, les trois femmes encapuchonnées attendent, immobiles.
+Doom
+Trouvez-le.
+Elles s'inclinent ensemble, sans un bruit.
+Au fond de la salle, derrière une vitre épaisse, un homme en lunettes, les tempes grises, un bracelet de métal au poignet. Il dessine un gant sur une feuille, l'efface, recommence. Il regarde les mêmes écrans que Doom.
+Plus loin, dans une alcôve de pierre, une femme est allongée sur un lit de roche, immobile, les poignets entourés de runes qui brillent comme des chaînes. Une robe rouge sombre, couverte de poussière. Les trois sorcières se relaient près d'elle. Chaque fois que ses doigts bougent, les écrans de Doom grésillent.
+EXT. UN UNIVERS EFFACÉ — HORS DE TOUT
+Une ville. Ou ce qu'il en reste. Tout est gris. Pas un gris de cendre : un gris de page blanche. Les immeubles n'ont plus de fenêtres, plus de portes. Juste des formes. Pas de vent. Pas de son.
+Les trois sorcières marchent dans la rue. Leurs pas ne font aucun bruit.
+Au milieu d'un carrefour, un banc. Sur le banc, un homme. Le seul point de couleur de tout cet univers : un pull marron trop grand, une barbe de plusieurs mois, des lèvres qui bougent. OWEN REECE. Il chante tout bas une chanson dont il a oublié la moitié des paroles.
+Les sorcières s'arrêtent autour de lui. Owen lève les yeux. Il sursaute. Il se met à pleurer.
+Owen
+Vous êtes réelles ? Vous êtes… en couleur.
+Elles ne répondent pas. Elles s'écartent. Un cercle d'étincelles orange s'ouvre dans l'air. Doom en sort. Derrière lui, le sorcier masqué reste au bord du passage.
+Doom s'approche. Il s'assoit sur le banc, à côté d'Owen. Comme un vieil ami.
+Doom
+Que s'est-il passé ici ?
+Owen
+Ils sont venus. Ils étaient grands. Plus grands que le ciel. Ils n'ont rien dit. Ils ont tout regardé. Longtemps. Et puis il n'y a plus eu de couleurs. Plus de bruit. Plus de gens.
+Owen
+(un temps)
+Sauf moi.
+Doom
+Pourquoi pas vous ?
+Owen
+Je sais pas. J'ai toujours été comme ça. Quand je touche quelque chose, ça reste comme c'est. Ça bouge plus. Ma mère disait que j'étais têtu.
+Doom baisse les yeux. Le banc, sous Owen, a gardé sa peinture verte écaillée. Un petit cercle autour de l'homme, où le monde existe encore.
+Doom
+Comment vous appelez-vous ?
+Owen cherche. Longtemps. Sa bouche s'ouvre. Rien ne vient.
+Owen
+Je… je sais plus.
+Doom
+Owen. Owen Reece.
+Owen le fixe. Il hoche la tête, les larmes aux yeux.
+Owen
+Oui. Oui, c'est ça.
+Doom se lève. Il lui tend sa main gantée.
+Owen
+Il y avait une fille. Marsha. Quand je lui tenais la main, elle restait en couleur, elle aussi. Et puis… j'ai lâché.
+Doom
+Aidez-moi, Owen. Et tout ce que vous désirez vous sera rendu.
+Owen
+(un souffle)
+Marsha ?
+Doom
+Tout.
+Doom
+Venez, Owen. Vous n'êtes plus seul.
+Owen prend la main. Ils entrent dans le cercle orange. Derrière eux, le banc devient gris.
+EXT. AU PIED DES RACINES — UN LIEU SACRÉ — HORS DU TEMPS
+Une clairière de pierre noire, là où les racines plongent dans le vide. Des runes asgardiennes à moitié effacées. Le vent. Pas de musique.
+Thor dépose Stormbreaker devant lui. Puis Mjolnir. Il s'agenouille.
+Thor
+Père… J'ai cru qu'être digne, c'était gagner. J'ai gagné beaucoup de batailles. J'ai perdu Asgard. J'ai perdu Mère. J'ai pleuré mon frère trois fois, et je viens de le retrouver enchaîné à un arbre.
+Thor
+Je ne te demande pas d'être invincible. Je te demande de ne plus jamais arriver trop tard.
+Thor
+S'il y a un prix, prends-le sur moi.
+Un silence profond. Thor baisse la tête.
+Thor
+Père… si tu m'entends, je suis prêt.
+Les racines réagissent. Des éclairs s'enroulent autour de lui. Une magie très ancienne s'éveille dans la pierre. Elle ne donne rien. Elle attend.
+Thor comprend ce qu'on lui demande.
+Il retire son œil artificiel, celui qu'un raton laveur lui a donné un jour. Il le pose sur la pierre. Il lui reste un œil. Comme son père.
+Puis il pose la main sur son bras droit. Le bras qui a tenu Mjolnir, Stormbreaker, le corps de sa mère, celui de son frère.
+On ne voit rien d'autre que son visage. La douleur passe dessus. La détermination reste.
+Un œil et un bras : la moitié de ce qui faisait de lui un guerrier.
+Une lumière dorée s'ouvre au milieu des racines.
+ODIN se tient devant lui. Pas un fantôme venu tout régler. Un père qui a attendu que son fils comprenne.
+Odin
+Relève-toi, mon fils.
+Thor
+Père…
+Odin
+J'ai donné un œil pour savoir. Tu as donné le tien pour les autres.
+Odin
+(il s'approche)
+On m'a appelé le Père de Tout. Tu viens de faire ce que je n'ai jamais su faire.
+Thor
+Je ne veux pas être roi.
+Odin
+(une main sur son épaule)
+Je le sais. C'est pour ça que tu es prêt.
+Thor
+Je ne peux pas sauver tout le monde.
+Odin
+J'ai essayé, une fois. J'ai enfermé ta sœur pour ça. Ne fais pas comme moi.
+Odin
+(un temps)
+Sauve ceux que tu peux. Et apprends le nom des autres.
+L'énergie dorée traverse Thor. Des runes anciennes s'allument sur sa peau. La Force d'Odin s'éveille en lui. Le vent se tait.
+Il ne retrouve ni son œil, ni son bras. Le sacrifice reste.
+Odin
+Ne deviens pas moi, mon fils. Deviens ce que ta mère voyait quand tu dormais.
+Odin disparaît dans la lumière du Valhalla.
+Thor se relève. Il regarde le monde d'un seul œil, comme Odin avant lui. Il tend sa main restante. Stormbreaker se soulève de la pierre et vient s'y loger. Mjolnir monte à son tour et reste suspendu à côté de lui, porté par la Force d'Odin.
+INT. LA CITADELLE, AU-DELÀ DU TEMPS — PLUS TARD
+Loki sur son trône. Il sent quelque chose avant de le voir. Thor entre. Les runes. La manche vide. Un bandeau sur l'œil que Rocket lui avait donné.
+Loki
+Qu'est-ce que tu as fait ?
+Thor
+J'ai parlé à Père.
+Loki
+Et il t'a donné son pouvoir ?
+Thor
+Il m'a donné une responsabilité.
+Loki
+(regarde le bras manquant, puis son visage)
+Tu as sacrifié tout ça pour une puissance dont tu ne sais même pas si elle suffira ?
+Thor
+Non. Je l'ai sacrifié parce que je ne voulais plus être celui qui arrive trop tard.
+Loki se tait.
+Thor
+Je ne peux pas te libérer aujourd'hui. Je ne peux pas porter ce que tu portes. Mais je peux me battre pour que tu n'aies pas à le porter éternellement.
+Loki
+Tu viens de faire la chose la plus stupide de ta vie. Et tu as eu une très longue vie.
+Thor
+Tu m'as manqué aussi.
+Un temps. Thor se souvient de quelque chose.
+Thor
+Le capitaine. Celui que tu as caché. Il demande si ce que tu lui as donné peut servir à quelqu'un d'autre.
+Loki le regarde longtemps. Pour la première fois, il a l'air surpris.
+Loki
+Personne ne m'a jamais rendu un cadeau.
+Loki
+Dis-lui que le fil ne se coupe pas. Il se donne. Une fois. À une seule chose. Ce qu'il touchera laissera sa trace dans le monde qui meurt, et partira sans elle.
+Thor
+Invisible.
+Loki
+Ce qui part, oui. Pas la porte par laquelle on part. Une porte, ça se voit toujours. (un temps) Et dis-lui le reste. Quand il l'aura donné, tout le monde le verra. Lui. Sa femme. Son fils. Tout le monde.
+Thor
+Il le fera quand même.
+Loki
+Je sais. C'est pour ça que je l'ai caché.
+Thor le regarde de son seul œil. Ils se regardent. Cette fois, Loki n'est plus tout à fait seul.
+EXT. LES RACINES D'YGGDRASIL — CONTINU
+Sur le chemin du retour, Doom est de nouveau là. Il observe les runes, la manche vide.
+Doom
+Tu as payé très cher pour ce pouvoir.
+Thor
+Il n'était pas à vendre.
+Doom
+Tout se paie. Moi, je lis la facture avant de signer.
+Thor
+Moi, je ne lis pas. Je paie. Et après, je vais frapper celui qui a envoyé la facture.
+Doom
+(un temps)
+Alors tu vas aimer ce que j'ai apporté.
+Il baisse les yeux. À ses pieds, sur la racine, un marteau. Noir. Le manche enveloppé d'un cuir usé. La tête gravée de runes que Thor ne connaît pas.
+Thor
+Ce n'est pas Mjolnir.
+Doom
+C'était Mjolnir. Dans un univers qui n'existe plus. Son Thor avait tout perdu. Il a cessé de se croire digne. Et le marteau a changé pour lui.
+Doom
+Il ne se lève que pour ceux qui ont renoncé. Le jour où le tien te refusera, celui-ci t'attendra.
+Thor
+Ce jour-là n'arrivera pas.
+Doom
+Ton père le croyait aussi. Il a fini par enfermer sa propre fille.
+Thor ne touche pas au marteau noir. Doom disparaît. Le marteau aussi.
+Thor ne repart pas tout de suite. Il se retourne vers la citadelle, s'assoit sur la racine, Stormbreaker en travers des genoux. Tant que cet homme peut venir jusqu'ici, son frère n'est plus seul en sécurité. Il reviendra monter la garde.
+INT. WAKANDA — LABORATOIRE DE SHURI — NUIT
+Le laboratoire de la Panthère noire, sous la montagne. Shuri est seule, devant un hologramme. En face d'elle, Reed, en projection depuis la Watchtower.
+Reed
+Les coordonnées de Victor. Je les ai suivies. Il y a une incursion en cours, très loin. Deux univers qui ne sont pas les nôtres. On peut regarder.
+Shuri
+Regarder quoi ?
+Reed
+La fin.
+L'hologramme s'ouvre. Deux Terres, l'une au-dessus de l'autre, si proches que leurs atmosphères se touchent. Des éclairs entre les deux. Des continents qui se fissurent.
+Shuri zoome sans le vouloir. Une ville. Des gens dans les rues. Ils regardent en l'air, exactement comme tout le monde.
+Shuri
+Ils sont combien ?
+Reed
+Sur chaque Terre ? À peu près autant que nous.
+Les deux Terres se touchent. Pas d'explosion. Juste une lumière blanche, et un silence que le laboratoire tout entier semble entendre. Quand la lumière disparaît, il n'y a plus rien. Pas même des débris.
+Shuri ne bouge pas. Elle ne pleure pas. Elle note l'heure, comme on le lui a appris.
+Shuri
+Combien de temps, entre le contact et la fin ?
+Reed
+Trois heures et onze minutes.
+Shuri
+Et pour nous ?
+Reed
+Quand ce sera notre tour, on le verra arriver pendant des semaines. C'est presque pire.
+Shuri éteint l'hologramme. Dans le noir, seule la lueur bleue des perles kimoyo autour de son poignet.
+Shuri
+Mon frère aurait trouvé. Il trouvait toujours avant moi. Et il me laissait croire que c'était moi.
+Reed
+Tu y crois encore ?
+Shuri
+Tous les jours. C'est pour ça que je travaille.
+Shuri
+Ma mère disait que le Wakanda avait survécu à tout parce qu'il savait se cacher.
+Reed
+On ne peut pas se cacher de ça.
+Shuri
+Non. Mais on peut construire quelque chose qui survive. (un temps) Il me faut du vibranium. Beaucoup plus que ce que nous avons.
+Elle sait déjà où le trouver. Ça ne lui fait pas plaisir.
+INT. TALOKAN — LA SALLE DU VIBRANIUM — SOUS L'OCÉAN
+Une caverne immense, au fond de l'Atlantique. Les murs brillent d'un bleu profond. Partout, des veines de vibranium, assez pour construire une ville.
+SHURI, dans une combinaison qui l'aide à respirer, suit NAMOR sur une passerelle de pierre. Des guerriers de Talokan s'écartent sur leur passage, sans baisser les yeux.
+Shuri pose la main sur une veine de vibranium. Elle vibre sous ses doigts.
+Shuri
+Il me faut assez de métal pour une coque qui traverse le néant.
+Namor
+Prends ce qu'il te faut.
+Shuri
+Combien ?
+Namor
+Rien. (un temps) Si ton bateau part sans mon peuple, il ne restera de Talokan qu'une chanson. Je veux qu'il reste au moins quelqu'un pour la chanter.
+Shuri le regarde longtemps.
+Shuri
+Il n'y aura pas de place pour toi.
+Namor
+Je sais. Je ne te l'ai pas demandée.
+Il se détourne. Il regarde ses guerriers, ses enfants qui nagent dans les canaux, les lumières bleues de sa cité.
+Namor
+Un roi ne part pas. Il reste et il regarde son peuple jusqu'au bout. Ta mère le savait.
+EXT. KAMAR-TAJ — NÉPAL — NUIT
+La neige. Les toits. Des cours d'entraînement vides : la moitié des sorciers sont partis garder les sanctuaires.
+SHURI monte les dernières marches, essoufflée, dans un manteau wakandais. Un sorcier lui ouvre la porte sans un mot.
+Dans la cour, une jeune fille s'entraîne seule. Elle frappe l'air du poing. Une étoile de lumière s'ouvre. Elle la referme. Elle recommence. AMERICA CHAVEZ. Veste en jean, cheveux attachés.
+Assis sur un muret, SHANG-CHI la regarde, ses dix anneaux autour des avant-bras. Il mange des nouilles dans un gobelet.
+Shang-Chi
+Elle fait ça depuis six heures.
+Shuri
+C'est elle que je viens voir.
+America
+(sans se retourner)
+Non.
+Shuri
+Je n'ai encore rien demandé.
+America
+Vous allez me demander d'ouvrir une porte. Tout le monde me demande d'ouvrir une porte. La dernière fois, une sorcière a voulu m'arracher mon pouvoir pour aller retrouver ses enfants.
+Shuri
+Je ne veux pas ton pouvoir. Je veux ton avis.
+America se retourne. Méfiante. Shuri fait glisser ses perles kimoyo : un hologramme s'allume entre elles.
+Shuri
+Ça, c'est un univers. Ça, c'en est un autre. Ils se touchent. Je veux construire un bateau qui passe entre les deux. Mais entre les deux, il n'y a rien. Et mes calculs disent que tout ce qui entre dans ce rien… disparaît.
+America regarde l'hologramme longtemps.
+America
+C'est faux.
+Shuri
+Mes calculs ne sont jamais faux.
+America
+Vos calculs n'y sont jamais allés. Moi, si. Une fois. Quand j'étais petite. Avec mes mères. Le rien, c'est pas vide. C'est froid. Et ça te regarde. Mais on en ressort.
+Shuri
+Tu pourrais l'ouvrir pour un vaisseau ?
+America
+Je sais pas. J'ai jamais essayé avec un truc plus gros qu'un bus.
+Shang-Chi
+C'était mon bus.
+Soudain, les dix anneaux de Shang-Chi s'éteignent. Tous en même temps. Une seconde. Puis ils se rallument.
+Shang-Chi pose son gobelet.
+Shuri
+C'était quoi, ça ?
+Shang-Chi
+Ça fait ça depuis un mois. Wong a commencé à compter. Puis il est reparti.
+Il montre le mur du temple. Couvert de petits traits à la craie. Des centaines.
+Shang-Chi
+Chaque fois qu'ils s'éteignent, quelque part, un univers n'existe plus.
+Il ramasse la craie. Il ajoute un trait. Shuri ne dit plus rien.
+Shuri
+Où est Wong ?
+Shang-Chi
+Il cherche encore Strange. Il y a deux ans, une femme est venue le chercher. Cheveux noirs. Manteau violet. Elle a parlé d'une incursion. Ils sont partis par une déchirure. Personne ne les a revus.
+America regarde le mur. Puis Shuri.
+America
+Votre bateau. Il y a combien de places ?
+Shuri
+Pas assez.
+America
+Il y en a jamais assez.
+Elle enfile sa veste.
+America
+On y va.
+Shang-Chi
+Je viens aussi.
+INT. WATCHTOWER — LABORATOIRE — NUIT
+Reed seul. Il branche le cristal de données. Les coordonnées de Victor. La déchirure. Il lance un signal dedans, comme on jette une bouteille à la mer.
+Rien. Il soupire, se retourne.
+Quelqu'un est assis dans l'ombre, au fond du laboratoire. Comme s'il avait toujours été là.
+Victor
+Tu as gardé mes coordonnées.
+Reed
+Victor…
+Victor se lève. La lumière touche un masque de métal. Reed reste immobile.
+Reed
+Pourquoi tu as refusé de m'aider ?
+Victor
+Tu voulais sauver chaque monde, Reed. Même quand tu savais que c'était impossible.
+Reed
+Et toi, tu voulais quoi ?
+Victor
+Qu'un de nous deux regarde la fin en face.
+Reed
+Où tu étais ?
+Victor
+Là où tes instruments ne regardent pas.
+Reed
+Je vais réunir tout le monde. Trouver des solutions. Et s'il n'y en a pas…
+Victor
+Une bombe. Je sais. Ça ne suffira pas.
+Reed le fixe. Il n'en a encore parlé à personne.
+Reed
+Alors aide-moi. Une fois. Comme à l'université.
+Victor
+À l'université, c'est moi qui ne t'ai pas écouté. (un temps) Je t'aide déjà. Tu ne le sais pas encore.
+Reed baisse les yeux une seconde vers le cristal, qui clignote. Quand il relève la tête, le fond du laboratoire est vide.
+Coupe.
+TROISIÈME ACTE
+INT. SALLE DU CONSEIL — NUIT — PRÉSENT
+Retour à la grande table. Reed vient de finir de parler. Personne ne bouge.
+Autour de lui : SUE, BEN, JOHNNY. SHURI, en civil, une tablette sur les genoux. NAMOR, droit comme un roi qui n'a pas été invité. AMERICA CHAVEZ, en veste de Kamar-Taj, les pieds sur une chaise. SHANG-CHI à côté d'elle. SCOTT LANG, qui a pris trop de biscuits. SAM WILSON, le bouclier contre sa jambe. JOAQUIN TORRES. STEVE. BUCKY, appuyé au mur. Et, en bout de table, les THUNDERBOLTS : YELENA, WALKER, RED GUARDIAN, GHOST, BOB.
+Une chaise vide. Celle de Thor.
+Ben
+Donc. Pour résumer. On va tous mourir.
+Reed
+Pas forcément tous.
+Ben
+Ah. Merci. Ça va beaucoup mieux.
+Reed pose la main sur la table. Un hologramme s'allume : trois cercles.
+Reed
+On n'aura pas une seule chance. Alors on travaille sur trois fronts en même temps.
+Il touche le premier cercle.
+Reed
+Le premier, c'est un radeau.
+Walker
+Un bateau ?
+Reed
+Un abri. Si les incursions continuent, il n'y aura peut-être plus aucune Terre où aller. Le Radeau ne va nulle part. Il sert à survivre au moment où il ne restera rien.
+Red Guardian
+Comme Noé ! Avec les animaux !
+Ben
+On a déjà la Chose. C'est bon.
+Reed
+Noé avait une promesse : la terre reviendrait. Nous, on construit le bateau sans.
+Shuri
+Et c'est là que ça coince. Dans le néant, il n'y a pas d'espace. Rien pour avancer, rien pour flotter. Un moteur a besoin de quelque chose contre quoi pousser.
+Reed se tourne vers America.
+Reed
+Sauf elle.
+America
+Je n'ai rien dit.
+Reed
+Tes portails ne vont pas d'un univers à un autre. Ils traversent ce qui les sépare. Pendant une fraction de seconde, tu existes là où rien n'existe.
+America
+Ça fait mal, d'ailleurs. Merci de demander.
+Shuri
+Si on construit la coque autour de son énergie, le Radeau ouvre un passage et reste dedans. Une bulle, dans le vide.
+America
+Et si je lâche ?
+Reed ne répond pas tout de suite.
+Reed
+Alors on retombe dans ce qui reste. S'il reste quelque chose.
+America baisse les yeux. Shang-Chi pose la main sur la table, près de la sienne, sans la toucher.
+Shang-Chi
+Elle ne lâchera pas.
+America
+Tu n'en sais rien.
+Shang-Chi
+Non. Mais toi non plus.
+America
+(à Reed, sans le regarder)
+Puisqu'on parle de portails. Kamar-Taj a perdu un anneau de transport il y a deux mois. Quelqu'un s'en est servi depuis. Plusieurs fois. En Latvérie.
+Reed
+(un temps)
+En Latvérie.
+America
+Et le dernier sorcier qui est parti de Kamar-Taj sans prévenir, c'est Strange. Une femme est venue le chercher. Personne ne l'a revu.
+Reed ne répond pas. Il range l'information quelque part. On le voit faire.
+Scott lève la main. À moitié.
+Scott
+Petite question. Combien de places ?
+Reed regarde America. C'est elle qui répond.
+America
+Je peux tenir une bulle autour de douze personnes. Peut-être treize, si personne ne respire.
+Reed
+Douze.
+Le mot tombe sur la table. Tout le monde fait le calcul. Personne ne le dit.
+Sam
+Et les gens ?
+Reed
+Les gens, on les sauve ici. Tant qu'il y a un ici. Le Radeau n'est pas un canot de sauvetage, Sam. Douze places ne sauvent personne. Elles gardent en vie ceux qui pourront encore faire quelque chose, de l'autre côté.
+Sam
+Des gens comme nous.
+Reed
+Des gens qui savent se battre dans un endroit qui n'existe pas.
+Sue ne dit rien. Sa main se pose sur la chaise vide à côté d'elle, à la hauteur d'un enfant de quatre ans. Reed le voit. Il continue.
+Scott
+Moi, je peux aider pour le vide. Enfin, pour la coque. Hank Pym a fabriqué des régulateurs pour qu'on ne se désagrège pas dans le monde quantique. Je suis resté cinq heures là-dedans. Dehors, il s'était passé cinq ans.
+Reed
+Les régulateurs peuvent garder la coque entière. Vous êtes dans l'équipe.
+Reed touche le deuxième cercle.
+Reed
+Deuxième équipe : les incursions. Chaque fois qu'une Terre apparaîtra dans un ciel, quelqu'un devra être là. Observer. Comprendre. Gagner du temps.
+Reed
+Johnny. Sam. Steve. Joaquin.
+Reed
+Sam commande. Je donne les données. Lui prend les décisions sur le terrain.
+Walker ricane, juste assez fort.
+Reed se tait un moment. Il choisit ses mots.
+Reed
+Troisième équipe. Si un jour il n'y a plus de temps, plus de solution, et qu'il ne reste que deux choix, disparaître ou survivre… alors il faut que le deuxième existe.
+Namor
+(souriant)
+Une bombe.
+Reed
+Une charge d'antimatière. Assez puissante pour détruire une planète.
+Namor
+Mon peuple s'en chargera. Talokan sait garder un secret sous l'eau.
+Shuri
+Si cette bombe sert un jour, ce ne sera pas toi qui appuieras.
+Namor
+Alors qui ? Toi ? (un temps) Tu en serais incapable. Moi, j'en suis capable. C'est pour ça que tu as besoin de moi à cette table.
+Shuri ne répond pas. Elle sait qu'il a raison. C'est ce qui l'effraie.
+Au bout de la table, Yelena lève la main.
+Yelena
+Le sale boulot, c'est un peu notre spécialité.
+Red Guardian
+C'est vrai. Nous sommes très sales. Dans le bon sens.
+Bucky regarde Steve. Steve regarde Bucky. Aucun des deux ne dit rien.
+Puis tous les regards se tournent vers Steve.
+Steve
+J'ai déjà entendu ce discours. Dans ma cuisine.
+Steve
+Chez moi, on a déjà construit ça. Trois porte-avions, pour éliminer les gens avant qu'ils deviennent dangereux. Ça partait d'une très bonne intention, aussi.
+Reed
+Je construis une option.
+Steve
+Non, Reed. Une option, c'est une excuse qui attend son jour.
+Personne ne répond. Namor s'adosse à sa chaise.
+Namor
+Il existe des moyens de lui faire oublier cette conversation.
+Le silence change de nature. Tout le monde a compris. Bucky se décolle du mur.
+Reed
+Non.
+Namor
+Il va nous gêner.
+Reed
+Le jour où on fait ça, on a déjà perdu.
+Steve se lève.
+Steve
+Je ne partirai pas. Je ne vous dénoncerai pas. Je serai dans l'équipe des incursions, et je chercherai une autre solution jusqu'à la dernière seconde.
+Steve
+(à Reed)
+Mais si un jour vous appuyez sur ce bouton… je serai en face de vous.
+Il sort. Bucky sort derrière lui, sans un mot pour personne.
+Bob regarde la porte se refermer.
+Bob
+(tout bas, à Red Guardian)
+Il a l'air gentil.
+Red Guardian
+C'est le plus dangereux, les gentils.
+INT. SALLE DU CONSEIL — PLUS TARD
+La salle est vide. L'hologramme de la bombe tourne lentement au-dessus de la table.
+Reed est resté. Il regarde la chaise de Thor.
+Il sort le cristal de données de sa poche. Le pose sur la table, à côté de la bombe. Les dernières coordonnées de Victor s'allument : la déchirure.
+Victor
+(V.O., souvenir)
+Espère que tu n'auras jamais à choisir entre ton monde et le reste du multivers.
+Reed regarde la bombe. Puis la déchirure.
+Il sait que Steve a raison. Il sait aussi que si le Radeau ne suffit pas, et que les incursions ne s'arrêtent pas, quelqu'un devra appuyer sur ce bouton.
+Reed
+(à voix basse)
+Tuer… ou être tué.
+Il éteint l'hologramme. Dans le noir, le cristal clignote encore, une fois.
+INT. WATCHTOWER — APPARTEMENT DES RICHARDS — NUIT
+Une chambre prêtée, trop grande, trop propre. Des cartons qu'on n'a pas ouverts.
+FRANKLIN dort sur un matelas posé par terre, entre deux caisses, un dinosaure en peluche sous le bras. Sue est assise par terre à côté de lui.
+Reed entre. Il s'assoit de l'autre côté du matelas.
+Sue
+Douze.
+Reed
+Je sais.
+Sue
+Tu le savais avant la réunion.
+Reed
+Je l'ai su cette nuit.
+Sue
+Et tu as quand même dit « des gens qui savent se battre ».
+Reed ne répond pas.
+Sue
+Il a quatre ans, Reed. Il ne sait pas se battre. Il ne sait même pas faire ses lacets.
+Reed
+Je n'ai pas écrit cette règle pour lui faire du mal.
+Sue
+Je sais. C'est pire.
+Elle remonte la couverture sur Franklin.
+Sue
+Le monde entier a déjà voulu nous le prendre une fois. Tu te souviens ? On a dit non à quelque chose qui mangeait des planètes.
+Reed
+On a eu de la chance.
+Sue
+Non. On était d'accord. C'est différent.
+Un temps.
+Reed
+Si je le fais monter, quelqu'un d'autre reste. Un homme qui pourrait tenir la coque. Une femme qui pourrait réparer un réacteur. Je ne peux pas demander à Sam de faire une liste et tricher sur la première ligne.
+Sue
+Alors ne me demande pas de choisir maintenant.
+Reed
+Je ne te demande rien.
+Sue
+Tu me regardes comme si tu me le demandais.
+Elle lui prend la main. Elle la serre fort, comme on se retient au bord de quelque chose.
+Sue
+Trouve une autre solution. Pour une fois, trouve-la avant qu'on en ait besoin.
+Franklin ouvre les yeux. Il regarde ses parents sans comprendre. Il sourit.
+Aucun des deux n'arrive à lui sourire en retour.
+INT. WATCHTOWER — QUARTIERS DE STEVE — NUIT
+Une petite cuisine de service. Peggy fait cuire des œufs dans une poêle trop grande. JAMES, onze ans, est assis sur le comptoir, ce qui est interdit, et personne ne le lui dit.
+Steve entre. Bucky derrière lui.
+Peggy pose quatre assiettes. Quatre. Bucky regarde la quatrième.
+Peggy
+Assieds-toi, sergent. Tu as l'air de quelqu'un qui n'a pas mangé depuis 1945.
+Bucky
+À peu près.
+Ils mangent. Un moment presque normal. James regarde Steve.
+James
+S'il faut partir encore, on part tous les trois ?
+Steve pose sa fourchette.
+Steve
+On fait toujours tout à trois.
+James
+Et lui ?
+Il montre Bucky avec sa fourchette.
+Bucky
+Moi, je suis en trop.
+Peggy
+Tu as ton assiette. Ici, ça veut dire que tu n'es pas en trop.
+Bucky ne répond pas. Il mange plus lentement.
+Plus tard. James dort sur le canapé. Peggy lave la poêle. Steve et Bucky essuient, côte à côte, comme dans une cuisine de Brooklyn il y a quatre-vingts ans.
+Bucky
+Ils vont te proposer une place. Sur leur radeau.
+Steve
+Peut-être.
+Bucky
+Tu vas dire non.
+Steve
+Je n'ai encore rien dit.
+Bucky
+Tu as déjà dit non. Je te connais depuis que tu mesurais un mètre cinquante.
+Il pose un verre. Il regarde Steve.
+Bucky
+La dernière fois, je t'ai dit de ne rien faire de stupide en attendant que je revienne. Cette fois, c'est moi qui reste. Toi, tu ne fais rien de stupide.
+Steve
+Tu restes où ?
+Bucky
+Là où il y a mon assiette.
+Peggy ne se retourne pas. Mais elle a arrêté de laver.
+On frappe. Steve ouvre. Thor, dans le couloir, trop grand pour la porte. La manche droite vide.
+Thor
+Mon frère te répond.
+Steve
+Entre.
+Thor
+Non. C'est court. (un temps) Le fil ne se coupe pas. Il se donne. Une fois. À une seule chose. Ce que tu toucheras laissera sa trace ici, et partira sans elle.
+Steve
+Et nous ?
+Thor
+Tout le monde vous verra. Toi. Ta femme. Ton fils. (un temps) Il a dit que tu le ferais quand même. Que c'était pour ça qu'il t'avait caché.
+Thor s'en va. Il retourne au pied de l'arbre, monter la garde près de son frère. Steve referme la porte. Il garde la main sur la poignée.
+Derrière lui, Peggy s'essuie les mains. Elle a tout entendu.
+Peggy
+Onze ans.
+Steve
+Onze ans et quatre mois.
+Peggy
+Onze ans qu'on regarde par la fenêtre avant d'ouvrir. Que James n'a pas le droit d'être sur la photo de classe. (un temps) Donne-le, Steve.
+Steve
+C'est le tien aussi. Et le sien.
+Peggy
+Alors je te le donne. Qu'ils se cachent un peu, eux. On a fait notre part.
+À l'évier, Bucky essuie le même verre depuis une minute.
+INT. WATCHTOWER — HANGAR — AUBE
+Le hangar est vide, encore. Au sol, des marques à la craie : la forme du futur Radeau. Ça ressemble à un dessin d'enfant.
+Johnny, en combinaison, vérifie un petit module accroché à sa poitrine. Ben le regarde faire, les bras croisés. Sue tient Franklin. Joaquin fait les cent pas.
+Ben
+Rappelle-moi pourquoi c'est toi qui y vas.
+Johnny
+Parce que je suis le plus beau.
+Ben
+Ça, c'est discutable.
+Johnny
+Parce que je suis le seul qui a déjà parlé à un truc qui mangeait des planètes. Et qu'il m'a compris.
+Il active le module. Sur un écran, une courbe s'affiche : les données de toutes les incursions enregistrées par Reed. Elle ressemble à un battement de cœur.
+Johnny
+Reed dit que c'est du bruit. Moi, je dis que c'est une phrase. Je ne sais pas encore dans quelle langue.
+Sue
+Et si tu te trompes ?
+Johnny
+Alors je reviens avec des photos.
+Sue
+Johnny.
+Il arrête de sourire, une seconde.
+Johnny
+Si personne ne va voir d'où ça vient, on passera le reste de notre vie à éteindre des feux.
+Joaquin
+Je t'escorte jusqu'à la première incursion. Après, je n'ai plus le droit.
+Johnny
+T'inquiète, je connais le chemin. Je vais tout droit, et c'est là où tout brûle.
+Il embrasse Franklin sur le front. Il prend Sue dans ses bras. Ben lui tend la main. Johnny la serre. Ben le tire contre lui. Un bruit de pierre.
+Ben
+Reviens. C'est un ordre.
+Johnny
+T'as jamais été mon chef.
+Ben
+Justement. Profites-en.
+Johnny recule vers l'ouverture du hangar. Le jour se lève derrière lui.
+Johnny
+Gardez-moi une place.
+Sue
+Quelle place ?
+Johnny
+(déjà en flammes)
+Je ne sais pas. Une bien.
+Il décolle. Joaquin le suit. Deux traînées dans le ciel, l'une rouge, l'autre blanche. Puis une seule.
+EXT. NEW YORK — JOUR
+Une matinée normale. Un marchand de hot-dogs. Des taxis. Un chien qui tire sur sa laisse.
+Le chien s'arrête. Il lève la tête.
+Une petite fille lève la tête. Puis sa mère. Puis la rue.
+Dans le ciel bleu, en plein jour, une lune pâle. Trop grosse pour être la Lune. Une deuxième Terre, fantomatique, presque transparente. On devine des océans.
+Sur le toit de la Watchtower, Sam et Steve la regardent.
+Sam
+Combien de temps ?
+Steve
+Reed dit des semaines. Puis quelques heures.
+Sam
+Des semaines, c'est bien.
+Steve
+C'est ce qu'on se dit au début.
+En bas, la rue a repris. Le marchand de hot-dogs sert un client. Personne ne sait quoi faire d'autre.
+INT. TERRE DES X-MEN — CÉRÉBRO — JOUR
+La sphère. Charles, le casque sur la tête.
+Dans le vide bleu, des milliards de points lumineux. Une Terre entière d'esprits. Qui ne sont pas les leurs.
+Charles retire le casque. Ses mains tremblent.
+Cyclope, Le Fauve, Forge et Magneto attendent sur la passerelle.
+Charles
+Elle est là.
+Cyclope
+Combien ?
+Charles
+Autant que la dernière fois.
+Personne ne dit le nom de Peter Parker. Tout le monde y pense.
+Le Fauve
+On peut recalculer. Une incursion ne se ressemble jamais deux fois.
+Forge
+Celle-là se ressemble.
+Magneto
+Alors nous savons ce qu'il reste à faire.
+Cyclope
+Non.
+Tout le monde se tourne vers lui.
+Cyclope
+La dernière fois, on a envoyé une bombe pendant qu'ils cherchaient encore une solution. On ne refera pas ça.
+Magneto
+Tu préfères mourir par politesse ?
+Cyclope
+Je préfère leur laisser le temps qu'on n'a pas laissé à Parker.
+Charles pose les mains sur les roues de son fauteuil.
+Charles
+Il y a quelques mois, j'aurais pu me servir de Cérébro contre la Terre de Peter Parker. Je ne l'ai pas fait. Je les ai seulement écoutés mourir.
+Un silence.
+Charles
+Cette fois, nous allons voir qui ils sont.
+Magneto
+Et s'ils ont la même idée que nous ?
+Forge
+(doucement)
+Alors au moins, on saura qu'on n'était pas des monstres. Juste les premiers.
+EXT. SAN FRANCISCO — UNE PETITE MAISON — SOIR
+Un jardin minuscule. Une balançoire trop petite pour la jeune femme qui est assise dessus. CASSIE LANG, dix-neuf ans. En face d'elle, Scott, debout, les mains dans les poches.
+Cassie
+Douze places.
+Scott
+Douze places.
+Cassie
+Et t'en as une.
+Scott
+Ils ont besoin de quelqu'un pour les régulateurs. Hank les a fabriqués. Je suis le seul à savoir comment ils marchent sans exploser. Enfin… la plupart du temps.
+Cassie
+Et moi ?
+Scott ne répond pas. Il s'assoit dans l'herbe, devant la balançoire.
+Scott
+Je leur ai demandé de te donner ma place. J'ai appris à Shuri à régler les régulateurs. Elle est plus douée que moi. Elle peut le faire.
+Cassie
+Et ?
+Scott
+Et Sam a dit non. Pas parce que tu ne le mérites pas. Parce qu'elle ne peut pas être à deux endroits en même temps. (un temps) Alors j'ai dit que je ne partirais pas.
+Cassie le regarde. Elle sait déjà la suite. Elle l'a décidée avant qu'il arrive.
+Cassie
+Tu pars.
+Scott
+Cassie…
+Cassie
+Papa. Tu as raté cinq ans de ma vie dans le monde quantique. Je t'ai attendu. J'ai grandi en t'attendant. Et quand tu es revenu, tu n'as pas arrêté de t'excuser.
+Cassie
+Je ne veux pas d'excuses. Je veux que quelqu'un, là-bas, sache comment je m'appelle. Que quelqu'un se souvienne que Cassie Lang a existé.
+Scott pleure. Il ne fait pas semblant de ne pas pleurer.
+Scott
+Je ne serai pas là.
+Cassie
+Si. Tu seras là-bas. C'est mieux.
+Elle descend de la balançoire et s'assoit dans l'herbe à côté de lui. Elle pose la tête sur son épaule, comme quand elle avait sept ans.
+Cassie
+Raconte-moi encore l'histoire du rat qui a appuyé sur le bouton de la camionnette.
+Scott
+(riant à travers ses larmes)
+Tu l'as entendue cent fois.
+Cassie
+Cent une, alors.
+INT. LE CHÂTEAU DE PIERRE — UNE CHAMBRE — NUIT
+Une pièce de pierre, sans fenêtre. Quelqu'un l'a remplie de couleurs : un tapis rouge, une lampe jaune, une radio verte. Au milieu, un banc de jardin, repeint du même vert écaillé que celui du carrefour gris.
+OWEN est assis dessus. Rasé, maintenant. Il porte un vieux blouson trop propre. Il tient un sablier entre ses mains. Le sable s'est arrêté au milieu de sa chute, en l'air, immobile.
+La porte s'ouvre. BANNER entre, les épaules courbées, des feuilles de calcul sous le bras, le bracelet de métal au poignet. Il s'arrête en voyant le banc.
+Owen
+Il l'a fait repeindre. Le même vert. Je lui avais jamais dit la couleur.
+Banner
+Il remarque tout.
+Owen
+Ouais.
+Banner s'assoit à l'autre bout du banc. Il regarde le sable arrêté.
+Owen
+Je fais ça depuis que je suis petit. Je touche, et ça reste comme c'est. Ma mère disait que j'étais têtu. (un temps) C'est pas ça. C'est que je sais pas lâcher.
+Banner
+Il y a des gens qui donneraient cher pour ça.
+Owen
+Quand ils sont venus, chez moi, je tenais la main de Marsha. Tout devenait gris. Sauf elle. Tant que je la tenais, elle restait en couleur.
+Owen
+Elle m'a demandé de lâcher. Ses parents habitaient en face. Elle voulait juste traverser la rue. Une minute.
+Il fixe le sablier.
+Owen
+J'ai lâché. Elle est devenue grise au milieu de la rue.
+Banner ne dit rien. Il sait qu'il n'y a rien à dire.
+Owen
+La seule fois de ma vie où j'ai lâché quelque chose.
+Owen
+Vous, il vous a promis quoi ?
+Banner
+Qu'il resterait un monde pour mon fils.
+Owen
+Moi, Marsha. (un temps) Il tient ses promesses ?
+Banner regarde les feuilles sous son bras. Un gant, dessiné, raturé, redessiné.
+Banner
+Je ne sais pas. Mais c'est le seul qui en fait.
+Owen repose le sablier sur le banc. Il retire ses mains. Le sable recommence à tomber.
+SÉRIE DE PLANS — LES SEMAINES
+— Le hangar de la Watchtower. Les marques à la craie disparaissent sous une coque noire et argent. Shuri soude. Scott installe les régulateurs, un sous chaque siège, en vérifiant trois fois.
+— Le ciel de New York. La lune pâle a grossi. Elle prend un quart du ciel.
+— Une fosse sous l'océan. Les forgerons de Talokan travaillent autour d'un cylindre. Namor les regarde sans rien dire.
+— America dans le hangar, au centre de la coque. Elle ouvre un portail. Il tient trois secondes. Elle tombe à genoux. Shang-Chi l'aide à se relever. Elle recommence.
+— La salle d'entraînement. Walker et Yelena se disputent. Bob est assis dans un coin. Une ombre autour de lui grandit, puis se rétracte. Red Guardian lui tend une barre chocolatée.
+— Le ciel. La deuxième Terre prend la moitié de l'horizon. Les nuits ne sont plus noires : elles sont bleues.
+— Sur la Terre des X-Men, le même ciel, à l'envers. Une Terre qui ressemble à la leur. Gambit la regarde, une carte entre les doigts. Il ne la bat plus.
+— Le hangar, la nuit. Reed seul sous la coque presque finie. Il compte les places. Douze.
+INT. WATCHTOWER — LABORATOIRE DE SHURI — NUIT
+Shuri, seule, devant une carte du multivers. Des milliers de points gris. Un seul est bleu.
+Reed entre, une tasse dans chaque main.
+Shuri
+Viens voir.
+Reed
+Qu'est-ce que c'est ?
+Shuri
+Du vibranium. Beaucoup. En forme de coque. Dans un univers qui meurt dans neuf jours.
+Reed pose les tasses.
+Reed
+Quelqu'un d'autre construit un radeau.
+Shuri
+Il n'y a qu'un endroit où on sait travailler le vibranium comme ça.
+Reed
+Le Wakanda.
+Shuri
+Un Wakanda.
+Reed
+On ne peut pas les joindre. Pas à travers ça.
+Shuri
+Je sais. Je voulais juste savoir que quelqu'un, ailleurs, avait eu la même idée que moi. (un temps) Ça fait moins seul.
+INT. WATCHTOWER — LABORATOIRE DE SHURI — NEUF JOURS PLUS TARD
+Le point bleu clignote. Puis il s'éteint.
+Shuri reste devant l'écran. Elle ne saura jamais s'il est parti, ou s'il est mort.
+COUPE.
+QUATRIÈME ACTE
+EXT. TERRE DES X-MEN — PARC DU MANOIR — JOUR
+L'autre Terre occupe tout le ciel. On distingue les côtes de l'Amérique, les lumières d'une ville, en plein jour.
+Au milieu de la pelouse, une trappe ouverte. Un monte-charge descend lentement vers les sous-sols du manoir. Dessus, un cylindre. Le jumeau de celui qu'on a vu partir dans le prologue.
+Magneto le guide d'un geste, sans le toucher. Forge et Le Fauve marchent à côté, comme des porteurs dans un enterrement.
+Forge
+Le confinement tiendra. Elle est calibrée pour une planète. Pas une de plus.
+Magneto
+C'est toi qui l'as dit la première fois aussi.
+Forge ne répond pas.
+Le Fauve
+La première fois, elle était pour eux. Celle-ci est pour nous.
+Magneto
+Charles appelle ça un progrès.
+Le Fauve
+Charles appelle ça une dette.
+Le monte-charge disparaît sous la pelouse. La trappe se referme. On ne voit plus qu'un carré d'herbe un peu plus vert que le reste.
+Magneto lève les yeux vers l'autre Terre.
+Magneto
+Si nous la déclenchons, il faudra quelqu'un pour le faire.
+Forge
+On n'en est pas là.
+Magneto
+On en est toujours là. On fait seulement semblant d'être ailleurs.
+INT. WATCHTOWER — SALLE DES OPÉRATIONS — JOUR
+Des écrans partout. Sur tous, la même image : l'autre Terre, si proche qu'on voit les nuages bouger.
+Reed, Shuri, Sam et Steve devant la console centrale. Namor arrive, trempé, comme s'il sortait de la mer à l'instant. C'est le cas.
+Reed
+Le contact, c'est dans six heures. Peut-être sept.
+Sam
+Il y a trois semaines, tu disais un mois.
+Reed
+Il y a trois semaines, j'avais tort.
+Shuri tape sur sa tablette. Un spectre apparaît à l'écran, superposé à l'autre Terre.
+Shuri
+Il y a autre chose. Regardez la signature de leur atmosphère. Là.
+Une fine bande rouge, à peine visible.
+Shuri
+De l'antimatière. Résiduelle. Des traces anciennes.
+Reed
+Elles ont l'âge d'une explosion. Une seule. Très grosse.
+Steve
+Quelle taille ?
+Reed ne répond pas tout de suite.
+Reed
+La taille d'une planète.
+Un silence.
+Reed
+Cette Terre a déjà détruit une autre Terre.
+Namor
+Alors ils savent comment faire.
+Sam
+Ça ne veut pas dire qu'ils vont le refaire.
+Namor
+Ça veut dire qu'ils l'ont fait une fois. C'est la seule information qui compte.
+Namor se tourne vers Reed.
+Namor
+La charge est prête. Elle est dans le bunker, sous cette tour. Tu as six heures pour décider. Après, ils décideront pour toi.
+Steve regarde Reed. Reed fixe l'écran.
+Steve
+Reed.
+Reed
+Je sais, Steve.
+Steve
+Non. Tu sais compter. C'est pas pareil.
+EXT. NEW YORK — JOUR
+Six heures plus tard.
+Le ciel n'est plus un ciel. C'est un sol. Un autre Manhattan, la tête en bas, à quelques kilomètres au-dessus des toits.
+Puis la gravité hésite.
+Une voiture se soulève du trottoir, doucement, comme une bulle. Une autre. Un bus entier décolle et reste suspendu, les passagers collés aux vitres.
+Au coin d'une rue, deux trottoirs se superposent : une boulangerie de l'autre Terre traverse un pressing de celle-ci. Les murs passent l'un dans l'autre. Les gens hurlent.
+Sam fend l'air, ailes déployées.
+Sam
+(radio)
+Joaquin, le bus !
+Joaquin
+(radio)
+Je l'ai ! Enfin… j'ai une roue !
+Joaquin agrippe le bus par l'arrière et le tire vers le bas. Le bus redescend, mètre par mètre.
+Au sol, America frappe le bitume du pied. Une étoile de lumière s'ouvre. De l'autre côté : le parc du Wakanda, vert, calme.
+America
+Allez, allez, allez ! Personne ne regarde en haut, tout le monde court !
+Les gens s'engouffrent dans le portail. Une vieille femme s'arrête devant.
+La vieille femme
+C'est où, ça ?
+America
+Le Wakanda.
+La vieille femme
+Il faut un passeport ?
+America
+Madame, il n'y a plus de pays aujourd'hui. Courez.
+Elle court.
+Steve, sans bouclier, sans casque, porte un enfant sous chaque bras. Il les dépose dans le portail et repart.
+Dans le ciel, une ombre traverse l'autre Manhattan. Un avion noir, effilé.
+Un BLACKBIRD. Le jumeau de celui qui n'est jamais revenu.
+EXT. NEW YORK — CONTINU
+Le Blackbird se pose au milieu de la Cinquième Avenue, entre deux voitures qui flottent.
+La rampe s'abaisse. CYCLOPE descend le premier. Derrière lui : GAMBIT, MYSTIQUE, DIABLO, et MAGNETO, qui ne marche pas, mais flotte à quelques centimètres du sol.
+Sam atterrit face à eux. Joaquin à sa gauche. Steve arrive en courant et s'arrête à côté de Sam.
+Un long moment. Deux équipes face à face. Personne n'a encore fait de geste.
+Cyclope
+Qui commande, ici ?
+Sam
+Moi.
+Cyclope
+Vous avez une bombe sous votre tour.
+Sam ne répond pas. Ce n'est pas une question.
+Cyclope
+On ne vous laissera pas vous en servir.
+Sam
+Vous avez déjà détruit une Terre.
+Cyclope
+C'est pour ça qu'on est là.
+Steve
+Alors parlons.
+Magneto
+Parler ? (il regarde le ciel) Il vous reste trois heures. Nous, nous avons déjà parlé pendant quarante jours. Avec une autre Terre. Ça n'a sauvé personne.
+Magneto ferme les yeux. Ses mains se lèvent.
+Diablo
+Erik. Non.
+INT. WATCHTOWER — BUNKER — CONTINU
+Un cylindre noir dans une cage de confinement. GHOST est accroupie devant le panneau de contrôle. Yelena et Walker gardent la porte.
+Le métal de la cage se met à vibrer. Un grondement. Les murs du bunker se plient vers le haut.
+Walker
+C'est quoi, ça ?
+Yelena
+Lui.
+Le plafond s'ouvre comme une boîte de conserve. Au-dessus, le ciel, et la silhouette de Magneto, minuscule, les bras levés.
+La bombe s'arrache de son socle. Elle monte.
+Ghost
+Le détonateur est armé ! S'il la secoue trop…
+Yelena
+Alors désarme-le.
+Ghost
+Pendant qu'elle vole ?
+Yelena
+Tu passes à travers les murs. Passe à travers une bombe.
+Ghost serre les dents. Elle bondit, devient floue, et plonge littéralement à l'intérieur du cylindre au moment où il quitte le bunker.
+EXT. NEW YORK — LA BATAILLE — CONTINU
+La bombe flotte au-dessus de la Cinquième Avenue, tirée vers Magneto.
+Sam décolle. Cyclope lève la main à sa visière. Un rayon rouge frappe l'aile de Sam. Il part en vrille, se rattrape à un lampadaire.
+Sam
+Ok. On ne parle plus.
+Tout part en même temps.
+— Mystique a pris l'apparence d'un pompier. Elle traverse les lignes, entre dans la Watchtower sans que personne ne la remarque.
+— Bob est au milieu de la rue. Tout le monde se bat autour de lui. Il ne bouge pas.
+Red Guardian
+Bob ! Fais quelque chose !
+Bob
+Si je fais quelque chose, je ne sais pas où ça s'arrête.
+Red Guardian
+Alors ne fais rien. Mais fais-le avec conviction !
+Bob se recroqueville. Une ombre frémit sous ses pieds. Il la retient.
+— Sam remonte en flèche. Cyclope le suit du regard, la main à la visière. Un rayon. Sam pivote, le bouclier le prend, le rayon ricoche contre une façade et découpe une enseigne. Un deuxième. Sam plonge entre deux voitures qui flottent. Le rayon les traverse toutes les deux.
+Sam atterrit sur le toit d'un bus. Cyclope est en face, sur le toit d'un autre. Deux chefs, vingt mètres de vide entre eux.
+Cyclope
+Vous commandez depuis combien de temps ?
+Sam
+Un mois. Officiellement.
+Cyclope
+Moi, depuis dix ans. Je vais vous dire ce qui arrive, à la fin. On choisit toujours qui meurt.
+Sam
+Alors on n'a pas le même métier.
+Il lance le bouclier. Cyclope tire. Le bouclier encaisse, dévie, revient vers Sam en traçant une courbe. Cyclope le suit des yeux une demi-seconde de trop. Sam est déjà sur lui. Ils roulent ensemble du toit du bus jusqu'au bitume.
+— Magneto tend la main vers le ciel. Les ailes de Joaquin se raidissent, tirées vers lui comme par un aimant géant. Joaquin hurle, perd l'équilibre, part en vrille.
+Joaquin
+Mes ailes ! Il a pris mes ailes !
+Il tombe. Ghost n'est pas là. Personne n'est assez près.
+Le bras gauche de Bucky se lève tout seul. Le métal veut rejoindre Magneto. Bucky est soulevé du sol, un mètre, deux mètres, traîné par son propre bras.
+Bucky
+(les dents serrées)
+Pas… encore… ce bras.
+Il tend le bras vers Joaquin au lieu de résister. Magneto le tire, Bucky se laisse tirer, et attrape Joaquin au passage par le col. Le bras de métal les porte tous les deux. Magneto sent ce qu'il vient de faire. Il ouvre la main. Ils retombent ensemble sur une pile de sacs-poubelle.
+Joaquin
+Merci.
+Bucky
+Remercie le vieux. Il a lâché.
+Magneto regarde Bucky. Quelque chose comme du respect.
+— Un bruit énorme. Tout le monde lève la tête.
+Un camion-citerne s'est soulevé du sol, poussé par la gravité qui hésite. Il tourne lentement sur lui-même au-dessus de la foule qui fuit vers le portail d'America. La citerne se fissure. De l'essence coule en pluie.
+Personne ne donne d'ordre.
+Cyclope tire, d'instinct, et coupe le câble électrique qui pend sous la citerne avant qu'il fasse une étincelle. Sam s'envole et pousse la citerne vers le haut, loin des gens. Diablo apparaît au milieu de la foule, prend deux enfants, disparaît. Bucky retient une voiture qui allait rouler sur une poussette. Gambit charge une carte, hésite, la range.
+Pendant dix secondes, deux équipes qui se battaient sauvent les mêmes personnes, côte à côte, sans se regarder.
+La citerne retombe dans l'Hudson, loin, dans une gerbe d'eau.
+Silence.
+Sam atterrit. Cyclope est à trois mètres de lui. Ils se regardent. Ils sont tous les deux couverts d'essence.
+Sam
+Bon.
+Cyclope
+Bon.
+Sam
+On reprend ?
+Cyclope
+(un temps)
+On reprend.
+Ils reprennent. Mais plus lentement.
+— Dans la Watchtower, un pompier marche dans un couloir. Il croise deux gardes, les salue. Il entre dans la salle des opérations, vide. Sur les écrans, des cartes, des calculs, des cercles rouges sur des villes de l'autre Terre. Le pompier regarde longtemps. Son visage devient bleu. Mystique ne prend rien. Elle mémorise.
+— En l'air, la bombe s'arrête. Elle tremble. Magneto fronce les sourcils.
+À l'intérieur du cylindre, Ghost, à moitié fondue dans le métal, arrache une puce du détonateur. Elle ressort de l'autre côté, tombe de dix mètres. Bucky la rattrape d'un bras de métal.
+Ghost
+(haletante)
+Désarmée. Il peut la jeter dans le soleil, si ça l'amuse.
+Magneto ouvre les yeux. Il sent ce qui a changé.
+Il laisse la bombe redescendre. Elle se pose au milieu de l'avenue, inerte, comme une poubelle géante.
+Sam se relève. Cyclope aussi. Ils se font face, à dix mètres. Tout le monde est essoufflé.
+Sam
+Elle est morte. Votre problème est réglé.
+Cyclope
+Non. Le problème, c'est que vous l'avez construite.
+Steve
+(en s'avançant)
+Il a raison.
+Sam se tourne vers lui, sidéré.
+Steve
+Il a raison, Sam. On a fait exactement ce qu'ils ont fait. Simplement, on n'a pas encore appuyé.
+INT. ESPRIT DE CHARLES — SANS LIEU
+Tout devient blanc.
+Steve est debout dans un couloir infini. Au bout, Charles, dans son fauteuil. Il est là sans être là. Le Blackbird ne l'a pas amené. Il est resté sur sa Terre, et sa voix a traversé le ciel.
+Charles
+Pardonnez-moi, Capitaine. Je n'ai pas le temps de frapper à la porte.
+Steve
+Qui êtes-vous ?
+Charles
+Quelqu'un qui a déjà fait ce que votre ami Reed hésite à faire. Je voudrais vous montrer ce que ça coûte.
+Le couloir disparaît.
+Steve est sur un trottoir de New York. Un autre New York. La nuit. Sous une Terre qui n'est pas la sienne.
+Devant lui, un homme en costume rouge et bleu, déchiré, une épaule brisée. Il soutient une façade d'immeuble sur son dos. Sous lui, une petite fille.
+Peter
+Hé. Hé. Tu aimes les araignées ?
+La petite fille secoue la tête.
+Peter
+Moi non plus. On va s'entendre.
+La lumière monte du sol.
+Steve tend la main. Elle passe à travers l'épaule de Peter.
+Blanc.
+Ils sont de nouveau dans le couloir. Steve respire mal.
+Steve
+Comment il s'appelait ?
+Charles
+Peter Parker.
+Charles
+Il n'a jamais voulu nous tuer. Il cherchait une autre solution. Exactement comme vous.
+Steve
+Et vous l'avez tué quand même.
+Charles
+Oui.
+Un temps.
+Charles
+Nous ne sommes pas venus vous faire la guerre, Capitaine. Nous sommes venus nous assurer que personne ne referait ce que nous avons fait.
+EXT. NEW YORK — CONTINU
+Steve rouvre les yeux. Il est à genoux au milieu de l'avenue. Sam le tient par l'épaule.
+Sam
+Steve ? Hé. Où t'étais ?
+Steve
+(se relevant)
+Dans la tête de leur chef.
+Sam
+Il t'a fait quoi ?
+Steve
+Il m'a montré un gamin qui tenait un immeuble.
+Il marche vers Cyclope. Cyclope ne bouge pas.
+Steve
+Votre bombe. L'autre. Celle sous votre manoir.
+Cyclope ne demande pas comment il le sait.
+Cyclope
+Ce sera notre Terre.
+Sam s'approche. Il a entendu.
+Sam
+Vous allez faire sauter votre propre planète ?
+Cyclope
+Si quelqu'un doit disparaître, ce sera ceux qui ont déjà tué. Pas ceux qui ont hésité.
+Sam
+Il y a combien de gens, chez vous ?
+Cyclope
+Autant que chez vous.
+Un silence. Sam regarde Steve. Steve regarde déjà le ciel, l'autre Terre, ses villes la tête en bas.
+Steve
+C'est leur choix, Sam. Pas le nôtre.
+Steve
+Mais on peut décider de ce qu'on fait en attendant.
+Sam
+C'est-à-dire ?
+Steve
+Je vais chercher les gens.
+INT. WATCHTOWER — SALLE DES OPÉRATIONS — PLUS TARD
+Les écrans montrent l'autre Terre. Sur une carte, des dizaines de points rouges : les villes de l'autre côté.
+Reed et LE FAUVE, côte à côte devant la console, comme deux collègues qui se seraient toujours connus. Charles les a envoyés, lui et Forge, par un portail d'America. Forge démonte déjà un panneau pour voir ce qu'il y a derrière. Shuri le regarde faire, les bras croisés.
+Shuri
+Ça, c'est le système de climatisation.
+Forge
+Je sais. Il est mal fait.
+Shuri
+(un temps)
+Il est très mal fait.
+Le Fauve trace des cercles sur la carte.
+Le Fauve
+Huit milliards de personnes. Deux heures avant que les deux atmosphères se mélangent.
+Reed
+Les portails de Mlle Chavez peuvent faire passer quelques milliers de personnes par minute. Peut-être dix mille, si elle tient.
+Le Fauve
+Donc à peine plus d'un million, au mieux.
+Reed
+Au mieux.
+Le Fauve retire ses lunettes. Il les essuie longtemps.
+Le Fauve
+Nous allons choisir qui on sauve.
+Reed
+Non. On va sauver ceux qui arriveront à la porte à temps. C'est tout ce qu'on peut promettre.
+Un technicien en blouse s'approche, une tablette à la main.
+Le technicien
+Votre plan a une faille, docteur Richards.
+Reed se retourne. Le technicien sourit. Sa peau se ride, devient bleue. MYSTIQUE.
+Mystique
+Vous comptez les gens. Il faut compter les portes. Ouvrez-les dans les hôpitaux, les écoles, les stades. Là où les gens sont déjà rassemblés. Ne leur demandez pas de courir vers vous. Allez là où ils sont.
+Un silence. Shuri s'est mise en garde.
+Reed
+Depuis combien de temps vous êtes là ?
+Mystique
+Assez longtemps pour savoir que votre climatisation est mal faite.
+Forge
+(sans se retourner)
+Je l'avais dit.
+Reed
+Où envoyer un million de personnes ?
+Shuri
+Le Wakanda en prendra cinq cent mille. Plus, s'il le faut.
+Namor, à la porte. Personne ne l'a entendu entrer.
+Namor
+Talokan en prendra autant. Sous l'eau, il y a de la place pour ceux qu'on ne veut pas ailleurs.
+Reed
+Et New York ?
+Sam
+(arrivant)
+New York a déjà accueilli pire.
+Reed regarde la carte. Les points rouges. Trois camps : New York, le Wakanda, Talokan.
+Reed
+Alors on y va.
+EXT. TERRE DES X-MEN — L'ÉVACUATION — JOUR
+Un hôpital de Boston, sur l'autre Terre. Le ciel au-dessus, c'est la nôtre, la tête en bas.
+Une étoile de lumière s'ouvre dans le hall. America en sort la première. Derrière elle, Steve, Sam, Diablo.
+America
+Tout le monde par ici ! C'est un portail ! Ça a l'air bizarre, ça va être bizarre, allez-y quand même !
+Des infirmières poussent des lits. Des patients en pyjama. Un homme porte sa femme dans ses bras.
+— Une école à Chicago. Diablo apparaît au milieu d'une salle de classe dans un nuage de fumée bleue. Les enfants hurlent. Il lève les mains.
+Diablo
+N'ayez pas peur. Je suis laid, mais je suis rapide.
+Il prend deux enfants par la main, disparaît, réapparaît, en reprend deux. Encore. Encore.
+Diablo
+(essoufflé, entre deux sauts)
+Deux par deux. Noé avait un plus grand bateau.
+— America, au milieu d'une autoroute bloquée. Elle maintient un portail géant. Ses bras tremblent. Du sang coule de son nez.
+America
+Plus vite… plus vite…
+Shang-Chi arrive à côté d'elle. Il pose sa main sur son épaule. Ses anneaux tournent, lentement. Quelque chose de calme passe de lui à elle. Le portail se stabilise.
+America
+C'est quoi, ça ?
+Shang-Chi
+Respire. Je compte avec toi.
+— Steve, dans un immeuble qui s'effondre à moitié. Il porte une vieille dame sur son dos. Il descend un escalier qui n'existe plus à moitié.
+La vieille dame
+Vous êtes qui, jeune homme ?
+Steve
+Personne, madame. Je travaille ici.
+Dans la rue, un bus scolaire flotte au-dessus du trottoir, l'arrière en l'air. Des enfants à l'intérieur. Steve pose la vieille dame. Il court vers le bus. Il ne peut pas l'atteindre. Il est trop haut.
+Steve s'arrête. Il ne peut rien faire.
+Le portail le plus proche se referme. America est tombée à genoux, à un kilomètre de là.
+Sam
+(radio)
+Steve, on perd les portes. On n'a plus le temps.
+Steve
+Il y a encore des gens.
+Sam
+(radio)
+Il y aura toujours encore des gens.
+Steve regarde le bus. Les enfants le regardent à travers les vitres.
+EXT. TERRE DES X-MEN — LA NOUVELLE-ORLÉANS — CONTINU
+Un pont suspendu au-dessus du Mississippi. Des milliers de gens dessus, à pied, des valises, des poussettes, des animaux. Au bout du pont, un portail d'America, petit, qui clignote.
+Le pont gémit. La gravité tire ses câbles vers le ciel. Un des piliers commence à se soulever de son socle.
+GAMBIT est sous le pilier, dans l'eau jusqu'aux genoux. Il plaque les deux mains contre le béton. Le béton se met à rougeoyer, de plus en plus fort, chargé d'énergie. Il ne le fait pas exploser : il le tient. Le pilier se fige.
+Gambit
+(entre ses dents)
+Allez… allez, cher pont… tu as tenu deux cents ans, tu peux tenir dix minutes…
+Sur le pont, Mystique, sous l'apparence d'une policière, fait avancer la foule.
+Mystique
+Ne courez pas. Avancez. Ne regardez pas l'eau.
+Un vieil homme s'arrête au milieu du pont. Il regarde la ville derrière lui. Le quartier français, les balcons, les lumières.
+Le vieil homme
+J'ai vécu toute ma vie ici.
+Mystique
+Moi aussi.
+Elle reprend son vrai visage, une seconde. Le vieil homme la regarde sans peur.
+Mystique
+Avancez quand même.
+Il avance.
+Le dernier passe. Gambit lâche le pilier. Le pont se soulève derrière lui, lentement, comme un ruban emporté par le vent. Il regarde sa ville partir vers le haut.
+Gambit
+Adieu, chère.
+EXT. TERRE-616 — CENTRAL PARK — LE CAMP — CONTINU
+Des milliers de tentes sur les pelouses. Des files de gens qui sortent d'un portail géant au milieu de la Grande Pelouse, hagards, certains en pyjama, d'autres encore avec leur sac de courses.
+Au milieu de tout ça, une table pliante. Derrière la table, PEGGY. Elle a un bloc-notes, un sifflet, et l'air de quelqu'un qui a déjà dirigé des choses plus difficiles.
+Peggy
+Familles avec enfants, à gauche. Blessés, à droite, vers les tentes blanches. Ceux qui savent soigner, avec moi. Ceux qui savent cuisiner, avec la dame en jaune. Ceux qui ne savent rien faire, vous allez apprendre à monter une tente.
+Un réfugié, un homme en costume, l'arrête.
+Le réfugié
+Vous êtes qui ? Vous êtes du gouvernement ?
+Peggy
+J'étais. Dans un autre monde. Ça revient vite.
+À côté d'elle, Sue tient Franklin d'un bras et distribue des bracelets d'identification de l'autre. James court entre les tentes avec des bouteilles d'eau.
+Walker arrive par le portail, un enfant sur les épaules, un autre dans les bras. Il a l'air de détester chaque seconde. Il les pose devant Peggy.
+Walker
+Ils n'ont personne. Leurs parents étaient… ils n'ont personne.
+Peggy
+Alors maintenant ils ont quelqu'un. Comment ils s'appellent ?
+Walker
+Je sais pas. J'ai pas demandé.
+Peggy le regarde. Walker se tourne vers les enfants. Maladroit.
+Walker
+Vous… comment vous vous appelez ?
+La petite fille
+Maya. Et lui, c'est Theo. Il parle pas.
+Walker
+(un temps)
+Moi non plus, d'habitude.
+Il s'accroupit, leur tend une barre chocolatée qu'il a dans sa poche. Puis il repart vers le portail, plus vite qu'il n'est venu.
+Peggy le regarde partir. Elle note quelque chose sur son bloc.
+EXT. TERRE DES X-MEN — UNE ÉGLISE — CONTINU
+Une petite église de quartier, dans une ville dont on ne connaît pas le nom. Diablo apparaît dans l'allée centrale, dans un nuage de fumée bleue. Une cinquantaine de personnes sont assises sur les bancs. Ils ne se lèvent pas.
+Diablo
+Venez. Il y a un portail à deux rues. Je peux vous emmener deux par deux.
+Un prêtre âgé, au premier rang, se retourne.
+Le prêtre
+Combien de temps il reste ?
+Diablo regarde par le vitrail. Les portails s'éteignent, un par un, dans la ville.
+Diablo
+(doucement)
+Plus assez.
+Le prêtre hoche la tête. Il le savait.
+Le prêtre
+Alors emmenez les enfants. Nous, nous restons.
+Diablo prend deux enfants. Disparaît. Revient. En prend deux autres. Revient. La dernière fois qu'il revient, le portail le plus proche s'est éteint.
+Il reste au fond de l'église. Les adultes prient. Il s'agenouille avec eux, une seconde, son chapelet entre ses doigts bleus.
+Diablo
+Pour eux aussi.
+Puis il disparaît, avec les deux derniers enfants.
+INT. LA CITADELLE, AU-DELÀ DU TEMPS — CONTINU
+Le trône. Les branches de lumière vertes qui montent tout autour. Beaucoup sont éteintes. Plus qu'avant.
+Loki, assis. Le visage tiré. Devant lui, sans un bruit, une branche se ternit, puis une autre.
+Au pied du trône, Thor, assis sur une marche, Stormbreaker sur les genoux. Il est là depuis des semaines. Il ne s'est pas rasé. Le bandeau sur son œil, la manche vide.
+Loki
+Ils ont besoin de toi.
+Thor
+Toi aussi.
+Loki
+Moi, j'ai besoin que tu arrêtes de me regarder comme si j'allais tomber.
+Thor
+Tu vas tomber.
+Loki
+Pas aujourd'hui.
+Il lève la main. Une des branches s'éclaire : une image, en bas, dans un autre monde. Un bus d'écoliers qui flotte. Un homme blond, impuissant, en dessous.
+Loki
+Tu m'as promis de te battre, mon frère. Pas de rester assis sur mes marches.
+Thor regarde l'image. Il observe Loki.
+Loki
+Va.
+Thor se lève.
+Thor
+Je reviendrai.
+Loki
+(un sourire fatigué)
+Tu dis toujours ça. Et tu le fais toujours. C'est très agaçant.
+EXT. TERRE DES X-MEN — L'ÉVACUATION — CONTINU
+Le tonnerre. Pas dans le ciel : partout.
+Une colonne de lumière s'abat au milieu de la rue. Quand elle disparaît, THOR est là, un genou à terre.
+Le bus scolaire tombe. Thor tend son unique main. Mjolnir file de nulle part, frappe le dessous du bus, le retient. Le bus redescend doucement sur ses quatre roues. La porte s'ouvre. Des enfants en sortent en pleurant.
+Steve regarde Thor.
+Steve
+Tu as pris ton temps.
+Thor
+J'étais occupé à être un dieu. C'est plus long qu'on croit.
+Steve
+Combien de portails tu peux ouvrir ?
+Thor regarde Stormbreaker. Il fixe le ciel, l'autre Terre, la nôtre.
+Thor
+Un.
+Steve
+Ça ne suffira pas.
+Thor
+Un seul. Mais très grand.
+Thor lève Stormbreaker vers le ciel. Mjolnir tourne autour de lui, seul, comme une lune. La Force d'Odin passe dans son corps : ses veines s'allument, l'orbite vide sous le bandeau brille à travers le tissu.
+Le ciel se fend. Une colonne d'arc-en-ciel s'ouvre entre les deux Terres. Pas un pont étroit : un fleuve de lumière, large comme une ville.
+America
+(radio, au loin, incrédule)
+Ah, ok. Lui, il triche.
+Des milliers de gens s'y engouffrent. Puis des dizaines de milliers.
+Au milieu de la foule, Diablo lève les yeux vers l'arc-en-ciel. Il se signe.
+Diablo
+(tout bas)
+Après le déluge, il y a eu un arc dans le ciel. Une promesse : plus jamais. (un temps) Cette fois, c'est un homme qui la tient à bout de bras.
+Thor tient. Ses genoux plient. Le sang coule de sa bouche. Il tient.
+Thor
+(entre ses dents)
+Plus vite. Je ne suis pas éternel. Plus maintenant.
+Steve court vers les immeubles, vers ceux qui restent. Sam plonge dans le fleuve de lumière avec deux familles accrochées à ses bras.
+Le temps passe. Le soleil tourne. La colonne de lumière faiblit. Les villes, de l'autre côté, se vident. Pas toutes.
+Quand Thor baisse enfin les bras, il tombe face contre le bitume. Mjolnir tombe à côté de lui.
+Steve le relève.
+Thor
+Combien ?
+Steve
+Beaucoup.
+Thor
+Combien, Steve ?
+Steve
+Pas assez.
+Thor ferme les yeux.
+Thor
+Alors ce n'était pas une victoire.
+Steve
+Non. Mais ce soir, il y a des gens qui vont dormir sous une tente au lieu de mourir. Je prends.
+Thor regarde sa main. Elle tremble. Plus aucune lumière dans ses veines.
+Thor
+Il ne m'en reste presque rien.
+EXT. TERRE DES X-MEN — PARC DU MANOIR — CONTINU
+Le soir. Le manoir est vide. Les dernières silhouettes traversent un portail au bout de la pelouse.
+Charles, dans son fauteuil, au bord de la trappe refermée. Magneto à côté de lui. Le ciel est entièrement occupé par l'autre Terre. On n'entend plus d'oiseaux.
+Charles
+Viens avec nous, Erik.
+Magneto
+Quelqu'un doit la déclencher.
+Charles
+Forge peut programmer un minuteur.
+Magneto
+Les minuteurs tombent en panne. Les Gobelins nous l'ont appris.
+Charles ne répond pas. Il sait qu'il a raison.
+Charles
+Tu as déjà fait ça une fois.
+Magneto
+C'est pour ça que c'est à moi de le refaire. Ce serait obscène de demander à quelqu'un d'autre de porter ce que je porte déjà.
+Il s'accroupit, pour être à la hauteur de Charles. Ce qu'il ne fait jamais.
+Magneto
+Tu te souviens de ce que tu m'as dit, ce matin-là ? Quand je me suis réveillé dans le cratère ?
+Charles
+« Nous avons survécu. »
+Magneto
+Je ne t'ai pas cru.
+Charles
+Et maintenant ?
+Magneto
+Maintenant, je pense que nous avons survécu à ce que nous avons fait. C'est peut-être tout ce qu'on peut demander à des gens comme nous.
+Charles lui tend la main. Magneto la serre.
+Charles
+Ne meurs pas pour rien.
+Magneto
+Je ne meurs pas. Je suis seulement assez loin.
+Cyclope pousse le fauteuil de Charles vers le portail. Charles se retourne une dernière fois. Magneto s'élève déjà dans l'air, au-dessus du manoir, la cape immobile.
+EXT. ENTRE LES DEUX CIELS — CONTINU
+Le vide. Le silence. L'endroit où le haut et le bas s'inversent.
+Magneto flotte seul, comme dans le prologue. Mais cette fois, sa Terre est sous lui.
+Il tend la main vers le bas. Il ferme les yeux. Il sent le métal d'une planète entière. Ses villes vides. Ses ponts. Ses voitures abandonnées. Le cylindre, sous le manoir.
+Magneto
+(pour lui seul)
+Pas une de plus.
+Il serre le poing.
+Sous lui, sa Terre devient blanche. Pas d'explosion. Pas de bruit. Le manoir, le parc, le continent, l'océan. Blanc, puis rien.
+L'onde arrive. Elle le frappe de plein fouet, comme la première fois. Elle le projette vers l'autre ciel. Vers nous.
+EXT. NEW YORK — UN TOIT — NUIT
+Le ciel est vide. La Lune est revenue. Juste la Lune, petite, banale.
+Sur le toit d'un immeuble du Queens, au milieu de gravats, Magneto est assis, le dos contre une cheminée. Sa cape est en lambeaux. Son casque a disparu.
+Steve monte par l'escalier de secours. Il le trouve.
+Il ne dit rien. Il s'assoit à côté de lui. Il regarde le même ciel.
+Longtemps.
+En bas, les sirènes. Les camps de réfugiés qui s'allument dans Central Park, comme des milliers de lucioles.
+Magneto finit par parler, sans le regarder.
+Magneto
+Vous allez me dire que j'ai fait le bon choix.
+Steve
+Non.
+Un temps.
+Steve
+Je vais juste rester là.
+Magneto hoche la tête, à peine. Ils restent là.
+INT. WATCHTOWER — HANGAR — NUIT
+Trois jours plus tard.
+Le Radeau est fini. Une coque noire et argent, lisse, sans hublot, posée au centre du hangar comme une graine. À l'intérieur, on devine onze sièges en cercle, autour d'un cercle tracé au sol : la place d'America. Douze places en tout.
+Shuri et Forge vérifient les dernières soudures. Scott dort sur une caisse, un régulateur dans la main.
+Ben est assis par terre, dos à la coque. Il regarde l'ouverture du hangar. Il la regarde tous les soirs.
+Un point de lumière dans le ciel. Il grossit. Il ne monte pas : il tombe.
+Ben se lève d'un coup.
+Ben
+Reed ! REED !
+Le point traverse l'ouverture du hangar et s'écrase sur le sol, dans une gerbe d'étincelles. Il glisse sur dix mètres. Il s'arrête contre une pile de caisses.
+C'est Johnny. Sa combinaison est brûlée par endroits. Pas par son propre feu : par autre chose. Sa peau est grise, comme décolorée. Ses cheveux sont blancs.
+Ben le prend dans ses bras. Sue arrive en courant, Reed derrière elle.
+Sue
+Johnny. Johnny, regarde-moi.
+Johnny ouvre les yeux. Il sourit, très faiblement.
+Johnny
+J'ai trouvé la langue.
+Reed
+Ne parle pas.
+Johnny
+Si. Il faut. Avant d'oublier.
+Il s'accroche au bras de Reed.
+Johnny
+J'ai remonté les incursions. Une après l'autre. Plus je remontais, plus elles étaient rapprochées. Comme des vagues qui s'éloignent d'un endroit où quelqu'un a jeté un caillou.
+Johnny
+Et au bout, il y avait un univers. Il ne se cognait contre personne. Il devenait blanc. Tout seul.
+Johnny
+Et j'ai vu… ce qui le faisait.
+Reed
+Qu'est-ce que tu as vu ?
+Johnny cherche ses mots. Il n'en trouve pas.
+Johnny
+Des formes. Plus grandes que des étoiles. Pas de visage. Elles ne bougeaient pas vraiment. C'était le monde qui partait, autour d'elles. La couleur d'abord. Puis le bruit. Puis le reste.
+Ben
+Des quoi ? Des dieux ?
+Johnny
+Non. Les dieux, ça veut quelque chose.
+Johnny
+J'ai lu leur signal. Le battement, dans les incursions. Ce n'était pas un message, Reed. C'était un inventaire. Ils comptent. Ils cochent.
+Johnny
+Ils ne nous détestent pas. Ils rangent.
+Un silence terrible dans le hangar.
+Reed
+Les Beyonders.
+Sue
+Tu les connais ?
+Reed
+Victor avait un mot pour ce qu'il y a au-delà du multivers. Je pensais que c'était de la poésie.
+Reed
+(à Johnny)
+Les incursions. Ce n'est pas la cause.
+Johnny
+C'est le bruit que ça fait quand ils effacent un univers. Les voisins se cognent. C'est tout. On s'est battus contre des secousses.
+Reed
+Combien de temps ?
+Johnny
+J'ai compté les univers qui restaient. J'ai compté vite.
+Johnny
+On est le dernier, Reed.
+Personne ne bouge.
+Johnny
+Ils arrivent. Pas dans des semaines. Dans quelques heures.
+Reed se relève lentement. Il regarde le Radeau. Douze places.
+Reed
+Ce n'est plus une assurance.
+Sue
+C'est quoi, alors ?
+Reed
+C'est tout ce qui restera.
+INT. WATCHTOWER — HANGAR — CONTINU
+Une heure plus tard. Tout le monde est là. Avengers, Thunderbolts, Quatre Fantastiques, X-Men. Charles au premier rang. Magneto au fond, contre le mur. Thor, assis sur une caisse, le bras tremblant. Johnny, enveloppé dans une couverture, entre Sue et Ben.
+Sam est debout devant le Radeau. Une feuille de papier à la main. Pas une tablette : du papier.
+Sam
+Le soir du Conseil, Reed m'a demandé de faire une liste. Je l'ai faite. Je l'ai refaite tous les soirs. Je ne l'ai montrée à personne.
+Walker
+Tu nous la montres maintenant parce que c'est trop tard pour discuter.
+Sam
+Je vous la montre maintenant parce que maintenant, c'est vrai.
+Il lit. Lentement. Chaque nom tombe dans le silence.
+Sam
+America Chavez. Sans elle, il n'y a pas de Radeau.
+Sam
+Reed Richards. Il est le seul à comprendre l'endroit où on va.
+Sam
+Shuri. Elle a construit la coque. Elle seule sait la réparer.
+Sam
+Forge. Parce que Shuri a dit que c'était le seul qui savait pourquoi la climatisation était mal faite.
+Sam
+Sue Storm. Elle tiendra la bulle avec America.
+Sue ne bouge pas.
+Sam
+Ben Grimm. S'il y a quelque chose de l'autre côté, il faudra quelqu'un pour se mettre devant.
+Ben
+(bas)
+Ça, je sais faire.
+Sam
+Thor.
+Thor
+Je n'ai presque plus rien, Sam.
+Sam
+Presque, c'est plus que nous.
+Sam
+Scott Lang. Les régulateurs. Si la coque se déchire, c'est lui qui la recoud.
+Sam
+Scott Summers. Quelqu'un doit se souvenir de ce que les X-Men ont fait. Et de pourquoi.
+Cyclope hoche la tête, une fois.
+Sam
+Charles Xavier. Il porte les voix de deux Terres mortes. Il ne faut pas qu'elles meurent une deuxième fois.
+Charles ferme les yeux.
+Sam
+Johnny Storm.
+Walker éclate d'un rire sans joie.
+Walker
+Lui ? Il y a un mois, il était parti. Personne ne savait s'il reviendrait.
+Sam
+C'est vrai.
+Walker
+Tu as gardé une place pour un mort, pendant un mois. Pendant que des gens comme moi…
+Sam
+Je l'ai gardée pour un type qui avait dit qu'il reviendrait.
+Johnny
+(de sous sa couverture)
+Et je suis revenu. T'as perdu, Walker.
+Sam
+Et le dernier nom, c'est le mien.
+Sam
+Je ne l'ai pas choisi. Reed m'a dit que celui qui fait la liste doit monter. Pour qu'il ne puisse jamais dire qu'il a fait ça sans en payer le prix.
+Walker
+Super. Et le prix pour nous, c'est quoi ?
+Yelena lui pose une main sur le bras. Il la repousse. Puis il s'arrête. Il regarde les visages autour de lui. Bucky. Namor. Gambit. Diablo. Les Thunderbolts. Personne ne proteste.
+Yelena
+(doucement)
+John. Personne ici ne veut être sur cette liste. Ils veulent juste que quelqu'un y soit.
+Walker ne répond pas. Il baisse la tête.
+INT. WATCHTOWER — HANGAR — CONTINU
+Plus tard. La foule s'est dispersée. Sam est seul devant le Radeau, la feuille pliée dans sa main.
+Steve s'approche.
+Steve
+Ton nom en dernier. C'était bien.
+Sam
+C'était lâche. Je voulais que tout le monde ait entendu les autres avant d'avoir le temps de me détester.
+Steve
+Ma mère me lisait l'histoire de Noé, le soir. Je le trouvais chanceux. (un temps) J'avais jamais pensé à ceux qui frappaient contre la coque.
+Sam
+Merci. Ça m'aide beaucoup.
+Il tend la feuille à Steve.
+Sam
+La dernière ligne. La mienne. Je te la donne.
+Steve
+Non.
+Sam
+Steve. Écoute-moi. Là-bas, ils auront besoin de quelqu'un qui…
+Steve
+Ils en ont un.
+Il pose la main sur le bouclier, sur le dos de Sam.
+Steve
+Le vieux sur le banc avait raison, Sam. Le bouclier, la décision, la place : ça va ensemble. On ne prend pas que le bouclier.
+Sam
+Et toi, tu fais quoi ?
+Steve
+Ce que j'ai toujours voulu faire. Je rentre chez moi.
+Sam
+Il n'y aura plus de chez-toi dans quelques heures.
+Steve
+Il y aura quelques heures.
+Bucky est apparu derrière eux, sans un bruit, comme d'habitude.
+Bucky
+Il reste. Moi aussi.
+Sam
+Tu n'étais pas sur la liste.
+Bucky
+Je sais. C'était gentil de ne pas me demander.
+Sam regarde les deux hommes. Il comprend qu'il a perdu cette discussion avant de l'avoir commencée.
+Sam
+Vous êtes les deux personnes les plus têtues que j'aie jamais rencontrées.
+Bucky
+Tu dis ça parce que tu n'as pas rencontré sa femme.
+INT. WATCHTOWER — APPARTEMENT DES RICHARDS — NUIT
+Le matelas posé par terre. Franklin dort, un dinosaure en peluche sous le bras. Sue est assise à côté de lui, comme la dernière fois. Mais elle a fait un sac. Un petit sac, avec des affaires d'enfant dedans.
+Reed entre. Il voit le sac.
+Reed
+Sue.
+Sue
+Je reste.
+Reed
+Non.
+Sue
+Je n'ai pas demandé ton avis, Reed. Je te l'annonce. C'est différent.
+Reed s'assoit. Il n'arrive pas à parler.
+Reed
+Je peux demander à Sam de…
+Sue
+De quoi ? De rayer quelqu'un ? Tu lui as demandé de faire une liste juste. Tu ne vas pas lui demander de tricher pour toi la dernière nuit.
+Reed
+Alors je reste aussi.
+Sue
+Non.
+Elle le dit avec une douceur terrible.
+Sue
+Tu es le seul qui comprend où va ce bateau. Si tu restes, ils mourront de l'autre côté, juste un peu plus tard que nous. Ça ne sert à rien.
+Reed
+Il a quatre ans.
+Sue
+Je sais quel âge il a. Je l'ai porté.
+Un long silence. Reed regarde Franklin. Il tend la main, très lentement, et touche le pied de son fils à travers la couverture.
+Reed
+J'ai cherché une autre solution. Toutes les nuits. Comme tu m'as demandé.
+Sue
+Je sais.
+Reed
+Je n'ai pas trouvé.
+Sue
+Je sais, Reed. Tu en as trouvé une pour douze personnes. C'est déjà plus que ce que la plupart des gens trouveront jamais.
+Elle se penche. Elle l'embrasse sur le front, comme on embrasse un enfant.
+Sue
+Va trouver un monde. Un monde où il aurait pu grandir. Et souviens-toi de lui là-bas. C'est ça, ta place.
+Reed pleure. Sans bruit. Il n'essaie pas de s'arrêter.
+Sue se lève, le sac à la main, Franklin contre elle.
+INT. WATCHTOWER — HANGAR — CONTINU
+Sam est assis sur une caisse, la liste sur les genoux. Sue s'approche, Franklin dans les bras.
+Sue
+Ma place.
+Sam lève les yeux. Il voit l'enfant endormi contre elle. Il comprend.
+Sam
+Sue…
+Sue
+C'est toi qui fais la liste, Sam. Pas moi.
+Elle repart. Sam reste seul avec une ligne vide.
+Il lève la tête. À l'autre bout du hangar, Bob est assis par terre, tout seul, comme toujours. Une ombre minuscule tourne autour de ses doigts. Il la regarde comme on regarde un animal qui pourrait mordre.
+Yelena suit le regard de Sam.
+Yelena
+Lui.
+Sam
+Il a peur de lui-même.
+Yelena
+C'est pour ça. Le vide, il connaît. Il a vécu dedans. Il est le seul ici qui ne paniquera pas quand il n'y aura plus rien autour.
+Walker
+(qui a entendu)
+Vous êtes malades. S'il perd le contrôle là-dedans…
+Yelena
+Alors il n'y aura personne pour s'en plaindre.
+Sam se lève. Il traverse le hangar. Il s'accroupit devant Bob.
+Bob
+J'ai fait quelque chose de mal ?
+Sam
+Non. Tu sais tenir l'obscurité, Bob ?
+Bob
+(après un temps)
+C'est la seule chose que je sais faire sans faire de mal à personne.
+Sam
+Alors j'ai une place pour toi.
+Bob regarde la coque noire. Il observe Red Guardian, qui lui fait un grand signe idiot. Il fixe Yelena, qui ne sourit pas, mais qui hoche la tête.
+Bob
+Je peux revenir dire au revoir ?
+Sam
+Tu as une heure.
+INT. WATCHTOWER — LABORATOIRE — NUIT
+Reed seul. Les yeux rouges. Il branche le cristal de Victor sur la console. Il superpose les coordonnées de la déchirure aux données de Johnny.
+Les deux cartes se recouvrent parfaitement.
+Reed recule d'un pas.
+Sur l'écran, ses propres calculs. Des semaines de travail. Une courbe qui converge vers un point. Un seul. Ici. Cette Terre. Cette ville.
+Reed
+(tout bas)
+Non…
+Doom
+Si.
+Reed se retourne.
+Au fond du laboratoire, là où Victor s'était assis la dernière fois, il y a un homme en armure verte et grise. Le masque de métal. La cape. DOOM.
+À côté de lui, un homme ordinaire. La quarantaine. Un vieux blouson. Il serre ses mains l'une contre l'autre pour qu'elles arrêtent de trembler. OWEN REECE.
+Dans l'embrasure de la porte, deux silhouettes en manteaux de sorciers, le visage caché par des masques de métal lisses. Un homme. Une femme. Elles ne bougent pas.
+Reed
+Tu n'es pas venu seul.
+Doom
+Tu as tes amis, Reed. J'ai des gens utiles. C'est plus fiable.
+Reed
+Tu m'as aidé.
+Doom
+Je te l'avais dit.
+Reed
+Tu m'as aidé pour que je calcule où ils viendraient en dernier.
+Doom
+Tu calcules mieux que moi, Reed. Je ne l'ai jamais nié. Je m'en suis servi.
+Reed regarde l'écran, puis Doom.
+Reed
+Tu savais, pour les Beyonders.
+Doom
+Depuis la Latvérie. Avant que tu m'appelles. Pendant que tu cherchais encore à empêcher deux planètes de se cogner, je regardais qui tenait la hache.
+Reed
+Et tu n'as rien dit.
+Doom
+À qui ? À toi ? Tu aurais réuni des héros. Tu aurais voté. Tu aurais cherché un moyen de sauver tout le monde. Il n'y en a pas, Reed. Il n'y en a jamais eu.
+Reed
+Alors pourquoi tu es là ?
+Doom
+Pour attendre.
+Il fait quelques pas. Il regarde les écrans comme un propriétaire visite une maison qu'il vient d'acheter.
+Doom
+Ils effacent chaque univers, l'un après l'autre. Ils n'y mettent ni haine ni hâte. Mais il y a une chose qu'ils n'ont pas su effacer.
+Il pose une main gantée sur l'épaule d'Owen. Owen sursaute.
+Doom
+Lui.
+Owen
+(à Reed, gêné)
+Bonsoir.
+Doom
+Son univers a disparu. Pas lui. Il est resté là, au milieu de rien, comme une pierre dans un fleuve. Un point qui ne bouge pas.
+Reed
+Et quand ils viendront effacer celui-ci…
+Doom
+Je serai dans ce point. Là où leur pouvoir passe sans rien prendre. Et au moment où ils fermeront la dernière porte, je prendrai ce qu'ils tiennent.
+Reed
+Leur pouvoir.
+Doom
+Le pouvoir de faire un monde. Il en faudra bien un, après.
+Reed
+Victor. Tu ne peux pas contrôler ça.
+Doom
+Tu as toujours dit ça de tout ce que tu ne pouvais pas faire toi-même.
+Doom
+(un temps, plus bas)
+Il y aura une place pour toi, dans ce monde. Pour Sue. Pour l'enfant.
+Pour la première fois de la nuit, Reed ne répond pas tout de suite.
+Reed
+Et les autres ?
+Doom
+Je ne peux pas porter tout le monde, Reed. Je ne suis pas toi.
+Reed
+(un long temps)
+Demande-le à Sue. Elle te dira non avant moi.
+Doom
+Elle l'a toujours dit avant toi.
+Un silence. Doom regarde ses propres mains, les gants que Banner a dessinés.
+Doom
+Tu m'as sorti du feu, une fois. Ce soir, je te laisse la vie. Nous sommes quittes.
+Reed
+Tu n'as rien sauvé, Victor. Tu as seulement attendu que tout meure pour être le dernier debout.
+Doom
+Quelqu'un doit éteindre la lumière. Toi, tu n'as jamais su quitter une pièce.
+Doom se tourne vers la baie vitrée. Dehors, au-dessus de New York, le ciel commence à blanchir. Pas l'aube : autre chose. Une lumière sans couleur.
+Doom
+Je te connais, Reed. Ce soir encore, tu vas essayer de sauver tout le monde. Et ce soir encore, tu n'en sauveras aucun.
+Reed ne répond pas. Pour une fois, il n'essaie pas.
+Doom
+Ils arrivent. Je vais sur le toit. Tu peux venir regarder.
+Il s'arrête à la porte, sans se retourner.
+Doom
+Une question. Ton vaisseau, quand tu as quitté notre Terre. Mes instruments ont compté cinq passagers. Ton vaisseau pesait le poids de huit. Qui étaient les trois autres ?
+Reed
+Des passagers.
+Doom
+(un temps)
+Tu as toujours très mal menti, Reed.
+Doom sort, Owen derrière lui. Les deux sorciers masqués s'effacent dans le couloir.
+Reed reste seul. Il regarde la porte. Il réfléchit à toute vitesse.
+Reed
+(à lui-même)
+Il a parlé des Beyonders. D'Owen. De moi. De mes calculs.
+Reed
+Il n'a pas parlé du Radeau.
+INT. WATCHTOWER — SALLE DES OPÉRATIONS — CONTINU
+Sam devant les écrans. Une caméra montre le toit : Doom, debout, Owen à côté de lui. Le ciel qui blanchit.
+Steve, Yelena, Namor, Magneto, Bucky. Thor, assis contre le mur, la main posée sur Mjolnir. Reed arrive en courant.
+Reed
+Il ne sait pas pour le Radeau.
+Sam
+Tu es sûr ?
+Reed
+Il n'en a pas parlé. Victor parle toujours de ce qu'il sait. Il s'attend à ce que j'essaie de sauver tout le monde. Il ne cherche pas un bateau de douze places. Il ne peut pas imaginer que j'aie accepté de perdre.
+Reed
+Il m'a posé une seule question. Qui étaient les trois autres, dans notre vaisseau. Ses instruments ont compté cinq passagers. Mais il a pesé le vaisseau. On était huit.
+Tout le monde se tourne vers Steve.
+Steve
+Loki.
+Reed
+Mais il va regarder la tour. Ses instruments verront n'importe quelle source d'énergie qui s'allume.
+Shuri
+(radio, depuis le hangar)
+Et le portail d'America, quand elle l'ouvre, c'est un phare.
+Reed
+Alors on allume tout le reste. Les réacteurs. Les labos. Les ascenseurs. Chaque ampoule de ce bâtiment. Le Radeau ne sera qu'une étincelle dans un incendie.
+Forge
+(radio)
+Et les sorcières ? Leurs runes brouillent tout ce qui ressemble à un portail.
+Reed
+C'est ton problème.
+Forge
+(radio)
+J'aime bien quand c'est mon problème.
+Steve
+Les lumières cachent le départ. Pas ce qui vient après. Quand il aura ce qu'il veut, il regardera partout. Il trouvera un bateau.
+Reed
+Tu as mieux ?
+Steve
+Onze ans. Ni la TVA ni lui ne m'ont trouvé. (un temps) Il ne trouvera pas le Radeau non plus.
+Reed le fixe. Il comprend avant que Steve ait fini.
+Reed
+Le fil de Loki…
+Steve
+Il se donne. Une fois. Le Radeau laissera sa trace ici, et il partira sans elle. Pour Victor, il mourra avec le reste.
+Shuri
+(radio)
+Et vous ? Votre famille ?
+Steve
+On nous verra. Ça m'est égal. Il n'y aura bientôt plus grand-chose à voir.
+Sam réfléchit trois secondes. Pas plus. Steve fixe l'écran du toit.
+Steve
+Il n'est pas seul. Deux sorciers masqués. Trois femmes sur le toit qui dessinent par terre. Et quelque chose de très grand, sous une bâche, à côté de l'antenne.
+Reed
+Les anneaux de Kamar-Taj. C'était eux.
+Sam
+Alors il ne doit pas le voir. Les douze descendent au hangar par les escaliers de service. Personne ne court. Personne ne regarde vers le bas.
+Sam
+Tous les autres, avec moi. On monte. On le fait regarder ailleurs.
+Namor
+On ne peut pas le battre.
+Sam
+Je sais. Je ne te demande pas de le battre. Je te demande de l'ennuyer pendant vingt minutes.
+Yelena
+Ça, c'est notre spécialité.
+Steve
+Et après ?
+Sam
+(un temps)
+Après, il n'y a pas d'après.
+Il prend le bouclier.
+Sam
+Thor. Toi, tu viens avec nous. Juste au début.
+Thor
+Il me reste un coup.
+Sam
+Alors garde-le pour le moment où les douze seront dans l'escalier.
+INT. WATCHTOWER — HANGAR — CONTINU
+Ceux de la liste commencent à descendre l'escalier de service, un par un. Tous, sauf Sam et Thor, restés sur le toit. Cyclope porte Charles dans ses bras. Personne ne court. Shuri et Forge, partis les premiers, sont déjà sous la coque.
+Steve arrive par l'autre porte. Peggy derrière lui. James lui tient la main, en pyjama, une veste trop grande sur les épaules.
+Steve s'arrête devant la coque noire et argent. Il regarde Peggy.
+Peggy
+On en a parlé. Vas-y.
+Steve pose sa paume à plat sur le métal.
+Rien, d'abord. Puis, autour de son poignet, un fil de lumière verte apparaît. Un deuxième autour du poignet de Peggy. Un troisième, minuscule, autour de celui de James. Ils sont là depuis onze ans. Personne ne les avait jamais vus.
+Les trois fils glissent. Ils quittent les poignets, coulent le long du bras de Steve et entrent dans la coque. Le métal bourdonne une seconde, comme un chat qu'on caresse.
+Sur l'écran de Shuri, le Radeau vient de disparaître.
+Shuri
+Il est là. Je le touche. Et mes capteurs me disent qu'il n'y a rien.
+Reed
+(radio)
+Pour Victor, il n'y a plus rien.
+James regarde son poignet. Il n'y a plus rien dessus. Il frissonne.
+James
+Papa. J'ai froid.
+Steve
+C'est normal. Tout le monde peut nous voir, maintenant.
+James
+C'est grave ?
+Steve s'accroupit devant lui.
+Steve
+Non. Ça veut dire qu'on n'a plus besoin de se cacher.
+Au-dessus d'eux, dans l'escalier de service, Ben s'arrête une seconde en voyant les fils disparaître. Il porte la main à sa tête pour retirer une casquette qu'il n'a plus. Le geste reste quand même. Puis il continue de descendre.
+Peggy emmène James vers l'ascenseur. Steve monte l'escalier dans l'autre sens. Vers le toit.
+EXT. WATCHTOWER — TOIT — CONTINU
+Le vent. Le ciel blanc. Au-dessus des nuages, des formes immenses commencent à se dessiner, translucides, géométriques, si grandes qu'on ne sait pas où elles commencent.
+Doom ne les regarde pas. Il regarde Owen.
+Owen
+C'est eux ?
+Doom
+Ne levez pas les yeux. Concentrez-vous sur ce que vous ressentez.
+Owen
+Je ressens rien.
+Doom
+C'est parfait. Continuez.
+Owen
+Moi, je vais revoir Marsha. (un temps) Et vous ? Vous allez revoir qui ?
+Doom
+Personne.
+Owen
+Tout le monde a quelqu'un.
+Doom ne répond pas tout de suite. Sous le gant, le fichu brûlé dépasse de son poignet.
+Doom
+Ma mère parlait aux morts. Les gens de mon village l'ont tuée pour ça. J'avais sept ans.
+Owen
+Vous allez la ramener ?
+Doom
+Non. Je vais faire un monde où ils n'auraient pas pu.
+Owen
+Comme Dieu ?
+Doom
+Dieu a pris sept jours, et il s'est trompé sur l'homme. J'aurai une nuit. Je ne me tromperai pas.
+La porte du toit s'ouvre.
+Sam sort le premier. Derrière lui, en ligne : Steve, Bucky, Yelena, Walker, Red Guardian, Ghost, Namor, Shang-Chi, Gambit, Diablo, Mystique, Joaquin, Magneto. Et Thor, qui marche en dernier, lentement.
+Doom se retourne à peine.
+Son regard passe sur eux, un par un, comme on compte. Il s'arrête sur Steve. Il reste sur Steve.
+Doom
+Toi. Mes instruments ne t'ont jamais vu, capitaine. Et aujourd'hui, te voilà. Allumé comme un phare.
+Steve
+J'avais besoin de prendre l'air.
+Doom
+Qu'est-ce que tu cachais ?
+Steve
+Plus rien.
+Doom le regarde encore une seconde. Il n'aime pas cette réponse. Il ne sait pas pourquoi.
+Doom
+Il vous reste quelques minutes. Vous venez les passer avec moi ?
+Sam
+On vient discuter.
+Doom
+Discuter de quoi ?
+Sam
+De tout. On a le temps.
+Doom comprend qu'on se moque de lui. Il ne semble pas vexé.
+Doom
+Vous n'en avez aucun. Mais je vous écoute.
+Il lève la main.
+— Namor attaque le premier. Il saute, les ailes de ses chevilles battant l'air, le poing levé. Doom ne bouge pas. Aux trois coins du toit, les sorcières encapuchonnées psalmodient, à genoux devant les signes qu'elles ont tracés à la craie. Un cercle de runes s'allume autour de Doom. Namor le traverse et ressort de l'autre côté du toit, comme s'il avait sauté dans une piscine vide. Il s'écrase contre une antenne.
+— Magneto lève la main vers l'armure. Il cherche le métal. Il le trouve. Il serre. L'armure ne plie pas : elle sonne, comme une cloche, et c'est Magneto qui recule, du sang au nez.
+Doom
+Ce métal vient d'un univers qui n'existe plus. Il n'écoute plus personne. (un temps) Tu devrais comprendre, Lehnsherr.
+Magneto baisse la main.
+— Shang-Chi lance ses anneaux. Ils filent, s'enroulent autour de Doom. Doom prononce un mot. Les anneaux s'arrêtent dans l'air, tremblent, puis repartent vers Shang-Chi, qui les rattrape de justesse.
+Doom
+Des anneaux qui parlent à ce qui est au-delà. Je les ai entendus aussi.
+— Gambit et Yelena ensemble. Gambit lance une poignée de cartes, Yelena court sous les explosions. Elle arrive au contact. Un couteau, deux, trois. Ils glissent sur l'armure. Doom la saisit par le col et la lance vers Walker. Ils tombent ensemble.
+Walker
+(sous Yelena)
+On progresse.
+— Diablo se téléporte, encore et encore, tout autour de Doom. Un coup de pied, disparu. Un coup de poing, disparu. Il gagne trois secondes. Puis Doom le saisit au vol par la queue, sans même regarder.
+Doom
+Tu pries beaucoup, mutant. Pour qui ?
+Diablo
+Pour vous aussi, mein Herr.
+Doom le lâche. Diablo roule sur le toit.
+Doom
+Le fantôme de Loki. Pourquoi es-tu encore là, Rogers ?
+Steve
+Parce que vous êtes encore là.
+Sam parle bas dans sa radio, sans quitter Doom des yeux.
+Sam
+(radio)
+Joaquin, côté est. Shang-Chi, reste à sa gauche. Yelena, recommence dans trente secondes, même si ça ne sert à rien. Surtout si ça ne sert à rien.
+Yelena
+(radio)
+C'est mon genre d'ordre.
+— Joaquin tourne autour du toit, très vite, des boucles serrées, toujours entre Doom et la façade nord. La façade où se trouve l'escalier de service.
+Doom lève les yeux vers lui. Il le suit un instant. Puis son regard glisse vers la façade nord. Vers les fenêtres de l'escalier. Derrière l'une d'elles, une silhouette passe. Un bras de pierre orange. Ben.
+Doom tourne la tête.
+Mystique
+Victor.
+Doom s'arrête.
+Devant lui, au milieu du toit, se tient Reed Richards. Le manteau froissé, les yeux rouges, les mains dans les poches. Il est seul.
+Doom
+Tu es venu regarder.
+Mystique
+(avec la voix de Reed)
+Je suis venu te dire que tu te trompes.
+Doom
+Tu le dis depuis vingt ans.
+Mystique
+Et j'ai eu raison combien de fois ?
+Doom
+Jamais quand ça comptait.
+Doom la regarde longtemps. Derrière lui, la fenêtre de l'escalier est vide, maintenant.
+Doom
+Reed aurait parlé de calculs. Il aurait dit un chiffre. Tu n'en as dit aucun.
+Il lève la main. Mystique est projetée en arrière. En roulant sur le béton, elle reprend sa peau bleue.
+Doom
+Joli. Inutile. Mais joli.
+Il ne regarde plus la façade nord.
+— Bucky avance seul vers Doom, le bras de métal serré. Doom tend deux doigts. Des runes s'allument sur le bras de Bucky. Le bras se retourne contre lui, sa main de métal se referme sur sa propre gorge.
+Doom
+Ton bras a eu beaucoup de maîtres, sergent. Il en accepte un de plus.
+Bucky tombe à genoux, étouffé par sa propre main. Steve se jette sur lui, attrape le poignet de métal à deux mains, tire de toutes ses forces. Les doigts se desserrent, un par un.
+Doom les regarde faire avec une curiosité sincère.
+Doom
+Deux hommes d'un autre siècle, qui se ramassent l'un l'autre dans une ruelle de Brooklyn. Le monde finit, et vous en êtes encore là.
+Steve
+(haletant)
+On gagnait, des fois.
+— Shang-Chi se tourne vers le sorcier masqué, resté en retrait à côté d'Owen. Ses anneaux filent. Le sorcier lève les mains : un bouclier de mandalas orange, qui tourne. Les anneaux rebondissent dessus.
+Shang-Chi s'arrête. Il connaît ce sort. Il l'a vu cent fois à Kamar-Taj.
+Shang-Chi
+Non…
+Il relance. Cette fois, les anneaux ne visent pas le bouclier. Ils passent dessous, en rasant le béton, remontent, et frappent le masque de plein fouet. Le métal se fend en deux et tombe.
+Un visage creusé, mal rasé, plus vieux qu'il ne devrait. Une cicatrice sur la tempe. STEPHEN STRANGE.
+À côté de lui, la femme masquée retire elle-même son masque. CLEA. Des yeux qui ont vu d'autres dimensions.
+Steve se fige. Bucky aussi.
+Shang-Chi
+Wong vous cherche depuis deux ans.
+Strange
+Dis à Wong que je suis désolé. Et que j'ai trouvé.
+Shang-Chi
+Trouvé quoi ?
+Strange
+La seule issue. J'ai vu quatorze millions d'avenirs, autrefois. Aujourd'hui, j'ai beau regarder, il n'en reste qu'un. Et il passe par lui.
+Clea
+Il avait provoqué une incursion. Je l'ai emmené la réparer. Nous sommes arrivés trop tard. Puis à la suivante, trop tard. Toujours trop tard. Victor, lui, était déjà là.
+Steve
+Contre Thanos, c'est vous qui avez ouvert les portails. Je vous ai vu.
+Strange
+J'ai déjà donné une pierre d'infinité pour sauver une seule vie, Capitaine. Je sais ce que ça coûte de tout miser sur une seule issue. Je le refais.
+Il referme les mains. Le bouclier orange disparaît. Il ne se bat plus. Il retourne à côté d'Owen, comme un garde.
+Sur une radio, une voix : Shuri.
+Shuri
+(radio)
+Ils sont presque tous en bas. Il nous faut encore deux minutes.
+Sam se tourne vers Thor.
+Sam
+Maintenant.
+Thor fait un pas en avant. Il lève Stormbreaker. Ce qu'il reste de la Force d'Odin remonte dans son bras, faiblement, comme une braise qu'on souffle. Mjolnir tourne autour de lui une dernière fois.
+Thor
+Pour mon frère, qui tient l'arbre que vous attendez de voir tomber.
+Il frappe.
+Un éclair, plus gros que la Watchtower, s'abat sur le toit. Il frappe Doom de plein fouet. Le toit explose. Les vitres de toute la rue éclatent.
+Quand la fumée se dissipe, Doom est toujours debout. Un genou plié. Une fissure dans le masque. C'est tout.
+Il se redresse.
+Doom
+Je savais que tu garderais celui-là.
+Thor tombe à genoux. Plus rien ne brille en lui. Mjolnir tombe à côté, lourd, ordinaire.
+Thor tend la main. Il referme les doigts sur le manche. Il tire. Mjolnir ne bouge pas.
+Il tire encore. Rien. Le marteau reste collé au béton, comme s'il pesait une planète.
+Thor le fixe de son seul œil. Il ne comprend pas. Puis il comprend.
+Thor
+(tout bas, au marteau)
+J'ai laissé mourir un monde. Tu as raison.
+Doom
+Il t'a jugé. Plus vite que je ne pensais.
+Au bord du cercle d'Owen, posé sur le béton, le manche tourné vers Thor : le marteau noir des racines.
+Doom
+L'autre t'attend.
+Thor détourne la tête.
+Derrière Doom, la bâche près de l'antenne glisse. Une forme se lève. Trois mètres. Une armure grise et verte, rivetée, forgée dans le château de pierre. Un masque de métal à l'image de celui de Doom, trop petit pour la tête qu'il cache.
+Elle fait un pas. Le toit tremble.
+Elle s'arrête devant Thor, à genoux. Elle lève un poing énorme.
+Thor lève son œil vers le masque. Il ne voit qu'une armure. Mais il a entendu le pas. Lourd. Un pas qui fait trembler le béton, et qui hésite quand même.
+Thor
+Ce pas-là, je l'ai entendu dans une arène. Sur Sakaar. Il a bien failli me tuer.
+Le poing reste en l'air. Au poignet du géant, entre deux plaques d'armure, pend un bracelet de métal fendu en deux.
+Thor
+(doucement)
+Ami du travail ?
+Un long temps. Le géant retire son masque. Le visage de HULK. Mais les yeux de BRUCE BANNER, derrière des lunettes cassées, attachées avec du fil de fer.
+Banner
+Salut, Thor.
+Thor
+Pourquoi, Banner ?
+Banner
+Il m'a montré ses calculs. Je les ai refaits trois fois. Ils sont justes, Thor. Il n'y a aucune issue.
+Banner
+Sauf une. Et pour la prendre, il faut porter le pouvoir de tout un univers dans un bras. Sans mourir.
+Il regarde son bras droit. Guéri depuis longtemps. Pas une cicatrice.
+Banner
+J'ai porté les six pierres, Thor. Ce bras a brûlé jusqu'à l'os. Je sais exactement ce que ça fait à un corps. Ses gants, c'est moi qui les ai dessinés.
+Banner
+J'ai un fils, maintenant. Quelque part. Il faut qu'il reste un monde pour lui.
+Thor
+Tu nous as quittés pour lui.
+Banner
+Je ne vous ai pas quittés. J'ai choisi le seul plan où il reste quelque chose après.
+Il baisse le poing. Il ne frappe pas.
+Banner
+Va-t'en, Thor. À New York, j'ai failli tuer un gamin en costume rouge et bleu. Je ne frapperai plus jamais quelqu'un qui ne peut pas se défendre.
+Sam attrape Thor par le bras.
+Sam
+(radio)
+Le hangar, on vous envoie Thor. Je suis juste derrière. Thor, va. Va !
+Thor se relève. Il recule vers la porte du toit, s'appuyant sur Stormbreaker comme sur une canne. Doom le regarde partir.
+Doom
+(aux sorcières)
+Un dieu qui recule. Retenez ça aussi.
+Il se détourne. Ça ne l'intéresse pas.
+Walker et Red Guardian, eux, ne fuient pas. Ils ont vu ce que tout le monde a compris : sans Owen, Doom n'a rien. Ils foncent vers lui, de deux côtés à la fois.
+Walker
+Le petit ! On prend le petit !
+Owen les voit arriver. Il panique. Il lève les mains, comme on se protège d'un coup.
+De l'autre côté de la rue, la tour voisine, soixante étages de verre et d'acier, s'arrache du sol. Ses fondations sortent de terre dans une pluie de bitume. Elle monte. Elle bascule au-dessus de la Watchtower, à l'horizontale, et cache le ciel.
+Shuri
+(radio, la voix blanche)
+Ce truc pèse… je n'ai même pas de chiffre.
+Owen ferme les yeux. Il lâche.
+La tour tombe sur le toit.
+Une ombre verte jaillit sous elle. Banner. Il plante les pieds dans le béton, qui se fend jusqu'au trentième étage, et il la reçoit sur les épaules.
+La tour s'arrête. À trois mètres au-dessus de Steve, de Yelena, de Walker, de Red Guardian, de tous ceux qui sont encore sur le toit.
+Banner hurle. Ses genoux plient. Ils ne cèdent pas.
+Banner
+(entre ses dents)
+Victor !
+Doom pose la main sur l'épaule d'Owen.
+Doom
+Owen. Regardez-moi. Personne ne vous touchera. Remettez-la.
+Owen rouvre les yeux. Il tremble. La tour s'élève, quitte les épaules de Banner, retourne au-dessus de la rue et redescend sur ses fondations, doucement, comme si rien ne s'était passé. Une seule vitre tombe et se brise.
+Banner tombe à genoux. Il respire comme un homme qui a porté une montagne.
+Walker le regarde. Il ne comprend plus de quel côté est ce type.
+Red Guardian
+(tout bas)
+Il nous a sauvés.
+Doom
+(sans se retourner)
+Ne touchez plus jamais à Owen. La prochaine fois, je ne l'arrêterai pas.
+EXT. WATCHTOWER — TOIT — CONTINU
+Le ciel est entièrement blanc, maintenant. Plus de bleu. Les formes immenses sont presque nettes. On ne peut pas les regarder longtemps.
+Le combat s'est arrêté tout seul. Personne n'a plus la force de frapper.
+Doom a repris sa place, au bord du toit, face au ciel. Owen est à côté de lui, à genoux, les mains à plat sur le béton.
+Steve se relève. Il saigne au front. Il marche vers Owen. Pas vers Doom.
+Doom le voit. Il ne l'arrête pas.
+Steve s'accroupit à côté d'Owen. Les deux hommes face à face.
+Steve
+Owen, c'est ça ?
+Owen
+Ouais.
+Steve
+Vous savez ce qu'il va faire ?
+Owen
+Il va faire un monde.
+Steve
+Le sien.
+Owen
+Il en faut bien un.
+Steve ne trouve rien à répondre à ça.
+Steve
+Vous n'êtes pas obligé de l'aider.
+Owen
+Vous savez combien de temps je suis resté seul ? Là où il n'y avait plus rien ?
+Steve
+Non.
+Owen
+Moi non plus. Il n'y avait plus de temps. Juste moi. J'ai parlé tout seul. J'ai chanté. J'ai oublié des chansons.
+Owen
+Et un jour, il est arrivé. Il m'a dit mon nom. Je l'avais oublié.
+Owen
+Il m'a promis que je reverrais Marsha. (un temps) J'ai lâché sa main, une fois. Je lâcherai pas la sienne.
+Il regarde Steve. Il a les yeux mouillés.
+Owen
+Vous seriez venu, vous ?
+Steve
+(un long temps)
+Je ne savais pas que vous existiez.
+Owen
+Lui, si.
+Owen se retourne vers le ciel. Il remet ses mains à plat sur le béton.
+Steve reste accroupi à côté de lui. Il pourrait le frapper. Il pourrait l'assommer. Il ne le fait pas.
+Derrière lui, Doom parle, sans se retourner.
+Doom
+Merci, capitaine. Tu es le seul ici qui ne frappe pas un homme qui a peur. C'est pour cela que tu as perdu.
+INT. WATCHTOWER — HANGAR — CONTINU
+Le Radeau, porte ouverte. Shuri et Forge au panneau de commande. Les lumières du hangar clignotent : le pouvoir des Beyonders fait trembler les fils électriques.
+Les douze sont là. America au centre, déjà dans son cercle. Reed. Shuri. Forge. Ben. Thor, qu'on aide à s'asseoir. Scott. Cyclope. Charles. Johnny. Sam, qui redescend en courant, le bouclier dans le dos.
+Et Bob, debout à l'entrée, qui n'ose pas monter.
+Red Guardian, descendu du toit en courant, lui pose les mains sur les épaules.
+Red Guardian
+Écoute-moi. Là-bas, tu es le héros. Pas moi. Toi. Tu comprends ?
+Bob
+Je suis le plus dangereux.
+Red Guardian
+C'est la même chose, mon garçon. Tout dépend de qui tu protèges.
+Il le pousse doucement dans la coque.
+Johnny est à la porte de la coque. Il voit Sue, près de la porte du hangar, Franklin dans les bras. Il redescend une marche.
+Johnny
+Tu te souviens ? Le toit. Tu m'avais dit non.
+Sue
+Je me souviens.
+Johnny
+J'ai le droit de te dire non, maintenant ?
+Sue
+(un sourire)
+Non. Mais merci d'avoir demandé.
+Johnny remonte. Il ne s'enflamme pas. Pour une fois, il pleure comme tout le monde.
+Ben regarde vers la porte du hangar. Sue est là, Franklin dans les bras. Elle n'avance pas.
+Ben
+Suzie…
+Sue
+Monte, Ben.
+Ben
+Je peux rester, moi aussi. Je suis en pierre. Je tiendrai peut-être.
+Sue
+Rien ne tiendra. Monte. Il aura besoin de quelqu'un pour le forcer à dormir.
+Ben monte. Il ne se retourne pas. Il ne peut pas.
+Reed est à la porte de la coque. Il regarde Sue. Elle lui fait un signe de la main. Petit. Comme quand on dit au revoir à quelqu'un qui part travailler.
+Reed lui rend le signe.
+La porte se referme.
+Shuri
+Coque scellée. Régulateurs.
+Scott
+Régulateurs… ok… je crois. Oui. Oui !
+Forge
+Bulle à zéro. America, c'est à toi.
+America ferme les yeux. Elle frappe le sol du pied.
+Rien. Une étincelle. Le portail s'ouvre sur un centimètre et se referme en grésillant. Au plafond, des signes pâles apparaissent sur le béton, comme gravés par une main invisible : les runes du toit, qui descendent à travers la tour.
+America
+Quelque chose me bloque !
+Shuri
+Les sorcières. Leur cercle couvre tout le bâtiment.
+Forge est déjà sous le panneau de commande, sa main mécanique ouverte en dix outils.
+Forge
+Leur sort a une fréquence. Tout a une fréquence. Shuri, les plaques de vibranium de la coque. Fais-les vibrer à l'envers.
+Shuri
+À l'envers de quoi ?
+Forge
+De ça.
+Il branche un câble dans un capteur. Sur l'écran, une onde : la psalmodie des sorcières, transformée en courbe. Shuri inverse la courbe. La coque se met à bourdonner, très bas.
+Au plafond, les runes pâlissent. Une à une, elles s'éteignent.
+Forge
+(en lisant la courbe)
+Bizarre. Ce n'est pas leur magie à elles. Elles la puisent ailleurs. Chez quelqu'un de très puissant. Quelqu'un qui dort.
+Shuri
+Tu viens de démonter de la magie avec un tournevis.
+Forge
+Un tournevis et beaucoup de rancune. Vas-y, petite.
+Dans toute la tour, en même temps, chaque ampoule, chaque réacteur, chaque ascenseur s'allume à pleine puissance, comme Reed l'a demandé. La Watchtower brille comme un phare sous le ciel blanc.
+Reed fixe un écran. Une courbe dépasse encore toutes les autres.
+Reed
+Ça ne suffit pas. Le Radeau, il ne le voit plus. Mais dès qu'America ouvre, il verra la porte.
+Shuri
+Il nous faut plus de bruit. Beaucoup plus.
+Thor détache sa sangle. Il pose Stormbreaker sur son siège, avec soin, comme on couche un enfant, et serre la sangle par-dessus.
+Sam
+Thor. Assieds-toi.
+Thor
+Il vous faut un orage. Et là-haut, il y a des choses qui effacent des mondes. Personne ne les a jamais frappées.
+Sam
+Personne ne peut.
+Thor
+Personne n'a essayé.
+Reed
+Si tu sors, la porte ne se rouvrira pas.
+Thor
+Je sais compter, Richards.
+Un deuxième clic de sangle. Bob s'est levé aussi.
+Bob
+Il ne peut pas y aller tout seul.
+Sam
+Bob… C'est ta place.
+Bob
+Vous me l'avez donnée. Personne ne m'avait jamais rien donné. (un temps) J'aimerais la donner, moi aussi.
+Thor le regarde. Ce garçon qui sourit trop poliment.
+Thor
+Tu sais où on va ?
+Bob
+Là-haut.
+Thor
+Et après ?
+Bob
+Je pensais que vous saviez.
+Thor éclate de rire. Le premier depuis des semaines.
+Shuri
+(aux écrans, la voix serrée)
+Dix passagers. La coque tient. Les calculs tiennent.
+Sam se lève. Il serre la main unique de Thor. Longtemps.
+Thor
+Construis-leur quelque chose, Sam. Un endroit où mon frère pourra venir, un jour.
+Thor
+(à tous)
+Laissez les deux places vides. Que quelqu'un, là-bas, se souvienne qu'il en manquait deux.
+Shuri rouvre la porte. Ils sortent de la coque. Elle la referme derrière eux. Dans le hangar, Red Guardian les voit passer. Il attrape Bob par le bras.
+Red Guardian
+Mon garçon… qu'est-ce que tu fais ?
+Bob
+Vous m'avez dit que j'étais le héros.
+Red Guardian
+(les larmes aux yeux)
+Je ne pensais pas que tu me croirais.
+Bob le serre contre lui. Maladroitement. Puis il suit Thor dans l'escalier.
+Shuri
+Soixante secondes avant que le ciel soit entièrement blanc.
+EXT. WATCHTOWER — TOIT — CONTINU
+Thor et Bob sortent sur le toit. Au-dessus, les formes immenses descendent sur New York.
+Tout le monde se retourne. Steve. Bucky. Yelena, qui soutient Walker. Namor, à genoux. Banner, immobile près de l'antenne. Doom, au bord du toit, dans le cercle d'Owen.
+Yelena
+Bob ? Qu'est-ce que tu fais là ? Tu devrais être…
+Bob
+Je sais.
+Elle comprend. Elle ne dit plus rien.
+Thor marche jusqu'à Mjolnir, toujours là où il est tombé. Il referme la main sur le manche. Il tire. Rien.
+Doom
+(sans se retourner)
+Toujours pas.
+Thor se tourne vers le marteau noir, au bord du cercle d'Owen. Il s'approche.
+Steve
+Thor. Non.
+Doom
+Prends-le. Il est fait pour toi, maintenant. Pour ceux qui savent qu'ils ne sont plus dignes de rien.
+Thor s'agenouille. Il referme la main sur le manche noir. Il tire.
+Le marteau ne bouge pas.
+Il tire plus fort. Les veines de son cou ressortent. Rien. Le marteau de l'indigne reste collé au toit.
+Un silence.
+Thor regarde sa main. Puis le marteau noir. Puis, doucement, il se met à rire. Un rire qui monte, énorme, qui roule sur tout le toit.
+Doom se retourne enfin.
+Thor
+Il ne veut pas de moi. (il rit) Tu entends, Victor ? Il ne veut pas de moi !
+Il se relève et tend la main, sans regarder. Mjolnir s'arrache du béton et vient se loger dans sa paume, dans un coup de tonnerre qui fait trembler toute la ville.
+Bucky
+(un souffle)
+Il est digne.
+Thor
+(à Doom)
+Tu t'es trompé de marteau.
+À côté de lui, Bob ferme les yeux. La lumière monte en lui : de l'or, éblouissant, la lumière du Sentry, celle qu'il a toujours eu peur de montrer. Et derrière lui, son ombre s'étend : le Néant, immense, qui pour une fois ne lui fait plus peur. Les deux ensemble. Enfin d'accord.
+Bob
+On va mourir aujourd'hui.
+Thor
+Oui. Alors faisons-le pour qu'on chante nos noms.
+Bob
+Personne ne connaît mon nom.
+Thor
+Robert. Ils le connaîtront.
+Thor
+Le dernier arrivé au Valhalla paie à boire.
+Bob
+Je ne bois pas.
+Thor
+Tu apprendras, là-bas.
+Thor se tourne vers le géant en armure, près de l'antenne.
+Thor
+Tu viens, ami du travail ?
+Banner ne bouge pas. Un long temps.
+Banner
+Je ne peux pas.
+Thor
+Alors ne viens pas. Mais ne l'aide pas non plus.
+Thor et Bob s'élèvent. Un éclair et une traînée d'or, droit vers le ciel blanc.
+Doom
+Banner. Arrête-les.
+Banner ne bouge pas.
+Banner
+Non.
+INT. WATCHTOWER — HANGAR — CONTINU
+Le hangar tremble. Par les grilles d'aération tombent de la lumière dorée et des éclairs.
+Forge
+Maintenant, petite ! Il regarde le ciel !
+America frappe le sol une deuxième fois.
+Une étoile de lumière s'ouvre sous la coque, dans le sol du hangar. Elle ne mène nulle part. De l'autre côté, il n'y a rien : pas de noir, pas de blanc. Rien.
+Le Radeau s'enfonce dedans.
+L'étoile se referme. Le Radeau a disparu.
+Dans le hangar vide, il ne reste que les marques à la craie, et Sue, et Franklin. Et Red Guardian, qui regarde le plafond.
+INT. LE RADEAU — HORS DE TOUT
+Les sangles tremblent. Sur les écrans de Shuri : pas de noir, pas de blanc. Rien. La coque grince, comme si quelque chose l'écrasait de tous les côtés à la fois.
+Shuri
+La bulle s'effrite. Vingt pour cent. Quinze.
+America crie. Ses jambes lâchent. Johnny tend le bras depuis son siège et la rattrape avant qu'elle tombe.
+Scott
+Régulateurs à fond… allez, allez, allez…
+Charles détache sa sangle. Il se penche hors de son siège, vers elle. Hors de la protection des régulateurs.
+Scott
+Professeur ! Les régulateurs ne protègent que les sièges !
+Charles ne l'écoute pas. Il pose deux doigts sur la tempe d'America.
+Charles
+Ne regarde pas dehors. Écoute-moi. Je suis dans ta tête. Je te tiens. Tu n'as rien d'autre à faire que respirer.
+America respire. La bulle cesse de trembler.
+Autour de Charles, l'air se trouble. Une lumière rouge et bleue le traverse par vagues. Ses cheveux blanchissent, repoussent, foncent. Ses mains se rident, puis se lissent. Scott a déjà vu ça une fois, dans une camionnette.
+Scott
+(tout bas)
+Non, non, non…
+Il attrape Charles par le col et le ramène dans son siège. Le régulateur se referme sur lui. La lumière s'éteint.
+Dans le siège, un homme de quarante ans. Les cheveux bruns. Le visage lisse. Les mêmes yeux.
+Charles regarde ses mains. Elles ne tremblent plus.
+America
+(les yeux fermés, en larmes)
+Merci, le prof.
+Elle ouvre les yeux. Elle le voit.
+America
+…C'est qui, lui ?
+Scott
+(à bout de souffle)
+Le prof. Avec quarante ans de moins. Je peux expliquer. Enfin, non.
+Charles
+(il touche son visage)
+J'avais oublié cet homme-là. (un temps) Il faisait beaucoup d'erreurs.
+Ben pose sa grosse main de pierre sur le siège de Bob, vide. À côté, le siège de Thor, avec Stormbreaker attaché dessus.
+Deux places vides.
+Un long silence. Personne ne sait quoi faire de ses mains.
+Sam sort la liste de sa poche. Il la retourne. Au dos, il n'y a rien. Il la regarde quand même.
+Sam
+Thor. Bob.
+Un temps. Puis Scott, sans lever les yeux.
+Scott
+Cassie Lang.
+Johnny
+Sue Storm.
+Reed
+Franklin Richards. (un temps) Quatre ans.
+Ben
+Les gamins de Yancy Street. J'ai jamais su leurs noms. (un temps) Eux, ils savaient le mien.
+Shuri
+Namor.
+America
+Shang-Chi.
+Cyclope
+Logan. Wade.
+Sam
+Steve Rogers. Peggy Carter. James Rogers. Bucky Barnes.
+Tout le monde se tourne vers Charles. Il a les yeux fermés.
+Charles
+Erik. (un temps) Et des milliards d'autres. Je les ai tous entendus. (il rouvre les yeux) On a le temps. Je vais commencer.
+EXT. CIEL AU-DESSUS DE NEW YORK — CONTINU
+Thor et Bob montent. Plus haut que les nuages. Plus haut que le ciel blanc. Les formes des Beyonders sont si grandes qu'on ne voit pas où elles finissent.
+Thor frappe. Ce n'est plus la Force d'Odin : c'est Mjolnir, qui l'a jugé digne, et sa propre vie, qu'il brûle d'un seul coup. L'éclair entre dans une des formes. Pour la première fois, quelque chose se fend dans leur géométrie : une ligne noire.
+Bob s'y jette, or et nuit à la fois. La forme se brise comme du verre. Des éclats gris pleuvent sur Manhattan, gros comme des immeubles, et s'effacent avant de toucher le sol.
+Sur le toit, tout le monde lève la tête.
+Walker
+Ils les touchent…
+Yelena
+Ils les tuent.
+Une deuxième forme tombe. Puis une troisième.
+Thor
+(en plein ciel, riant)
+Trois, Robert ! Tu en es à combien ?
+Bob
+Je ne compte pas.
+Thor
+Moi, si !
+Les autres formes se tournent vers eux. Elles n'attaquent pas. Elles regardent.
+La couleur quitte Bob en premier. L'or devient gris. Le noir devient gris. Il flotte, immobile, de plus en plus pâle.
+Bob
+(tout bas)
+Ça va. Je connais. C'est calme, ici.
+Il n'y a plus rien à l'endroit où il était.
+Thor est seul. Le gris monte le long de son bras. Il frappe une dernière fois, de toutes ses forces, et il rit encore.
+Thor
+Attends-moi, Robert. C'est toi qui paies.
+Un éclair blanc. Puis plus rien.
+Silence.
+Très haut, un point rouge tombe à travers les nuages, en feu. Mjolnir. Il traverse le ciel et se plante dans le toit de la Watchtower, à un mètre de Steve. Un cratère.
+Steve le regarde. Il pose la main sur le manche. Il pourrait le soulever. Il ne le fait pas.
+Yelena fixe le ciel vide.
+Yelena
+(la voix cassée)
+Idiot.
+Namor baisse la tête, comme devant un roi.
+EXT. WATCHTOWER — TOIT — CONTINU
+Doom lève les yeux. Trois trous dans la géométrie des Beyonders. Les formes qui restent tremblent. Elles sont plus pâles. Plus lentes.
+Doom
+Ils saignent.
+Doom
+(un temps)
+Merci, fils d'Odin. Tu viens de m'ouvrir la porte.
+Steve se retourne vers lui. Il comprend. Ce que Thor et Bob ont donné, Doom va s'en servir.
+Steve
+Non…
+INT. LA CITADELLE, AU-DELÀ DU TEMPS — CONTINU
+Loki, sur son trône, les bras tendus dans les branches. Parmi des milliers de branches, une seule, dorée, toute proche de sa main, s'éteint doucement.
+Loki ferme les yeux. Une larme coule.
+Loki
+(un murmure)
+Frère.
+Il ne lâche pas les branches. Il ne peut pas. Il pleure en tenant tout ce qui existe.
+EXT. WATCHTOWER — TOIT — CONTINU
+Strange tourne la tête d'un coup. Vers le bas. Vers le bâtiment sous ses pieds. Il ferme les yeux. Sur son front, une seconde, un troisième œil s'entrouvre, puis se referme.
+Doom le remarque.
+Doom
+Qu'y a-t-il ?
+Strange rouvre les yeux. Il regarde Doom. Puis le ciel.
+Strange
+Rien. Deux étoiles qui s'éteignent. Et un portail de Kamar-Taj qui se ferme quelque part. Le dernier.
+Doom se détourne. Strange garde les yeux baissés une seconde de plus. Clea le regarde. Elle a compris. Elle ne dit rien non plus.
+Les formes immenses sont au-dessus de New York.
+La couleur part. Le vert des arbres de Central Park devient gris. Le rouge des feux de circulation devient gris. Le jaune des taxis.
+Puis le son. Les sirènes s'arrêtent. Le vent s'arrête.
+Doom pose la main sur l'épaule d'Owen.
+Doom
+Maintenant.
+Owen ferme les yeux. Autour de lui, sur le toit, un cercle de trois mètres garde ses couleurs. Un petit cercle de couleurs, de béton ordinaire, au milieu d'un monde qui s'efface.
+Doom fait un pas et entre dans le cercle. Strange, Clea, les trois sorcières et Banner y entrent derrière lui, sans un mot. Banner en dernier. Il se retourne une seconde vers Mjolnir, planté dans le toit. Puis il baisse les yeux.
+Au-dessus de lui, les Beyonders s'arrêtent. Quelque chose dans leur géométrie change. Ils regardent. Peut-être.
+Doom lève les deux mains vers eux.
+Leur lumière se plie. Elle descend vers lui en spirale, comme de l'eau vers un siphon. Elle passe dans ses gants, ceux que Banner a dessinés, puis dans ses bras, dans le masque fissuré. Le masque se répare.
+Les formes, dans le ciel, pâlissent. Elles deviennent grises. Elles s'immobilisent.
+Steve, Bucky, Yelena, Walker, tous ceux qui sont encore sur le toit regardent sans pouvoir bouger.
+Doom tourne la tête vers eux. Sa voix est différente. Plus calme. Immense.
+Doom
+Votre monde était perdu avant que vous sachiez qu'il était malade.
+Doom
+Mais il y aura un monde. C'est plus que ce que vous allez laisser.
+Steve
+Avec qui dedans ?
+Doom
+Ceux que je choisirai.
+Steve
+Chez moi, celui qui choisit se met en dernier. (un temps) Toi, tu t'es mis en premier.
+Doom le regarde. Longtemps.
+Doom
+Tu es le seul ici que je n'ai jamais vu venir, Rogers.
+Steve ne répond pas. Devant un homme qui vient d'avaler des dieux, il tourne le dos. Il marche vers l'escalier. Il rentre chez lui. Bucky le suit, sans un mot.
+Le blanc arrive.
+INT. WATCHTOWER — QUARTIERS DE STEVE — CONTINU
+La petite cuisine de service. Il n'y a plus de bruit dehors.
+Peggy a mis un disque sur un vieux tourne-disque trouvé on ne sait où. Une chanson des années quarante. Le son grésille.
+James est assis sur le comptoir. Sue est sur le canapé, Franklin endormi contre elle. Elle regarde la fenêtre, où le ciel est déjà blanc.
+Steve entre. Il saigne encore au front. Bucky va s'asseoir à côté de James et lui passe un bras autour des épaules. Personne ne dit rien.
+Peggy lui tend la main.
+Peggy
+Danse avec moi, Steve Rogers. Comme le premier soir.
+Steve
+Le premier soir, j'avais quatre ans de retard.
+Peggy
+Tu es toujours en retard. Mais tu arrives toujours.
+Il prend sa main. Ils dansent. Mal. Lentement. Au milieu d'une cuisine trop petite.
+James les regarde. Bucky aussi. Bucky sourit, pour la première fois du film.
+James
+(tout bas, à Bucky)
+Il danse mal.
+Bucky
+Il a toujours dansé mal. C'est pour ça qu'elle l'aime.
+La lumière dans la fenêtre devient plus blanche.
+Steve ferme les yeux. Peggy pose la tête contre son épaule.
+La musique continue encore une seconde.
+Blanc.
+NOIR.
+Silence complet.
+Puis, en lettres blanches, au centre de l'écran :
+1943 — DÉBUT
+Un temps.
+2028 — FIN
+Le texte reste. Puis s'efface.
+GÉNÉRIQUE.
+SCÈNE POST-GÉNÉRIQUE
+EXT. LE POINT IMMOBILE — HORS DE TOUT
+Un monde en morceaux recousus.
+Une forêt qui ressemble au Wakanda, collée à un désert qui ressemble à autre chose. Une rue de Brooklyn des années quarante, avec ses enseignes, au bord d'un océan qui n'existait pas. Un morceau de manoir, sans manoir autour. Des montagnes qui ne vont pas ensemble.
+Au-dessus, un ciel qui n'a jamais existé.
+Au loin, immobiles, gigantesques, gris comme de la pierre, les formes des Beyonders. Elles ne bougent plus. On dirait des statues abandonnées au bord du monde.
+Au centre, sur une colline, Doom. Assis. Pas sur un trône : sur un rocher, la tête entre ses mains gantées, comme quelqu'un de très fatigué. À son poignet, le fichu brûlé de sa mère. Owen est allongé dans l'herbe, endormi. Dans son sommeil, sa main serre une main qui n'est pas là.
+Un bruit. Le premier bruit de ce monde.
+Dans le ciel, une étoile de lumière s'ouvre.
+Une coque noire et argent en tombe. Elle frappe le sol, rebondit, glisse sur cent mètres dans la poussière, et s'arrête au pied de la colline.
+Doom lève lentement la tête.
+La porte de la coque s'ouvre en grinçant. De la fumée. Puis une silhouette, qui sort en titubant, le bouclier au bras. Sam. Derrière lui, Reed. Puis Cyclope, qui porte dans ses bras un Charles Xavier de quarante ans. Puis Ben, qui porte Stormbreaker dans ses deux bras, comme on porte quelqu'un.
+Doom se lève.
+Pour la première fois du film, il ne dit rien. Il n'avait pas prévu ça.
+Reed lève les yeux vers lui. Il ne dit rien non plus.
+Derrière Doom, Strange et Clea. Les trois sorcières. Banner, immense, assis dans l'herbe comme un enfant fatigué ; il regarde Reed sortir de la coque, puis détourne les yeux. Strange observe la coque fumante. Il n'a pas l'air surpris. Le coin de sa bouche bouge, à peine.
+À l'écart, sur un rocher, une femme est assise de dos. Une robe rouge sombre. Autour de ses poignets, les mêmes runes qu'au château, qui brillent comme des chaînes. Elle n'a plus de poussière sur sa robe.
+Elle tourne lentement la tête vers le Radeau.
+WANDA MAXIMOFF. Ses yeux s'allument de rouge.
+Un deuxième bruit.
+Plus loin, une deuxième étoile s'ouvre dans le ciel. Un autre vaisseau en tombe. Noir et violet, en vibranium, la proue taillée comme la tête d'un félin. Lui ne s'écrase pas : il se pose.
+Shuri sort du Radeau en boitant. Elle reconnaît la coque : le point bleu de sa carte, celui qui s'était éteint.
+La rampe s'abaisse. Un homme en armure noire descend et retire son masque. T'CHALLA. Plus âgé. Une cicatrice sur la joue. Vivant.
+T'Challa
+Chez moi, c'est toi qui es partie la première.
+Shuri
+(la voix cassée)
+Chez moi, c'était toi.
+Il pose son front contre le sien. Une seconde. Puis il relève la tête et regarde tout : les rescapés, les statues grises, Doom sur sa colline. Owen bouge dans son sommeil ; Doom tourne aussitôt la tête vers lui. T'Challa l'a vu.
+Il ramasse une poignée de terre. Moitié terre rouge, moitié sable. Une ligne nette entre les deux, comme une couture.
+T'Challa
+(à Doom)
+Les coutures se voient.
+NOIR.
+FIN
