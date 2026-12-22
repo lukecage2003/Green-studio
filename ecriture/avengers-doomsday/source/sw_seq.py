@@ -252,13 +252,16 @@ B=[
 "Victor : « Tout vit. » Noir. Carton : RECOMMENCEMENT."],
 "La boucle est bouclée avec le « Tout meurt » de Doomsday."),
 # POST-GÉNÉRIQUE
-(["Le nouvel univers. Un manoir vide à Westchester, sans école encore. Cyclope répare une grille rouillée.",
-"Charles descend au sous-sol et pose un vieux casque sur sa tête. Silence.",
+(["Le nouvel univers, avec ses propres X-Men, joués par des acteurs nouveaux. Un manoir vide à Westchester, sans école encore. Scott Summers, dix-sept ans, des lunettes de soudeur aux verres rouges, répare une grille rouillée.",
+"Au sous-sol, Charles Xavier, la trentaine, pose sur sa tête un casque bricolé, plein de fils. Silence.",
 "Un esprit s'allume, quelque part. Dix. Mille. Partout sur la planète, des enfants naissent avec le gène X, comme des fenêtres qui s'allument le soir.",
-"Charles retire le casque : « Ils arrivent. » Cyclope : « Combien ? » Charles : « Tous. »",
-"Sur les marches du perron, une fleur qui n'était pas là s'ouvre comme une porte. Au milieu du Pacifique, une île vivante sort de l'eau et respire.",
-"Charles touche la fleur : « Erik aurait adoré ça. » Carton : LES X-MEN REVIENDRONT."],
-"Le passage de relais vers la saga mutante."),
+"Charles retire le casque : « Ils arrivent. » Scott : « Combien ? » Charles : « Tous. »",
+"Sur le perron, une fleur qui n'était pas là s'ouvre comme une porte. Au milieu du Pacifique, une île vivante sort de l'eau et respire. Charles touche la fleur : « Erik va adorer ça. » Scott : « C'est ça qui m'inquiète. »",
+"Coupe. Un laboratoire sous une ville, même aube. Les mêmes lumières, sur un mur d'écrans, chacune avec un nom et une séquence génétique. Un homme en manteau d'un autre siècle, un losange rouge au front, les regarde comme un collectionneur regarde un catalogue : MISTER SINISTER.",
+"Derrière lui, quatre cuves. Quatre fois son visage, dont un de femme. Chacune marquée d'une couleur de cartes : carreau, trèfle, cœur, pique. Sinister : « Quatre têtes pour chercher. »",
+"Il verse une fiole de sang marquée SUMMERS, SCOTT dans une cinquième machine, qui n'a pas de corps. « Une cinquième pour trouver. » L'écran s'allume sur un seul mot : ENIGMA.",
+"Sinister se détourne, satisfait. Derrière lui, l'écran écrit tout seul : « Merci, Nathaniel. » Dans les cuves, les quatre clones ouvrent les yeux en même temps. Noir. Carton : LES X-MEN REVIENDRONT."],
+"La saga mutante commence avec ses nouveaux visages, et son premier ennemi : Sinister croit créer Enigma, mais c'est Enigma qui se sert de lui."),
 ]
 n_sc=sum(len(a[2]) for a in acts); assert len(B)==n_sc,(len(B),n_sc)
 k=0; body=''; total=0
@@ -276,10 +279,10 @@ h1{{font-size:22pt;margin:0 0 4px}}h2{{font-size:14pt;border-bottom:2px solid #2
 .mn{{float:right;font-weight:normal;color:#666;font-size:9pt}}.who{{color:#666;font-size:8.8pt;margin:1px 0 3px 22px}}ol{{margin:3px 0 4px 0;padding-left:40px}}li{{margin:1px 0}}
 .ch{{font-size:9.2pt;color:#333;margin-left:22px}}.note{{background:#f4f1e8;border-left:4px solid #b08d3c;padding:8px 10px;margin:8px 0}}
 .tag{{display:inline-block;font-size:8pt;background:#4a6d8c;color:#fff;padding:0 5px;border-radius:3px}}.pb{{page-break-before:always}}</style></head><body>
-<h1>Avengers : Secret Wars — séquencier (v1)</h1>
+<h1>Avengers : Secret Wars — séquencier (v2)</h1>
 <div class="sub">Étape 5 de la méthode · {k} séquences · cinq actes et une scène post-générique · film ≈ {total} min, soit ≈ 2 h 50 avec le titre et le générique</div>
-<div class="note"><b>Statut.</b> Le séquencier suit le plan scène par scène v7, scène pour scène, et détaille chaque séquence en temps forts. Chaque fiche finit par ce qui a changé quand la scène se termine. Tout est une <span class="tag">PROPOSITION</span> à valider avant l'écriture. Les répliques citées donnent le ton et la voix de chaque personnage ; elles seront retravaillées à l'écriture.</div>
-<div class="note"><b>Scène post-générique.</b> Elle annonce la saga mutante, qui doit suivre <i>Secret Wars</i> au cinéma, avec un film X-Men prévu en 2028 et des X-Men joués par de nouveaux acteurs. Charles et Cyclope, qui ont survécu dans le Radeau, passent le relais. L'île vivante est Krakoa, créée par Hickman dans <i>House of X</i> (2019), le même auteur que <i>Secret Wars</i>.</div>
+<div class="note"><b>Statut.</b> Le séquencier suit le plan scène par scène v8, scène pour scène, et détaille chaque séquence en temps forts. Chaque fiche finit par ce qui a changé quand la scène se termine. Tout est une <span class="tag">PROPOSITION</span> à valider avant l'écriture. Les répliques citées donnent le ton et la voix de chaque personnage ; elles seront retravaillées à l'écriture.</div>
+<div class="note"><b>Scène post-générique.</b> Elle annonce la saga mutante, qui doit suivre <i>Secret Wars</i> au cinéma, avec un film X-Men prévu en 2028. Charles et Scott y sont ceux du nouvel univers, joués par un casting entièrement nouveau ; les survivants du Radeau restent dans leur histoire. L'île vivante est Krakoa, créée par Hickman dans <i>House of X</i> (2019). Mister Sinister, ses quatre clones marqués des couleurs des cartes et Enigma viennent d'<i>Immortal X-Men</i> et de <i>Sins of Sinister</i> (2022-2023) : dans les comics, les clones ont été créés pour nourrir une cinquième intelligence, Enigma, qui leur prend tout ce qu'ils trouvent.</div>
 {body}
 <h2>Étape suivante</h2><p>Une fois le séquencier validé (ou corrigé), l'écriture commence par l'acte I, avec un minutage mesuré comme pour <i>Doomsday</i>.</p>
 <p style="color:#666;font-size:8.5pt;margin-top:14px">Texte de démonstration écrit à titre personnel, sans but commercial. Les personnages et l'univers Marvel appartiennent à leurs ayants droit.</p>

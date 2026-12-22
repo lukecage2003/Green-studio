@@ -65,8 +65,8 @@ acts=[
 ("EXT. UNE RUE — CONTINU","La même rue, au niveau du trottoir. Victor attend au bord. La jeune femme passe devant lui et lui sourit, comme on sourit à un inconnu. Il la regarde arriver de l'autre côté. Autour : des enfants, une marchande d'herbes, du bruit, des couleurs. Gros plan sur ce visage que personne ne connaît. Victor : « Tout vit. » Noir. Carton : RECOMMENCEMENT.","Victor","La boucle est bouclée. Doomsday s'ouvrait dans le noir sur Reed : « Tout meurt. » Secret Wars se ferme sur Victor, puis le noir : « Tout vit. »",1),
 ]),
 ]
-acts.append(("SCÈNE POST-GÉNÉRIQUE","Le teasing de la saga suivante : les mutants arrivent dans le nouvel univers.",[
-("INT. UN MANOIR DE WESTCHESTER — AUBE","Le nouvel univers. Un manoir vide, sans école encore. Charles descend au sous-sol ; Cyclope répare la grille. Charles pose un vieux casque sur sa tête. Silence. Puis un esprit s'allume, quelque part. Dix. Mille. Partout sur la planète, des enfants naissent avec le gène X, comme des fenêtres qui s'allument le soir. Charles retire le casque. « Ils arrivent. » Cyclope : « Combien ? » « Tous. » Sur les marches du perron, une fleur qui n'était pas là s'ouvre comme une porte. Au milieu du Pacifique, une île vivante sort de l'eau et respire. Charles touche la fleur : « Erik aurait adoré ça. » Carton : LES X-MEN REVIENDRONT.","Charles, Cyclope","Annonce la saga mutante qui suit Secret Wars dans le MCU (film X-Men prévu en 2028, X-Men joués par de nouveaux acteurs). L'île vivante, c'est Krakoa, créée par Hickman dans House of X (2019), le même auteur que Secret Wars. La fleur fait écho à l'arbre de Thor.",2),
+acts.append(("SCÈNE POST-GÉNÉRIQUE","Le teasing de la saga suivante : les mutants arrivent dans le nouvel univers, et Mister Sinister les attend.",[
+("INT. UN MANOIR DE WESTCHESTER — AUBE / INT. UN LABORATOIRE SOUS UNE VILLE — MÊME AUBE","Le nouvel univers, avec ses propres X-Men, joués par un casting entièrement nouveau. Un manoir vide, sans école encore. Scott Summers, dix-sept ans, répare une grille. Charles Xavier, la trentaine, pose un casque bricolé sur sa tête : partout sur la planète, des enfants naissent mutants, comme des fenêtres qui s'allument le soir. « Ils arrivent. » « Combien ? » « Tous. » Une fleur s'ouvre sur le perron ; une île vivante sort du Pacifique. Charles : « Erik va adorer ça. » Scott : « C'est ça qui m'inquiète. » Coupe. Les mêmes lumières, sur un mur d'écrans, chacune avec un nom et une séquence génétique. Mister Sinister les regarde comme un collectionneur. Derrière lui, quatre cuves, quatre fois son visage, chacune marquée d'une couleur de cartes. « Quatre têtes pour chercher. » Il verse une fiole marquée SUMMERS, SCOTT dans une cinquième machine, sans corps. « Une cinquième pour trouver. » L'écran s'allume : ENIGMA. Sinister se détourne. Derrière lui, l'écran écrit seul : « Merci, Nathaniel. » Les quatre clones ouvrent les yeux en même temps. Carton : LES X-MEN REVIENDRONT.","Charles et Scott (nouveaux acteurs), Mister Sinister, ses clones","Annonce la saga mutante qui suit Secret Wars dans le MCU (film X-Men prévu en 2028, nouveau casting). Krakoa (Hickman, House of X). Les quatre clones de Sinister et Enigma, la cinquième intelligence qui se sert d'eux (Immortal X-Men, Sins of Sinister). Sinister croit créer Enigma ; c'est Enigma qui l'utilise.",3),
 ]))
 target={"ACTE I":28,"ACTE II":34,"ACTE III":30,"ACTE IV":38,"ACTE V":31}
 rows=[]; n=0; total=0; overview=[]
@@ -97,7 +97,7 @@ h1{{font-size:21pt;margin:0 0 4px}}h2{{font-size:13.5pt;border-bottom:2px solid 
 table{{border-collapse:collapse;width:100%;margin:4px 0 10px}}td,th{{border:1px solid #bbb;padding:4px 5px;vertical-align:top;text-align:left;font-size:8.7pt}}th{{background:#eee}}
 tr{{page-break-inside:avoid}}.num{{text-align:center}}.note{{background:#f4f1e8;border-left:4px solid #b08d3c;padding:8px 10px;margin:8px 0}}
 .tag{{display:inline-block;font-size:8pt;background:#4a6d8c;color:#fff;padding:0 5px;border-radius:3px}}.pb{{page-break-before:always}}</style></head><body>
-<h1>Avengers : Secret Wars — plan scène par scène (v7)</h1>
+<h1>Avengers : Secret Wars — plan scène par scène (v8)</h1>
 <div class="sub">Étape 4 de la méthode · {n} scènes · cinq actes · film ≈ {total} min, soit ≈ 2 h 50 avec le titre et le générique</div>
 <div class="note"><b>Statut.</b> Ce plan suit toutes les décisions validées dans la roadmap v10. Le découpage, les répliques citées et les minutages sont une <span class="tag">PROPOSITION</span> à valider avant le séquencier et l'écriture des scènes. Les répliques sont des pistes de ton, pas du texte définitif.</div>
 <h2>Vue d'ensemble</h2>
@@ -105,11 +105,11 @@ tr{{page-break-inside:avoid}}.num{{text-align:center}}.note{{background:#f4f1e8;
 <tr><td colspan="2"><b>Film</b></td><td class="num"><b>{n}</b></td><td class="num"><b>{total}</b></td></tr>
 <tr><td colspan="3">Titre et générique</td><td class="num">≈ 9</td></tr>
 <tr><td colspan="3"><b>Total</b></td><td class="num"><b>≈ {total+9}</b></td></tr></table>
-<p><b>Scène post-générique</b> : elle teste la saga suivante du MCU, celle des mutants. Elle compte dans le minutage du film.</p>
+<p><b>Scène post-générique</b> : elle annonce la saga suivante du MCU, celle des mutants, avec les nouveaux X-Men et Mister Sinister. Elle compte dans le minutage du film.</p>
 <h2>Les fils tenus</h2><table><tr><th style="width:24%">Fil</th><th>Où il est tenu</th></tr>{ck}</table>
 {"".join(rows)}
 <h2>Étape suivante</h2>
-<p>Le séquencier (v1) détaille chaque scène en temps forts. Une fois validé, l'écriture commence acte par acte, avec un minutage mesuré comme pour <i>Doomsday</i>.</p>
+<p>Le séquencier (v2) détaille chaque scène en temps forts. Une fois validé, l'écriture commence acte par acte, avec un minutage mesuré comme pour <i>Doomsday</i>.</p>
 <p style="color:#666;font-size:8.5pt;margin-top:14px">Texte de démonstration écrit à titre personnel, sans but commercial. Les personnages et l'univers Marvel appartiennent à leurs ayants droit.</p>
 </body></html>'''
 open('sw_plan.html','w').write(doc)
