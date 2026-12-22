@@ -43,7 +43,7 @@ moments=[
 ("Acte V","Sam lit sa liste ; Sue reste avec Franklin.","« Et le dernier nom, c'est le mien. » / « Je sais quel âge il a. Je l'ai porté. »","Les choix du film ont un prix, et on le voit sur des visages."),
 ("Acte V","Steve donne le fil au Radeau.","James : « Papa. J'ai froid. » Steve : « Ça veut dire qu'on n'a plus besoin de se cacher. »","Onze ans de cachette prennent fin en une phrase d'enfant."),
 ("Acte V","Thor refuse de reprendre Mjolnir à Steve, tente de soulever le marteau noir, puis son bras de bois refleurit.","« Il ne veut pas de moi ! Tu entends, Victor ? » / « Robert. Ils le connaîtront. » / « Attends-moi, Robert. C'est toi qui paies. »","Doom avait annoncé que « ce bras » refuserait Thor, et le bras meurt après la grande frappe. Le marteau des indignes ne veut pas de lui : il est donc digne. Une feuille pousse sur le bois mort. Le retournement se fait en riant, sans reprendre Mjolnir, qui reste à Steve pour se battre."),
-("Acte V","Bob s'efface dans le ciel.","« Ça va. Je connais. C'est calme, ici. »","Le plus dangereux de tous s'efface sans avoir peur. Une goutte d'ombre tombe vers la ville : personne ne la voit, et le public croit à sa mort."),
+("Acte V","Bob tombe du ciel.","« Ça va. Je connais. C'est calme, ici. »","Le plus dangereux de tous tombe sans avoir peur. Tout le monde le croit mort ; juste avant la fin, on le revoit au fond d'un cratère, qui respire encore, une ombre refermée sur lui."),
 ("Radeau","Les deux places vides. Sam sort la liste ; chacun dit un nom.","Scott : « Cassie Lang. » / Ben : « J'ai jamais su leurs noms. Eux, ils savaient le mien. » / Charles : « Et des milliards d'autres. Je les ai tous entendus. On a le temps. Je vais commencer. »","Ça referme Odin, Cassie et Thor en même temps. Les survivants deviennent ceux qui se souviennent."),
 ("Acte V","Doom vient de prendre le pouvoir des Beyonders.","« Chez moi, celui qui choisit se met en dernier. Toi, tu t'es mis en premier. » « Tu es le seul ici que je n'ai jamais vu venir, Rogers. »","Steve gagne la discussion en perdant tout. Puis il lui tourne le dos."),
 ("Fin","La danse dans la cuisine.","« Danse avec moi, Steve Rogers. Comme le premier soir. » « Le premier soir, j'avais quatre ans de retard. » « Tu es toujours en retard. Mais tu arrives toujours. » Puis : 1943 — DÉBUT / 2028 — FIN.","La dernière image avant le générique : un homme qui danse mal, et une vie entière en deux dates."),
@@ -74,7 +74,7 @@ chars=[
 ("Bucky Barnes","Terre-616","Ancien député. Parrain de James. Reste.","Meurt dans la cuisine."),
 ("Thor","Terre-616","Rejoint Loki aux racines, y perd l'œil de Rocket et son bras droit. Stormbreaker devient son bras (le manche est le bras de Groot). Confie Mjolnir à Steve. Le marteau de l'indigne le refuse, son bras refleurit.","Meurt en tuant trois Beyonders."),
 ("Loki","Hors du temps","Tient l'arbre du temps. A caché les Rogers. Explique comment le fil se donne.","Vivant sur son trône. Sent mourir la branche de Thor."),
-("Bob / Sentry","Terre-616","Reçoit la place de Sue, la rend pour suivre Thor.","Disparaît dans le ciel ; tout le monde le croit mort. Une goutte d'ombre tombe vers la ville (il revient dans Secret Wars)."),
+("Bob / Sentry","Terre-616","Reçoit la place de Sue, la rend pour suivre Thor.","Tombe du ciel, brisé ; tout le monde le croit mort. Il survit à l'incursion hors du Radeau, protégé par son ombre (il revient dans Secret Wars)."),
 ("Shuri","Terre-616","Construit la coque. Voit mourir deux Terres. Repère l'autre radeau.","Survit. Retrouve un T'Challa."),
 ("T'Challa (variant)","L'univers du point bleu repéré par Shuri à l'acte III","Dans son monde, c'est Shuri qui est morte la première. Son vaisseau en vibranium a quitté sa Terre avant la fin et a dérivé jusqu'à Battleworld. Il pose son vaisseau dans la cité des morts, là où Doom ne regarde jamais. Le stratège et le roi des morts de la suite.","Vivant sur Battleworld."),
 ("Namor","Terre-616","Donne le vibranium, propose d'effacer la mémoire de Steve.","Meurt."),
@@ -101,7 +101,7 @@ chars=[
 ]
 charrows=''.join(f'<tr><td><b>{a}</b></td><td>{b}</td><td>{c}</td><td>{d}</td></tr>' for a,b,c,d in chars)
 
-twelve=[("1","America Chavez","Survit"),("2","Reed Richards","Survit"),("3","Shuri","Survit"),("4","Forge","Survit"),("5","Ben Grimm","Survit"),("6","Sam Wilson","Survit"),("7","Thor","Laisse sa place, meurt"),("8","Cyclope","Survit"),("9","Charles Xavier","Survit"),("10","Scott Lang","Survit"),("11","Johnny Storm","Survit"),("12","Bob (place de Sue)","Laisse sa place, disparaît dans le ciel")]
+twelve=[("1","America Chavez","Survit"),("2","Reed Richards","Survit"),("3","Shuri","Survit"),("4","Forge","Survit"),("5","Ben Grimm","Survit"),("6","Sam Wilson","Survit"),("7","Thor","Laisse sa place, meurt"),("8","Cyclope","Survit"),("9","Charles Xavier","Survit"),("10","Scott Lang","Survit"),("11","Johnny Storm","Survit"),("12","Bob (place de Sue)","Laisse sa place, tombe du ciel, survit hors du Radeau")]
 twrows=''.join(f'<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>' for a,b,c in twelve)
 
 cont=[
@@ -153,7 +153,7 @@ changes=[
 "Dernière relecture : l'autre Terre est déjà visible, comme une deuxième lune, quand Reed vient chez Steve (James en parle dans le jardin) ; Wong compte les anneaux puis repart chercher Strange ; on explique comment Le Fauve et Forge arrivent à la Watchtower ; Magneto a enfin un moment face à Doom sur le toit ; Bucky suit Steve jusqu'à la cuisine au lieu d'y être déjà.",
 "Magneto, avant de détruire sa Terre : la grille d'Auschwitz et le Kaddish, dit seul (« il faut être dix »), jusqu'à « Celui qui fait la paix dans les hauteurs ».",
 "Thor : aux racines, le manche de Stormbreaker (le bras que Groot a donné) prend racine dans son épaule et devient son bras. Il confie Mjolnir à Steve. Sur le toit, Steve cloue Doom à genoux avec Mjolnir. Le bras de Thor meurt après la grande frappe, puis refleurit quand le marteau noir le refuse. Une feuille tombe du ciel après sa mort. Il laisse une branche sur son siège.",
-"Bob ne meurt plus à coup sûr : quand il s'efface, une goutte d'ombre tombe vers la ville sans que personne la voie. Il revient, très mal en point, dans Secret Wars.",
+"Bob survit à l'incursion, comme Hypérion dans les comics, sans être dans le Radeau : le combat avec Thor est gardé tel quel, mais Bob n'est plus effacé. Il tombe dans la ville, brisé ; juste avant le blanc, on le voit respirer au fond d'un cratère, son ombre refermée sur lui. Il revient, très mal en point, dans Secret Wars.",
 "Les Beyonders effacent les entités, comme dans les comics : deux scènes courtes pendant le voyage de Johnny (les Célestes ; le Tribunal Vivant et Éternité) et un plan de Doom qui regarde mourir Éternité. Le récit de Johnny est raccourci en conséquence.",
 "Scène post-générique réécrite : le Radeau tombe loin de Doom, dans une cité de tombeaux wakandaise ; Strange cache la lumière ; Doom ne découvre jamais le Radeau. Mjolnir est planté à côté de son rocher.",
 "Pour compenser : les explications de Reed sur la signature de Steve et la redite d'America sur Strange sont raccourcies.",
@@ -174,7 +174,7 @@ qs=[
 ("1943","Gardé sur le carton de fin."),
 ("T'Challa","Univers choisi : celui du point bleu. Scène courte, en teasing."),
 ("Wanda","Son retour après Multiverse of Madness passe par VisionQuest. Le film ne l'explique pas à l'écran : c'est voulu."),
-("Pour la suite","Accroches laissées ouvertes : Mjolnir, laissé debout sur le toit d'un monde effacé ; la branche de Thor, qui bourgeonne sur Battleworld et par laquelle Loki pourrait revenir ; la goutte d'ombre de Bob ; Marsha, la promesse que Doom n'a pas tenue ; Wanda réveillée ; Strange, qui a menti ; T'Challa, qui a vu la faille de Doom."),
+("Pour la suite","Accroches laissées ouvertes : Mjolnir, laissé debout sur le toit d'un monde effacé ; la branche de Thor, qui bourgeonne sur Battleworld et par laquelle Loki pourrait revenir ; Bob, vivant au fond de son cratère ; Marsha, la promesse que Doom n'a pas tenue ; Wanda réveillée ; Strange, qui a menti ; T'Challa, qui a vu la faille de Doom."),
 ]
 qrows=''.join(f'<tr><td><b>{a}</b></td><td>{b}</td></tr>' for a,b in qs)
 

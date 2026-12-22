@@ -1,0 +1,109 @@
+import html
+E=lambda t: t  # texts are written as HTML-safe
+acts=[
+("ACTE I — LA CITÉ DES MORTS","Le monde de Doom naît en une nuit ; les rescapés se cachent chez les morts ; Reed décide d'aller mentir à Doom.",[
+("EXT. LE POINT IMMOBILE — AUBE DU PREMIER JOUR","Suite directe de la scène post-générique. Doom se lève de son rocher. Il lève les mains, et le monde reçoit un passé : un palais pousse autour du morceau de toit où Mjolnir est planté ; des villes se remplissent de gens qui se réveillent avec mille ans de souvenirs du dieu Doom ; sur les remparts, des Gobelins verts, tous pareils, éclatent du même rire. Un seul endroit refuse : un morceau de Manhattan reste noir. Owen dort. Strange regarde l'horizon où il a caché la lumière. Doom : « Il leur faut un shérif. » Strange : « Et à toi ? » Doom : « Un monde qui ne pose pas de questions. » Titre.","Doom, Strange, Clea, Owen, Banner, les sorcières, Wanda","Ouverture spectaculaire. Garde la suite directe tout en donnant à Battleworld une histoire inventée. Le Quartier noir est posé dès la première image.",4),
+("EXT. LA NÉCROPOLE — MÊME AUBE","Les rescapés se réveillent entre les tombeaux. On compte : dix, et T'Challa. Il dit en une phrase ce qu'il est : « Les vivants ont un roi pour leur dire quoi faire. Les morts en ont un pour les écouter. » Ben plante la branche de Thor entre deux tombeaux, avec le bourgeon. Sam sort la liste ; le dos est blanc.","Les dix, T'Challa","Installe la base, le roi des morts, l'arbre-horloge et la liste.",4),
+("INT. LE VAISSEAU DE T'CHALLA","Premier face-à-face Reed et T'Challa. T'Challa montre la carte de Battleworld : des morceaux recousus, et une cité où Doom ne regarde jamais. Il se méfie : « Dans mon monde, tu as voulu tout sauver seul. Ça n'a pas marché. » Reed : « Dans le mien aussi. »","Reed, T'Challa, Shuri","Pose l'alliance difficile qui fera le plan.",3),
+("EXT. UNE RUE DE BROOKLYN, ANNÉES QUARANTE","Première sortie par les portails d'America : Sam, America, Cyclope. Des gens vivent comme s'ils avaient toujours été là. Un vieux tailleur dessine un ciel qui n'existe plus. Les Gobelins arrivent en planeur, en riant, et l'emmènent. Cyclope reconnaît le rire du prologue ; il veut tirer, Sam l'en empêche.","Sam, America, Cyclope, les Gobelins","Montre le monde de Doom et sa police. Rappelle le prologue.",4),
+("INT. LE PALAIS — SALLE DU TRÔNE","Le trône est bâti autour de Mjolnir, debout dans la pierre. Strange fait son rapport de shérif. Doom, à propos du tailleur : « Donnez-lui un autre souvenir. » Owen dort dans une alcôve, Banner à côté de lui. Wanda, enchaînée, regarde tout sans rien dire. Banner : « Mon fils ? » Doom : « Bientôt. »","Doom, Strange, Banner, Owen, Wanda","Le dieu, sa cour et ses promesses. Mjolnir qu'il ne peut ni soulever ni déplacer.",3),
+("EXT. LA NÉCROPOLE — NUIT","Strange vient en secret. « Il ne vous voit pas. Moi si. » Le monde se déchire aux coutures parce qu'Owen rêve de Marsha. Reed demande quel avenir il a vu. Strange : « Le seul où vous vous en sortez passe par lui. » Reed croit qu'il parle de Doom.","Strange, Reed, T'Challa, les rescapés","L'agent double. Fausse piste : « lui », c'est Owen.",3),
+("INT. LA NÉCROPOLE — TOMBEAU DES ROIS","T'Challa seul avec les morts ; ses mains refroidissent ; on entend des voix. Shuri demande à entendre l'autre Shuri, celle de son monde à lui. Il refuse : « Elle n'est pas toi. Et je ne suis pas lui. »","T'Challa, Shuri","Le prix du pouvoir de T'Challa. La blessure des deux Shuri.",2),
+("EXT. LA NÉCROPOLE — AU PIED DE L'ARBRE","Conseil. Cyclope veut attaquer. Johnny, revenu du bord du monde : « Les statues ne sont pas mortes. Elles attendent. » Reed décide d'aller seul au palais. Ben : « Toi, mentir ? »","Tous","Les deux menaces : Doom et les Beyonders endormis. La décision de Reed.",3),
+("EXT. LES COUTURES","Reed traverse les morceaux : désert, neige, forêt. Il se rend à une patrouille de Gobelins. « Dites à Victor que Reed Richards est là. »","Reed, les Gobelins","Fin de l'acte : Reed entre dans la gueule du loup.",2),
+]),
+("ACTE II — LE PALAIS","Reed ment et travaille avec Doom ; dehors, la révolte commence et Bob est retrouvé ; Doom tue Strange.",[
+("INT. LE PALAIS — SALLE DU TRÔNE","Le mensonge. Reed dit qu'il était dans le morceau du toit, près du cercle d'Owen, et qu'il est le seul. Doom fait lire Reed par la magie de Wanda. Wanda voit la vérité. Elle ne dit rien. Doom : « Tu as appris à mentir. » Reed : « J'ai appris à me taire. »","Reed, Doom, Wanda","Premier temps de la confrontation Reed et Doom. Wanda commence à se retourner, en silence.",4),
+("INT. LE PALAIS — LABORATOIRE","Doom montre les coutures qui se déchirent. « Moi, je voulais un égal. » Ils travaillent ensemble, à la craie sur la pierre, comme à l'université. Reed doit l'aider vraiment pour ne pas être découvert.","Reed, Doom","Deuxième temps : les deux génies, presque amis.",3),
+("EXT. LA NÉCROPOLE","Shuri et Forge construisent l'inverseur de runes, comme dans le Radeau. Johnny monte au bord du monde et regarde les statues.","Shuri, Forge, Johnny","Prépare la libération de Wanda et le sacrifice de Johnny.",2),
+("EXT. UN VILLAGE DE MONTAGNE","Charles réveille la mémoire d'un village : les gens se souviennent de leur ancien monde et de leurs morts. La joie, puis la peur.","Charles, Cyclope, Sam","La graine de la révolte.",3),
+("EXT. LE VILLAGE — PLUS TARD","Les Gobelins attaquent. Sam et Cyclope se battent. Cyclope arrache un premier masque : dedans, du gris, personne. Des villageois meurent. Charles : « C'est moi qui les ai réveillés. »","Cyclope, Sam, Charles, les Gobelins","Le prix de la révolte. Il n'y a personne sous les masques.",4),
+("EXT. LISIÈRE DU QUARTIER NOIR","Sur le chemin du retour, Charles s'arrête. « Il y a quelqu'un, là-dedans. Il a peur. Et quelque chose a peur pour lui. »","Charles, Sam, Ben","Prépare le retour de Bob.",1),
+("INT. QUARTIER NOIR — UN APPARTEMENT","Sam et Ben entrent dans la nuit. Ils trouvent Bob assis par terre, gris, fendu comme une statue, très mal en point ; le Néant le tient en vie. « Vous êtes revenus. Personne ne revient, d'habitude. » Ben : « On a dit ton nom, dans le Radeau. » Bob pleure. L'ombre recule.","Bob, Sam, Ben","Le retour de Bob, comme Hypérion : il a survécu seul à la fin de son monde.",4),
+("INT. LE PALAIS — LA CHAMBRE D'OWEN","Owen se réveille un moment. Il parle à Reed de Marsha, de la rue qu'elle voulait traverser. « Il a dit qu'il me la rendrait. » Reed comprend deux choses : Owen est la clé, et Doom lui ment.","Reed, Owen","Owen, cœur caché du film. Reed devine le plan.",3),
+("INT. LE PALAIS — UN JARDIN EN CONSTRUCTION","La tentation. Doom : « Je ne peux pas te rendre Franklin. Mais je peux te donner l'endroit où il aurait couru. » Reed dessine un jardin. Il fait semblant d'accepter. Une part de lui accepte vraiment.","Reed, Doom","Troisième temps : Reed tenté.",3),
+("INT. LE PALAIS — L'ALCÔVE DE WANDA","Doom promet à Wanda de lui rendre ses enfants si elle continue à lui donner sa magie.","Doom, Wanda","Prépare le choix de Wanda.",2),
+("INT. LE PALAIS — SALLE DU TRÔNE","Les sorcières montrent à Doom la nuit de l'arrivée : une lumière au loin, et un mandala orange qui passe devant. Doom : « Qu'as-tu caché ? » Strange ne répond pas. Reed : « Moi. C'était moi qui arrivais. » Doom le croit. Il tue Strange. « Alors il est mort pour toi. » Reed ne bouge pas. Clea fuit par un portail. Dans son sommeil, Owen serre la main ; une couture se déchire.","Doom, Strange, Reed, Clea, Owen","Quatrième temps : le choix le plus dur de Reed. Doom ne découvre toujours pas le Radeau : il croit que la lumière, c'était Reed. Fin de l'acte II.",5),
+]),
+("ACTE III — LES MORTS PARLENT","Les morts donnent ce qui manquait ; Bob et le Néant s'accordent ; le plan est arrêté et chacun connaît sa place.",[
+("EXT. LA NÉCROPOLE","Clea arrive, blessée : Strange est mort, et Reed a menti pour les couvrir. Sam est furieux qu'il n'ait rien fait. T'Challa : « Il a fait ce que j'aurais fait. Et il ne se le pardonnera pas. »","Clea, Sam, T'Challa, les rescapés","Clea prend la place de Strange. Le groupe comprend le prix.",3),
+("INT. LA NÉCROPOLE — TOMBEAU DES ROIS","T'Challa cherche Strange parmi les morts : il est là, il regarde, il ne parle pas. Une femme qui n'est pas wakandaise demande son fils. C'est la mère de Victor. T'Challa refuse de s'en servir comme d'une arme.","T'Challa, la mère de Doom","Le plus grand angle mort de Doom. Le refus de T'Challa.",3),
+("INT. LE PALAIS — LABORATOIRE","Banner apprend qu'aucun morceau de Battleworld n'a été gardé pour son fils. Il cache dans ses dessins les plans des gants et les donne à Reed. « Il tient ses promesses ? » Reed : « Il en fait à ceux qui en ont besoin. »","Banner, Reed","Le basculement de Banner. Les plans pour Scott.",3),
+("INT. LE PALAIS — L'ALCÔVE DE WANDA","Doom recrée Billy et Tommy avec la magie de Wanda : « Ils n'ont jamais été morts. Ils étaient faits de toi. » Elle les serre contre elle.","Doom, Wanda, Billy, Tommy","Le piège parfait pour Wanda.",3),
+("EXT. LA NÉCROPOLE — LES DEUX SHURI","C'est la morte qui demande à parler à la vivante. Par la bouche de T'Challa, deux phrases : « Il ronfle. Ne le laisse pas porter tout seul. »","T'Challa, Shuri","Le moment d'émotion de l'acte. Peu de mots.",2),
+("INT. L'ESPRIT DE BOB","Charles emmène Bob dans les pièces de sa mémoire où il a honte. Le Néant y est. « Il a volé tous les mondes, il s'est assis à la place de Dieu. Et c'est moi, le monstre ? » Bob : « Non. C'est moi aussi. » Ils sont d'accord. L'or et le noir se mélangent : un soleil noir aux bords dorés.","Bob, le Néant, Charles","La fusion de Sentry et du Néant.",5),
+("EXT. YANCY STREET","Ben trouve sa rue recousue dans Battleworld : sa casquette sur une marche, pas de gamins. Johnny le rejoint : « Ils bougent, Ben. Les statues. Chaque fois que l'arbre grandit. »","Ben, Johnny","Le cœur de Ben. Les Beyonders se réveillent.",2),
+("EXT. LA NÉCROPOLE — AU PIED DE L'ARBRE","America ramène Reed une heure en secret. Reed et T'Challa arrêtent le plan, et chacun a sa place (section 3). T'Challa à Bob : « Tu ne gagneras pas. » Bob : « Je sais. Il faut juste qu'il me regarde longtemps. » Reed accepte.","Tous","Le plan, comme dans les comics. Le choix dur de Reed pour Bob.",5),
+("EXT. LE PALAIS — BALCON","L'arbre de Thor est devenu si grand qu'on le voit du palais. Doom : « Un arbre que je n'ai pas planté. » Il n'ira pas dans la cité des morts : il envoie les Gobelins le brûler.","Doom","Le compte à rebours. Doom reste aveugle aux morts.",2),
+("EXT. LA NÉCROPOLE — LA VEILLE","De petits moments. Sam écrit des noms au dos de la liste. Scott répète « Cassie Lang » à voix basse. Cyclope et Charles, en silence. Johnny, à Ben : « Garde-moi une place. »","Tous","Respiration avant la guerre.",2),
+]),
+("ACTE IV — LA GUERRE SECRÈTE","Tout arrive en même temps : Sentry contre Doom, la révolte, Wanda, Johnny, et Sam qui soulève Mjolnir.",[
+("EXT. LE CIEL DE BATTLEWORLD","Le ciel devient noir en plein jour. Au milieu, un point d'or, comme une éclipse à l'envers. Le Sentry frappe le palais.","Bob / Sentry","Ouverture de la guerre.",2),
+("EXT. LES MORCEAUX DE BATTLEWORLD","Doom sort du palais pour la première fois. Le combat traverse la rue de Brooklyn, le désert, la forêt. Chaque coup fait trembler une couture. Owen serre la main dans son sommeil, et le monde tient.","Bob / Sentry, Doom","Le combat épique, à la place de Thanos.",4),
+("INT. LE PALAIS — SALLE DU TRÔNE","Pendant que Doom regarde le ciel, Scott rétrécit et entre dans les gants de Doom, guidé par les plans de Banner et la voix de Reed.","Scott, Reed","L'objectif du plan.",2),
+("EXT. LA RUE DE BROOKLYN","Bob fend le masque de Doom ; Doom saigne. « Tu te souviens de mon nom ? » Doom l'attrape par la nuque et lui arrache la colonne vertébrale, en ombre chinoise sur le soleil noir qui s'éteint. « D'où viens-tu ? Qui d'autre ? » Bob sourit et ne dit rien. Le Néant rit une dernière fois.","Bob / Sentry, Doom","Le sacrifice de Bob. Doom ne découvre toujours pas le Radeau.",4),
+("EXT. LA NÉCROPOLE","Les Gobelins viennent brûler l'arbre. Le Radeau, toujours couvert par le fil de Loki, reste invisible. Ben couvre l'arbre de son corps ; le feu glisse sur sa pierre.","Ben, Clea, les Gobelins","Ben le jardinier. Le Radeau reste caché.",3),
+("EXT. LES VILLES","La révolte. Sam commande. Charles réveille une ville entière. Cyclope attaque la caserne et arrache le masque d'un Gobelin : il n'y a personne à haïr.","Sam, Cyclope, Charles, America","La guerre des petites gens.",4),
+("INT. LE PALAIS — L'ALCÔVE DE WANDA","Shuri et Forge arrivent par un portail de Clea. L'inverseur éteint les runes. Forge brise les chaînes, sans savoir de quel côté Wanda va tomber.","Shuri, Forge, Wanda, Billy, Tommy","Libérer la femme la plus dangereuse du monde.",3),
+("INT. LE PALAIS — L'ALCÔVE DE WANDA","Wanda laisse partir ses enfants une deuxième fois : « Au revoir, mes chéris. » Elle brise le cercle des sorcières. Puis elle parle aux Gobelins, partout à la fois : « Il n'y a personne. Rentrez. » Dans tout Battleworld, ils tombent en poussière grise.","Wanda","Le choix de Wanda.",4),
+("INT. LE PALAIS — UN COULOIR","Doom revient, blessé, le masque fendu. Banner se met en travers de son chemin et le frappe. Son bras brûle comme après le claquement de doigts. Doom le jette à travers un mur.","Banner, Doom","La rédemption de Banner.",3),
+("EXT. LE BORD DU MONDE","Les statues se réveillent. Johnny monte vers elles, entre dans leur inventaire et s'y coche lui-même, à la place du monde. Elles se rendorment. Sa flamme s'éteint. Sur l'arbre brûlé, Ben voit une étoile disparaître.","Johnny, Ben","Le sacrifice de Johnny.",4),
+("INT. LE PALAIS — SALLE DU TRÔNE","Doom trouve Reed près d'Owen. Sam entre. Il pose la main sur Mjolnir et le soulève. Doom : « Encore un que je n'ai pas vu venir. » Le coup de Sam brise le trône.","Sam, Doom, Reed, Owen","L'héritage de Steve. Écho à « Tu es le seul ici que je n'ai jamais vu venir, Rogers ».",4),
+("EXT. LE PALAIS","Doom emporte Owen vers la colline du premier jour. Reed le suit.","Doom, Owen, Reed","Fin de l'acte IV.",1),
+]),
+("ACTE V — CE QU'ON REND","Owen ouvre la main ; Reed refait le multivers sans recréer Franklin ; Owen et Loki échangent leurs places.",[
+("EXT. LA COLLINE","Owen se réveille entre Reed et Doom. Doom : « Marsha t'attend. » Charles arrive par un portail d'America et montre la vérité à Owen : Marsha ne reviendra pas, et Doom le savait.","Owen, Doom, Reed, Charles, America","La vérité pour Owen.",4),
+("EXT. LA COLLINE","T'Challa arrive. La mère de Victor a choisi de parler. Par sa bouche : « Victor. Tu as assez porté. » Doom recule.","T'Challa, Doom, la mère de Doom","La seule chose que le dieu de Battleworld ne pouvait pas entendre.",4),
+("EXT. LA COLLINE","Doom : « Avec ce pouvoir, tu aurais fait mieux ? » Reed : « Oui. » Un temps. « Je t'aurais demandé de l'aide. »","Reed, Doom","Cinquième temps : la question.",3),
+("EXT. LA COLLINE","Owen ouvre la main. Le pouvoir passe dans les gants ; Scott, à l'intérieur, l'envoie vers Reed. Scott ressort. Pour lui, il s'est passé des mois, comme dans le monde quantique de Doomsday ; il a répété le nom de Cassie tout ce temps.","Owen, Scott, Reed, Doom","Le pouvoir change de main. Scott survit.",3),
+("INT. UN ESPACE BLANC","Reed tient le pouvoir. Une silhouette d'enfant de quatre ans attend dans le blanc. Reed ne la touche pas. Il refait le multivers. Sa dernière décision, avant de rendre le pouvoir : guérir le visage de Victor.","Reed","Sixième temps : le visage. Franklin n'est pas recréé.",4),
+("EXT. L'ARBRE DE THOR","America ouvre une porte dans l'arbre brûlé, où un seul bourgeon a survécu. « Et si je lâche ? » Elle répond elle-même : « Je lâche pas. » Owen monte prendre le trône de Loki. Loki descend, libre.","America, Owen, Loki, Clea","Le retour de Loki par l'arbre de son frère.",4),
+("EXT. LA NÉCROPOLE","T'Challa reste roi des morts au lieu de vivre avec Shuri. Les morts s'en vont avec lui : Strange, Johnny, Bob, dont l'ombre ne fait plus peur à personne.","T'Challa, Shuri, les morts","Le choix de T'Challa.",3),
+("EXT. UN MONDE NEUF","Épilogue. Doom, le visage guéri, est un homme dans un monde qu'il n'a pas choisi ; il voit son visage dans une vitrine. Il demande une dernière fois à Reed comment ils sont arrivés. Reed ne répond pas. Sam écrit « Bob Reynolds » au dos de la liste et barre « Sentry ». Ben plante une pousse. Loki raconte une histoire.","Doom, Reed, Sam, Ben, Loki, les survivants","Ce qui reste. Doom ne saura jamais rien du Radeau.",4),
+("EXT. LA CITADELLE, AU-DELÀ DU TEMPS","Owen, sur le trône, tient les branches du nouveau multivers. Il regarde une jeune femme traverser une rue dans un monde neuf. Elle reste en couleur. Ce n'est pas sa Marsha. Il sourit quand même. Carton : RECOMMENCEMENT.","Owen","Dernière image.",2),
+]),
+]
+target={"ACTE I":28,"ACTE II":34,"ACTE III":30,"ACTE IV":38,"ACTE V":31}
+rows=[]; n=0; total=0; overview=[]
+for title,summ,scenes in acts:
+    t=sum(s[4] for s in scenes); total+=t
+    overview.append((title,summ,len(scenes),t))
+    body=''
+    for (h,what,who,why,d) in scenes:
+        n+=1
+        body+=f'<tr><td class="num">{n}</td><td><b>{h}</b><br>{what}</td><td>{who}</td><td>{why}</td><td class="num">{d}</td></tr>'
+    rows.append(f'<h2 class="pb">{title} <span class="dur">≈ {t} min</span></h2><p class="summ">{summ}</p><table><tr><th style="width:4%">#</th><th style="width:52%">Scène</th><th style="width:15%">Qui</th><th style="width:23%">À quoi elle sert</th><th style="width:6%">Min.</th></tr>{body}</table>')
+ov=''.join(f'<tr><td>{a}</td><td>{s}</td><td class="num">{c}</td><td class="num">{t}</td></tr>' for a,s,c,t in overview)
+checks=[
+("Doom ne découvre jamais le Radeau","Sc. 1 et 6 : Strange a caché la lumière. Sc. 10 : Wanda voit la vérité et se tait. Sc. 20 : Reed dit que la lumière, c'était lui. Sc. 35 : le fil de Loki cache toujours le Radeau aux Gobelins, puis Wanda les dissout. Sc. 34 : Bob meurt sans répondre. Sc. 50 : Reed ne répond pas."),
+("Les morts ne reviennent pas","Ils regardent et ne parlent pas, sauf la Shuri de T'Challa (sc. 25) et la mère de Doom (sc. 44), toujours par la bouche de T'Challa. Les enfants de Wanda ne sont pas des morts : ils étaient faits de sa magie."),
+("Reed contre Doom, sept temps","Le mensonge (10), l'égal (11), la tentation (18), Strange (20), la question (45), le visage (47), le secret (50)."),
+("Bob","Survit à l'incursion hors du Radeau, comme Hypérion (Doomsday). Retrouvé (16), fusion (26), choix (28), combat et mort (31-34), parmi les morts (49), son nom sur la liste (50)."),
+("Mjolnir","Planté dans le palais dès la scène 1 ; Doom passe à côté chaque jour. Sam le soulève (41)."),
+("L'arbre de Thor","Planté (2), il grandit et attire les Beyonders (27), Doom le voit (29), Ben le protège (35), Loki descend par le dernier bourgeon (48)."),
+("Le mot interdit","Le vaisseau s'appelle toujours « le Radeau »."),
+]
+ck=''.join(f'<tr><td><b>{a}</b></td><td>{b}</td></tr>' for a,b in checks)
+doc=f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Avengers : Secret Wars — plan scène par scène</title><style>@page{{size:A4;margin:14mm 13mm}}body{{font-family:Georgia,serif;font-size:9.6pt;color:#1a1a1a;line-height:1.38}}
+h1{{font-size:21pt;margin:0 0 4px}}h2{{font-size:13.5pt;border-bottom:2px solid #222;padding-bottom:3px;margin-top:16px;page-break-after:avoid}}
+.sub{{color:#555;margin-bottom:10px}}.dur{{float:right;font-size:10pt;color:#555;font-weight:normal}}.summ{{font-style:italic;color:#333;margin:4px 0 6px}}
+table{{border-collapse:collapse;width:100%;margin:4px 0 10px}}td,th{{border:1px solid #bbb;padding:4px 5px;vertical-align:top;text-align:left;font-size:8.7pt}}th{{background:#eee}}
+tr{{page-break-inside:avoid}}.num{{text-align:center}}.note{{background:#f4f1e8;border-left:4px solid #b08d3c;padding:8px 10px;margin:8px 0}}
+.tag{{display:inline-block;font-size:8pt;background:#4a6d8c;color:#fff;padding:0 5px;border-radius:3px}}.pb{{page-break-before:always}}</style></head><body>
+<h1>Avengers : Secret Wars — plan scène par scène</h1>
+<div class="sub">Étape 4 de la méthode · {n} scènes · cinq actes · film ≈ {total} min, soit ≈ 2 h 50 avec le titre et le générique</div>
+<div class="note"><b>Statut.</b> Ce plan suit toutes les décisions validées dans la roadmap v4. Le découpage, les répliques citées et les minutages sont une <span class="tag">PROPOSITION</span> à valider avant le séquencier et l'écriture des scènes. Les répliques sont des pistes de ton, pas du texte définitif.</div>
+<h2>Vue d'ensemble</h2>
+<table><tr><th style="width:20%">Acte</th><th>Ce qui s'y passe</th><th style="width:9%">Scènes</th><th style="width:9%">Min.</th></tr>{ov}
+<tr><td colspan="2"><b>Film</b></td><td class="num"><b>{n}</b></td><td class="num"><b>{total}</b></td></tr>
+<tr><td colspan="3">Titre et générique</td><td class="num">≈ 9</td></tr>
+<tr><td colspan="3"><b>Total</b></td><td class="num"><b>≈ {total+9}</b></td></tr></table>
+<p><b>Pas de scène post-générique proposée</b> : la saga se referme sur « RECOMMENCEMENT ». C'est un choix à confirmer.</p>
+<h2>Les fils tenus</h2><table><tr><th style="width:24%">Fil</th><th>Où il est tenu</th></tr>{ck}</table>
+{"".join(rows)}
+<h2>Étape suivante</h2>
+<p>Une fois ce plan validé (ou corrigé : scènes à déplacer, à couper, à ajouter), le séquencier détaille chaque scène en temps forts, puis l'écriture commence acte par acte, avec un minutage mesuré comme pour <i>Doomsday</i>.</p>
+<p style="color:#666;font-size:8.5pt;margin-top:14px">Texte de démonstration écrit à titre personnel, sans but commercial. Les personnages et l'univers Marvel appartiennent à leurs ayants droit.</p>
+</body></html>'''
+open('sw_plan.html','w').write(doc)
+print(n,total,[ (o[0][:9],o[3]) for o in overview])
