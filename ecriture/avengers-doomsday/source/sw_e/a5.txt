@@ -1,4 +1,15 @@
 ### CINQUIÈME ACTE
+= EXT. LE CIEL DE BATTLEWORLD — CRÉPUSCULE
+Reed se lance de tour en tour. Ses bras s'allongent, s'accrochent à une corniche, le tirent, le relâchent. Il rate une prise. Il tombe de dix mètres, rattrape un câble au dernier moment. Il repart.
+Sous lui, Battleworld se défait par endroits. Des coutures lâchent. Un morceau de désert glisse lentement contre une ville, comme deux plaques de glace.
+Il n'a plus de souffle. Ses bras tremblent. Ils n'ont jamais été aussi longs, ni aussi fatigués.
+Dans sa tête, une voix. Pas Charles. Un souvenir.
+@Sue: (voix, le souvenir) Tu es le seul qui comprend où va ce bateau.
+Reed s'arrête sur le bord d'un toit. Il respire. Devant lui, au loin, la colline nue.
+@Reed: (tout bas) Il est arrivé, Sue. Le bateau. (un temps) Ils sont tous vivants. Enfin, presque tous.
+Il ferme les yeux une seconde.
+@Reed: Je vais faire la dernière chose. Après, je m'arrête. Je te promets que je m'arrête.
+Il se lance.
 = EXT. LA COLLINE DU PREMIER JOUR — CRÉPUSCULE
 La colline nue. Le rocher. L'herbe rase. En bas, Battleworld s'étend dans tous les sens, et ses coutures grincent comme la coque d'un bateau dans une tempête.
 Doom se pose. Il dépose Owen dans l'herbe, avec ses draps, à l'endroit exact où il dormait le premier matin.
@@ -9,6 +20,19 @@ Doom le regarde monter. Il ne fait rien pour l'arrêter.
 @Reed: (essoufflé) C'est une colline.
 @Doom: C'est pire.
 Reed s'arrête à trois pas. Entre eux, Owen.
+Doom regarde la vallée en bas, les morceaux qui se défont.
+@Doom: Tu te souviens de la salle, à l'université ? Il y avait un tableau qu'on n'effaçait jamais. J'avais écrit en haut : NE PAS EFFACER.
+@Reed: Et quelqu'un l'effaçait tous les lundis.
+@Doom: Toi.
+@Reed: Moi. (un temps) J'avais besoin de place.
+@Doom: Tu as toujours eu besoin de place. (un temps) Cette nuit-là, tu m'as dit que j'avais tort.
+@Reed: Je te l'ai dit.
+@Doom: Tu me l'as dit mal. Tu as ri. Tu as dit : « Victor, tu t'es planté à la troisième ligne. » Comme on parle d'un exercice.
+Reed ne répond pas tout de suite.
+@Reed: Je l'ai dit mal.
+@Doom: Si tu l'avais dit autrement…
+@Reed: Tu aurais tiré quand même. (un temps) Et je l'aurais quand même mal dit. On était deux idiots dans une salle, Victor. Il n'y en avait pas un pour rattraper l'autre.
+Doom le regarde. Il n'est pas d'accord. Il ne dit pas non.
 Owen ouvre les yeux.
 Il regarde le ciel. Puis Reed. Puis Doom. Il se redresse sur un coude.
 @Owen: On est où ?
@@ -52,11 +76,16 @@ Il marche lentement. Il ne porte pas de masque. Il tient une lance, longue, noir
 Il s'arrête à côté de Reed. Il regarde Doom.
 @T'Challa: Victor.
 @Doom: Le roi des tombes. (un temps) Je ne t'ai jamais vu.
-@T'Challa: Non. Tu ne regardes jamais où je vis.
-@Doom: Personne ne vit, là où tu vis.
-@T'Challa: Justement.
+@T'Challa: Moi, si. (un temps) À vingt ans. Dans un autre monde. Tu me battais aux échecs tous les jeudis.
+Doom le regarde. Pour la première fois, il ne sait pas.
+@T'Challa: Dans mon monde, tu as trouvé l'erreur avant lui. Tu n'as pas tiré le levier. Tu n'as jamais eu de masque. Tu es mort à une table, à côté de Reed, en essayant de sauver tout le monde.
+@Doom: Ce n'était pas moi.
+@T'Challa: Non. C'était toi, sans le levier.
+Doom serre les poings. Le métal des gants grince.
+@Doom: Tu es venu me dire que j'aurais pu être meilleur.
+@T'Challa: Non. Tu le sais déjà. (un temps) Je suis venu amener quelqu'un.
 T'Challa plante la lance dans l'herbe. Il ferme les yeux.
-@T'Challa: Quelqu'un veut te parler. Je ne l'ai pas amenée. Elle est venue seule. (un temps) Elle a choisi.
+@T'Challa: Elle veut te parler. Je ne l'ai pas amenée. Elle est venue seule. (un temps) Elle a choisi.
 Le gris monte d'un coup jusqu'à son menton. Il se plie, comme la première fois dans le tombeau. Quand il se redresse, son regard a changé. La voix qui sort de sa bouche est celle d'une femme, avec un accent de montagne.
 @T'Challa: (la voix de la mère) Victor.
 Doom se lève. Le masque tombe de ses genoux, dans l'herbe.
@@ -226,7 +255,9 @@ Victor ouvre les yeux. Il porte la main à sa joue. Il la touche. Il ne comprend
 @Victor: (tout bas) C'est…
 @Reed: Le tien.
 Victor referme la main sur la sphère rouge et or. Il la serre. Il ne dit rien.
-Derrière Reed, la main grise glisse de son épaule.
+Derrière Reed, T'Challa regarde ce visage. Il sourit. Il a vu ce visage rire devant un tableau noir, il y a trente ans, dans un autre monde.
+@T'Challa: (à peine) Le voilà.
+La main grise glisse de l'épaule de Reed.
 = EXT. LA COLLINE DU PREMIER JOUR — CONTINU
 T'Challa est allongé dans l'herbe, sur le dos. Il regarde le soleil. Le premier soleil de Battleworld.
 Une étoile de lumière s'ouvre à côté de lui. America a fait vite. SHURI en sort la première, en courant. Derrière elle, Sam, Mjolnir à la main. Ben. Cassie, qui voit Scott dans l'herbe et court vers lui.
@@ -254,6 +285,12 @@ Ses yeux restent ouverts sur le soleil.
 Sur la pente, les morts baissent la tête. Tous.
 Sam pose Mjolnir dans l'herbe. Il croise les bras sur sa poitrine. Ben aussi, maladroitement, ses grosses mains de pierre trop grandes pour le geste. America. Owen, qui ne sait pas ce que ça veut dire, et qui le fait quand même.
 Victor regarde. Il ne croise pas les bras. Mais il baisse la tête.
+Shuri lève les yeux vers lui, par-dessus le corps de son frère. Victor soutient son regard. Avec un visage qu'elle n'a jamais vu.
+@Shuri: Il t'a connu sans masque.
+@Victor: Pas moi. Un autre.
+@Shuri: Il disait que la seule différence entre vous, c'était une ligne de calcul.
+Victor ne répond pas. Il regarde ses mains. Il touche son visage, encore une fois.
+@Victor: (tout bas) La troisième.
 Au premier rang des morts, la jeune femme qui ressemble à Shuri reste la main tendue.
 Et T'Challa se lève. Pas son corps : son corps reste dans l'herbe, entre les mains de Shuri. Lui. Il se lève, sans gris, sans froid, plus jeune. Il prend la main tendue. Il se retourne vers sa sœur, celle qui est vivante.
 Il ne peut plus parler. Les morts ne parlent pas.
@@ -297,9 +334,40 @@ Ils marchent vers le soleil, en une longue file. Les rois. Les guerrières. Les 
 En tête, T'Challa. Sans gris. Sa sœur morte à côté de lui, qui lui donne un coup de coude, comme une sœur.
 Derrière, Strange, qui marche les mains dans le dos, apaisé. Johnny, aux cheveux blancs, les mains dans les poches, qui se retourne vers Ben et lui fait un clin d'œil. Bob, qui marche un peu à l'écart, comme toujours. Son ombre, derrière lui, ne fait plus peur à personne. Un enfant mort lui marche dessus en riant.
 Les vivants les regardent passer. Shuri. Ben. Sam. Les autres.
+Quand T'Challa passe devant elle, Shuri sort le petit haut-parleur de sa poche. Elle appuie. Le chant des morts en sort. Pas à l'envers, cette fois. À l'endroit. Comme ils le chantaient pour lui, les nuits où il était seul.
+T'Challa s'arrête. Toute la file s'arrête derrière lui.
+Il écoute. Il ferme les yeux.
+Puis il les rouvre et regarde Shuri. Il ne peut pas parler. Il pose la main sur le haut-parleur, sur la main de sa sœur vivante. Sa main ne pèse rien. Elle n'est plus froide.
+@Shuri: (tout bas) Porte-les. Mais pas tout seul.
+T'Challa hoche la tête. Il regarde la jeune femme à côté de lui, sa sœur morte, celle qui a construit une coque pour un. Elle lui donne un coup de coude.
+Il repart. La file repart.
 Au bout de la file, la femme au châle. Elle s'arrête. Elle se retourne vers la colline, au loin, où un homme sans masque est assis tout seul sur un rocher.
 Elle le regarde une dernière fois.
 Puis elle suit les autres.
+= INT. LE RADEAU — JOUR
+La coque noire et argent. Douze sièges en cercle autour de la place d'America. La lumière entre par l'écoutille ouverte. Dehors, la cité des tombeaux finit de s'effacer.
+Forge entre le premier. Ben derrière lui, qui se baisse pour passer.
+Ils ne disent rien. Ils regardent les sièges. Celui de Thor, la sangle encore serrée sur une place vide : la petite branche n'y est plus, elle a poussé dehors. Celui de Bob, vide depuis la nuit où il s'est levé. Celui de Johnny, avec une trace de brûlé sur l'accoudoir, là où il posait la main quand il avait peur.
+Ben pose sa grosse main sur le siège de Johnny.
+@Forge: Il ne devait aller nulle part. (un temps) C'est ce que Reed avait dit. Un abri. Pas un bateau.
+@Ben: Il est allé quelque part.
+@Forge: Oui. (il passe la main sur la coque) Je n'ai jamais rien construit qui ait servi à quelque chose d'aussi grand. D'habitude, je construis des choses qui explosent.
+Il sort une petite clé de sa poche. La première qu'il a utilisée sur la coque. Il la pose sur la place d'America, au centre.
+@Forge: On le laisse ici.
+@Ben: Ici, c'est plus rien.
+@Forge: Justement. Que quelqu'un le trouve, un jour, entre deux mondes. Et qu'il se dise qu'un jour, dix personnes ont tenu là-dedans.
+Ben hoche la tête. Il sort. Forge reste encore une seconde. Puis il sort aussi.
+= EXT. LA CITÉ DES TOMBEAUX — CONTINU
+Tout le monde est là, devant la coque. Les vivants. Les dix, moins Johnny. Les cinq jeunes. Wanda, qui tient Billy par le bras. Banner, le bras noir en écharpe. Loki, un peu à l'écart. Clea.
+America ouvre une porte. Une grande. Derrière : de l'herbe, un ciel bleu, une ville au loin.
+Personne ne bouge.
+@America: Il n'y a plus de vide à traverser. (un temps) C'est juste une porte.
+@Scott: On dit toujours ça.
+Sam passe le premier, Mjolnir à la main. Puis les autres, un par un. Cassie tire Scott par la manche. Kamala passe en courant. Loki passe en dernier, les mains dans le dos, comme un invité qui arrive en retard à une fête.
+America reste seule devant le Radeau. Elle le regarde.
+@America: (tout bas) Merci.
+Elle passe la porte. Elle la referme derrière elle.
+Le Radeau reste seul, dans le gris qui s'efface, avec une petite clé posée au centre.
 = EXT. UN MONDE NEUF — DES SEMAINES PLUS TARD
 Un parc. De l'herbe. Des arbres. Un ciel bleu avec des nuages qui bougent. Une ville au loin. Une ville qui n'a jamais connu Doom.
 — Sam, assis sur un banc. La liste sur son genou. Il la retourne. Au dos, la colonne de noms a grandi. Ruth. Stephen Strange. La femme d'Anton. Johnny Storm. T'Challa. Et, tout en bas, d'une écriture plus ancienne : Sentry. Il barre Sentry. Il écrit à côté : Bob Reynolds.
@@ -316,12 +384,67 @@ Un parc. De l'herbe. Des arbres. Un ciel bleu avec des nuages qui bougent. Une v
 @Kamala: On a sauvé l'univers. On a droit à un nom.
 @Tommy: (la bouche pleine) Les Jeunes Gens Qui Étaient en Retard.
 @America: (sans lever les yeux) Je retiens.
+Sam passe derrière eux, Mjolnir à la ceinture, un sandwich à la main. Kate se retourne.
+@Kate: Toi, tu avais un nom avant d'en avoir un autre. Comment on fait ?
+@Sam: (il réfléchit) On attend que quelqu'un vous appelle. Pas vous. Quelqu'un d'autre. (un temps) Le jour où une petite fille dans une rue crie votre nom parce qu'elle a peur, c'est votre nom.
+@Kamala: Et si elle crie « les jeunes en retard » ?
+@Sam: Alors vous vous appelez comme ça.
+Il s'en va. Kamala raye une ligne dans son carnet. Puis une autre. Elle écrit quelque chose. Elle le cache avec sa main.
 — Plus loin, sur un banc, Wanda. Billy à côté d'elle, les cheveux blancs. Elle lui tient la main. Il essaie, du bout des doigts, de faire une étincelle bleue. Rien ne vient. Wanda pose sa main sur la sienne.
 @Wanda: Ça reviendra.
 @Billy: Et si ça revient pas ?
 @Wanda: (un temps) Tu es revenu, toi.
-— Banner, au soleil, le bras droit noir jusqu'à l'épaule, en écharpe. Un carnet sur les genoux. Il dessine. Pas un enfant, cette fois. Un arbre.
+— Dans un jardin, Wanda étend du linge. Reed passe la barrière, les mains dans les poches. Il s'arrête. Il ne sait pas s'il a le droit d'entrer.
+@Wanda: Tu m'as regardée tous les matins. Dans cette salle. (un temps) Tu ne m'as jamais rien dit.
+@Reed: Je ne pouvais pas.
+@Wanda: Je sais. (elle accroche une chemise) Tu regardais la porte avec moi. Ça suffisait.
+Elle lui tend un drap mouillé. Il le prend. Il l'aide à l'étendre. Ils ne disent plus rien.
+— Banner, au soleil, le bras droit noir jusqu'à l'épaule, en écharpe. Un carnet sur les genoux. Il dessine. Pas un enfant, cette fois. Un arbre. Reed s'assoit à côté de lui sur le banc.
+@Banner: Tu m'as menti une fois.
+@Reed: Deux.
+@Banner: (un temps) Pour mon fils, il n'y avait rien à faire.
+@Reed: Non.
+@Banner: Merci de ne pas avoir essayé de m'en fabriquer un.
+Il retourne à son arbre.
+— Une rue de briques. Des escaliers de secours. Un terrain de basket grillagé. YANCY STREET, la vraie, dans un monde neuf. Pleine de gamins. Ils jouent au ballon, ils crient, ils se disputent. Ben passe sur le trottoir, une casquette neuve à la main. Un gamin s'arrête de jouer. Il le regarde, la bouche ouverte.
+@Gamin: T'es qui, toi ?
+@Ben: (un temps) Personne. (il lui pose la casquette sur la tête, beaucoup trop grande) Elle est trop grande. Tu grandiras dedans.
+Le gamin le regarde partir. Il garde la casquette.
+— Un terrain vague, au bord d'une ville. Forge a monté un atelier sous une bâche. Des enfants lui tendent des jouets cassés. Il les répare avec sa main mécanique, sans rien demander en échange. Charles, sur son banc, regarde. Cyclope a taillé un nouvel accoudoir. Le vieux s'était usé.
+@Charles: Quelque part, dans un autre monde de ce multivers, des enfants mutants commencent à naître. Je les entends, très loin. (un temps) Ils ont déjà quelqu'un. Ils ne sont pas à nous.
+@Cyclope: Personne n'est à nous.
+@Charles: (un sourire) Tu commences à parler comme Sam.
+— Un temple dans les montagnes, dans un monde neuf. Kamar-Taj. Clea monte les marches. Au sommet, un jeune moine l'attend, un livre dans les bras. Elle ouvre la main : un mandala orange, net, parfait. Elle a appris.
 — Shuri, seule au bord d'un lac. Elle a croisé les bras sur sa poitrine. Elle les décroise. Elle sort un petit haut-parleur de sa poche. Elle appuie. On n'entend rien. Elle écoute quand même.
+= EXT. UN MONDE NEUF — UNE COLLINE — SOIR
+Une colline herbue, au-dessus de la ville neuve. Le soleil se couche. Un vrai coucher de soleil, avec des couleurs.
+Sam est debout au sommet, la liste à la main. Les autres arrivent, un par un. Reed. Shuri. Forge. Ben. Cyclope, qui pousse le banc de Charles. Scott. America.
+Sam les compte. Il recompte.
+@Sam: Neuf.
+Personne ne dit rien. Tout le monde regarde l'endroit où Johnny se serait tenu. Un peu à l'écart, les mains dans les poches.
+@Charles: (doucement) Erik avait une prière pour les morts. Il disait qu'il fallait être dix pour la dire. (un temps) Il l'a dite seul, une fois. Sur notre Terre, juste avant la fin.
+@Sam: Alors on va pas la dire seuls.
+Des pas dans l'herbe. Cassie monte la colline. Elle s'arrête à côté de son père.
+@Cassie: (un temps) Dix.
+Sam la regarde. Il hoche la tête.
+Il retourne la liste. Au dos, la colonne de noms. Il lit. Pas fort. Chacun son tour, les autres répètent le nom après lui.
+@Sam: Ruth.
+@Tous: Ruth.
+@Sam: Stephen Strange.
+@Tous: Stephen Strange.
+@Sam: La femme d'Anton.
+@Tous: La femme d'Anton.
+@Sam: Bob Reynolds.
+@Ben: (la voix cassée) Bob.
+@Sam: Johnny Storm.
+Ben ne répète pas. Il ne peut pas. Reed le dit à sa place.
+@Reed: Johnny Storm.
+@Sam: T'Challa.
+@Shuri: (un temps) T'Challa.
+Sam replie la liste. Il ne la range pas. Il la garde dans la main.
+@Sam: Et tous ceux dont on ne connaît pas le nom.
+Personne ne répète. Ce n'est pas un nom. Mais tout le monde baisse la tête.
+Le soleil finit de se coucher. Pour la première fois depuis longtemps, il fait nuit, et la nuit a des étoiles.
 = EXT. UN MONDE NEUF — UN PONT — JOUR
 Un pont au-dessus d'une rivière. Reed est accoudé au parapet. Il regarde l'eau.
 Victor arrive. Sans masque. Un manteau ordinaire. Son visage à lui, que personne ne connaît. Il s'accoude à côté de Reed. Ils ne se regardent pas.
@@ -341,6 +464,18 @@ Il se redresse. Il met les mains dans ses poches. Dans l'une, ses doigts trouven
 @Reed: Où tu vas ?
 @Victor: Quelque part où personne ne connaît ce visage. (un temps) Ça ne devrait pas être difficile. Même moi, je ne le connais pas.
 Il s'en va. Reed le regarde partir. Il ne le retient pas.
+= EXT. UN VILLAGE DE MONTAGNE — UN MONDE NEUF — JOUR
+Un village accroché à une pente. Des toits de bois. Une fontaine. Un air de montagne qu'on reconnaît sans l'avoir jamais respiré.
+Victor monte la ruelle, seul. Il s'arrête devant une petite boutique. Des bouquets d'herbes sèchent sous l'auvent. Une odeur de thym et de fumée.
+Sur le banc, devant la porte, un petit garçon dort, la bouche ouverte, les sourcils froncés.
+Une jeune femme sort de la boutique, un panier à la main. Ce n'est pas sa mère. Elle ne lui ressemble même pas. Elle voit cet inconnu qui regarde son fils dormir.
+@Herboriste: Vous cherchez quelque chose ?
+@Victor: (un temps) Non. Je regardais.
+Elle hésite. Puis elle sourit, et elle pose une petite branche de thym dans sa main, comme on fait avec les voyageurs.
+@Herboriste: Pour la route.
+Victor regarde la branche dans sa main. À son poignet, le fichu brûlé.
+Il ne dit pas merci. Il ne sait plus comment. Il hoche la tête.
+Il redescend la ruelle. Derrière lui, le petit garçon se retourne sur le banc, sans se réveiller.
 = EXT. LA CITADELLE, AU-DELÀ DU TEMPS — HORS DU TEMPS
 Le trône de racines. Les branches dorées, des millions, qui montent dans le ciel sans fond. Chacune, un monde.
 Owen est assis sur le trône, les bras tendus dans les branches. Il ne dort plus. Il a les yeux ouverts.
