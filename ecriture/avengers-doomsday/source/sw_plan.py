@@ -51,16 +51,18 @@ acts=[
 ("INT. LE PALAIS — SALLE DU TRÔNE","Doom trouve Reed près d'Owen. Sam entre. Il pose la main sur Mjolnir et le soulève. Doom : « Encore un que je n'ai pas vu venir. » Le coup de Sam brise le trône.","Sam, Doom, Reed, Owen","L'héritage de Steve. Écho à « Tu es le seul ici que je n'ai jamais vu venir, Rogers ».",4),
 ("EXT. LE PALAIS","Doom emporte Owen vers la colline du premier jour. Reed le suit.","Doom, Owen, Reed","Fin de l'acte IV.",1),
 ]),
-("ACTE V — CE QU'ON REND","Owen ouvre la main ; Reed refait le multivers sans recréer Franklin ; Owen et Loki échangent leurs places.",[
+("ACTE V — CE QU'ON REND","Owen ouvre la main ; Reed refait le multivers sans recréer Franklin et rend à Victor le visage que voyait sa mère ; Owen et Loki échangent leurs places ; Victor, inconnu de tous, dit « Tout vit ».",[
 ("EXT. LA COLLINE","Owen se réveille entre Reed et Doom. Doom : « Marsha t'attend. » Charles arrive par un portail d'America et montre la vérité à Owen : Marsha ne reviendra pas, et Doom le savait.","Owen, Doom, Reed, Charles, America","La vérité pour Owen.",4),
 ("EXT. LA COLLINE","T'Challa arrive. La mère de Victor a choisi de parler. Par sa bouche : « Victor. Tu as assez porté. » Doom recule.","T'Challa, Doom, la mère de Doom","La seule chose que le dieu de Battleworld ne pouvait pas entendre.",4),
 ("EXT. LA COLLINE","Doom : « Avec ce pouvoir, tu aurais fait mieux ? » Reed : « Oui. » Un temps. « Je t'aurais demandé de l'aide. »","Reed, Doom","Cinquième temps : la question.",3),
 ("EXT. LA COLLINE","Owen ouvre la main. Le pouvoir passe dans les gants ; Scott, à l'intérieur, l'envoie vers Reed. Scott ressort. Pour lui, il s'est passé des mois, comme dans le monde quantique de Doomsday ; il a répété le nom de Cassie tout ce temps.","Owen, Scott, Reed, Doom","Le pouvoir change de main. Scott survit.",3),
-("INT. UN ESPACE BLANC","Reed tient le pouvoir. Une silhouette d'enfant de quatre ans attend dans le blanc. Reed ne la touche pas. Il refait le multivers. Sa dernière décision, avant de rendre le pouvoir : guérir le visage de Victor.","Reed","Sixième temps : le visage. Franklin n'est pas recréé.",4),
+("INT. UN ESPACE BLANC","Reed tient le pouvoir. Une silhouette d'enfant de quatre ans attend dans le blanc. Reed ne la touche pas. Il refait le multivers.","Reed","Franklin n'est pas recréé.",3),
+("EXT. LA COLLINE","Il reste à Reed une dernière étincelle. Il s'agenouille devant Victor, dont le masque est tombé, et ne sait pas quoi faire : « Je ne me souviens plus de ton visage. Seulement de la brûlure. » T'Challa pose la main sur son épaule. Par lui, la mère de Victor montre à Reed ce qu'elle voyait quand son fils dormait : le visage de l'homme qu'il aurait été si on ne l'avait pas tuée. Reed touche Victor. Le visage guérit. Ce n'est pas celui du garçon de vingt ans de Doomsday : c'est un autre visage, avec le même regard. Victor ne dit rien. L'étincelle s'éteint.","Reed, Victor, T'Challa, la mère de Doom","Sixième temps : le visage. C'est la raison pour laquelle Doom change de visage, et donc d'acteur, pour la suite. Écho à Odin dans Doomsday : « Deviens ce que ta mère voyait quand tu dormais. »",3),
 ("EXT. L'ARBRE DE THOR","America ouvre une porte dans l'arbre brûlé, où un seul bourgeon a survécu. « Et si je lâche ? » Elle répond elle-même : « Je lâche pas. » Owen monte prendre le trône de Loki. Loki descend, libre.","America, Owen, Loki, Clea","Le retour de Loki par l'arbre de son frère.",4),
 ("EXT. LA NÉCROPOLE","T'Challa reste roi des morts au lieu de vivre avec Shuri. Les morts s'en vont avec lui : Strange, Johnny, Bob, dont l'ombre ne fait plus peur à personne.","T'Challa, Shuri, les morts","Le choix de T'Challa.",3),
-("EXT. UN MONDE NEUF","Épilogue. Doom, le visage guéri, est un homme dans un monde qu'il n'a pas choisi ; il voit son visage dans une vitrine. Il demande une dernière fois à Reed comment ils sont arrivés. Reed ne répond pas. Sam écrit « Bob Reynolds » au dos de la liste et barre « Sentry ». Ben plante une pousse. Loki raconte une histoire.","Doom, Reed, Sam, Ben, Loki, les survivants","Ce qui reste. Doom ne saura jamais rien du Radeau.",4),
-("EXT. LA CITADELLE, AU-DELÀ DU TEMPS","Owen, sur le trône, tient les branches du nouveau multivers. Il regarde une jeune femme traverser une rue dans un monde neuf. Elle reste en couleur. Ce n'est pas sa Marsha. Il sourit quand même. Carton : RECOMMENCEMENT.","Owen","Dernière image.",2),
+("EXT. UN MONDE NEUF","Épilogue. Sam écrit « Bob Reynolds » au dos de la liste et barre « Sentry ». Ben plante une pousse. Loki raconte une histoire à des enfants qui ne le croient pas. Victor demande une dernière fois à Reed comment ils sont arrivés. Reed ne répond pas. Victor s'en va seul, sans masque, dans un monde où personne ne connaît son visage.","Sam, Ben, Loki, Reed, Victor, les survivants","Ce qui reste. Doom ne saura jamais rien du Radeau. Il vit dans le nouvel univers, pour la suite.",2),
+("EXT. LA CITADELLE, AU-DELÀ DU TEMPS","Owen, sur le trône, tient les branches du nouveau multivers. Il regarde une jeune femme traverser une rue dans un monde neuf. Elle reste en couleur. Ce n'est pas sa Marsha. Il sourit quand même.","Owen","L'image d'Owen, gardée.",1),
+("EXT. UNE RUE — CONTINU","La même rue, au niveau du trottoir. Victor attend au bord. La jeune femme passe devant lui et lui sourit, comme on sourit à un inconnu. Il la regarde arriver de l'autre côté. Autour : des enfants, une marchande d'herbes, du bruit, des couleurs. Gros plan sur ce visage que personne ne connaît. Victor : « Tout vit. » Noir. Carton : RECOMMENCEMENT.","Victor","La boucle est bouclée. Doomsday s'ouvrait dans le noir sur Reed : « Tout meurt. » Secret Wars se ferme sur Victor, puis le noir : « Tout vit. »",1),
 ]),
 ]
 target={"ACTE I":28,"ACTE II":34,"ACTE III":30,"ACTE IV":38,"ACTE V":31}
@@ -75,12 +77,14 @@ for title,summ,scenes in acts:
     rows.append(f'<h2 class="pb">{title} <span class="dur">≈ {t} min</span></h2><p class="summ">{summ}</p><table><tr><th style="width:4%">#</th><th style="width:52%">Scène</th><th style="width:15%">Qui</th><th style="width:23%">À quoi elle sert</th><th style="width:6%">Min.</th></tr>{body}</table>')
 ov=''.join(f'<tr><td>{a}</td><td>{s}</td><td class="num">{c}</td><td class="num">{t}</td></tr>' for a,s,c,t in overview)
 checks=[
-("Doom ne découvre jamais le Radeau","Sc. 1 et 6 : Strange a caché la lumière. Sc. 10 : Wanda voit la vérité et se tait. Sc. 20 : Reed dit que la lumière, c'était lui. Sc. 35 : le fil de Loki cache toujours le Radeau aux Gobelins, puis Wanda les dissout. Sc. 34 : Bob meurt sans répondre. Sc. 50 : Reed ne répond pas."),
+("Doom ne découvre jamais le Radeau","Sc. 1 et 6 : Strange a caché la lumière. Sc. 10 : Wanda voit la vérité et se tait. Sc. 20 : Reed dit que la lumière, c'était lui. Sc. 35 : le fil de Loki cache toujours le Radeau aux Gobelins, puis Wanda les dissout. Sc. 34 : Bob meurt sans répondre. Sc. 51 : Reed ne répond pas."),
 ("Les morts ne reviennent pas","Ils regardent et ne parlent pas, sauf la Shuri de T'Challa (sc. 25) et la mère de Doom (sc. 44), toujours par la bouche de T'Challa. Les enfants de Wanda ne sont pas des morts : ils étaient faits de sa magie."),
-("Reed contre Doom, sept temps","Le mensonge (10), l'égal (11), la tentation (18), Strange (20), la question (45), le visage (47), le secret (50)."),
-("Bob","Survit à l'incursion hors du Radeau, comme Hypérion (Doomsday). Retrouvé (16), fusion (26), choix (28), combat et mort (31-34), parmi les morts (49), son nom sur la liste (50)."),
+("Reed contre Doom, sept temps","Le mensonge (10), l'égal (11), la tentation (18), Strange (20), la question (45), le visage (48), le secret (51)."),
+("Bob","Survit à l'incursion hors du Radeau, comme Hypérion (Doomsday). Retrouvé (16), fusion (26), choix (28), combat et mort (31-34), parmi les morts (50), son nom sur la liste (51)."),
 ("Mjolnir","Planté dans le palais dès la scène 1 ; Doom passe à côté chaque jour. Sam le soulève (41)."),
-("L'arbre de Thor","Planté (2), il grandit et attire les Beyonders (27), Doom le voit (29), Ben le protège (35), Loki descend par le dernier bourgeon (48)."),
+("L'arbre de Thor","Planté (2), il grandit et attire les Beyonders (27), Doom le voit (29), Ben le protège (35), Loki descend par le dernier bourgeon (49)."),
+("Tout meurt / Tout vit","Première réplique de Doomsday : Reed, dans le noir, « Tout meurt. » Dernière réplique de Secret Wars : Victor, avant le noir, « Tout vit. » (sc. 53)."),
+("Le visage de Doom","Fendu par Bob (34), tombé sur la colline, guéri par Reed avec le souvenir de sa mère (48) : un autre visage, avec le même regard. Victor vit dans le nouvel univers, inconnu de tous (51, 53). Cela permet de changer d'acteur."),
 ("Le mot interdit","Le vaisseau s'appelle toujours « le Radeau »."),
 ]
 ck=''.join(f'<tr><td><b>{a}</b></td><td>{b}</td></tr>' for a,b in checks)
@@ -90,7 +94,7 @@ h1{{font-size:21pt;margin:0 0 4px}}h2{{font-size:13.5pt;border-bottom:2px solid 
 table{{border-collapse:collapse;width:100%;margin:4px 0 10px}}td,th{{border:1px solid #bbb;padding:4px 5px;vertical-align:top;text-align:left;font-size:8.7pt}}th{{background:#eee}}
 tr{{page-break-inside:avoid}}.num{{text-align:center}}.note{{background:#f4f1e8;border-left:4px solid #b08d3c;padding:8px 10px;margin:8px 0}}
 .tag{{display:inline-block;font-size:8pt;background:#4a6d8c;color:#fff;padding:0 5px;border-radius:3px}}.pb{{page-break-before:always}}</style></head><body>
-<h1>Avengers : Secret Wars — plan scène par scène</h1>
+<h1>Avengers : Secret Wars — plan scène par scène (v2)</h1>
 <div class="sub">Étape 4 de la méthode · {n} scènes · cinq actes · film ≈ {total} min, soit ≈ 2 h 50 avec le titre et le générique</div>
 <div class="note"><b>Statut.</b> Ce plan suit toutes les décisions validées dans la roadmap v4. Le découpage, les répliques citées et les minutages sont une <span class="tag">PROPOSITION</span> à valider avant le séquencier et l'écriture des scènes. Les répliques sont des pistes de ton, pas du texte définitif.</div>
 <h2>Vue d'ensemble</h2>
@@ -98,7 +102,7 @@ tr{{page-break-inside:avoid}}.num{{text-align:center}}.note{{background:#f4f1e8;
 <tr><td colspan="2"><b>Film</b></td><td class="num"><b>{n}</b></td><td class="num"><b>{total}</b></td></tr>
 <tr><td colspan="3">Titre et générique</td><td class="num">≈ 9</td></tr>
 <tr><td colspan="3"><b>Total</b></td><td class="num"><b>≈ {total+9}</b></td></tr></table>
-<p><b>Pas de scène post-générique proposée</b> : la saga se referme sur « RECOMMENCEMENT ». C'est un choix à confirmer.</p>
+<p><b>Pas de scène post-générique proposée</b> : la saga se referme sur « Tout vit » et « RECOMMENCEMENT ». C'est un choix à confirmer.</p>
 <h2>Les fils tenus</h2><table><tr><th style="width:24%">Fil</th><th>Où il est tenu</th></tr>{ck}</table>
 {"".join(rows)}
 <h2>Étape suivante</h2>
