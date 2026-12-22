@@ -9,6 +9,7 @@ Texte de démonstration écrit à titre personnel, sans but commercial. Les pers
 | Fichier | Contenu |
 |---|---|
 | `pdf/Avengers-Doomsday-Secret-Wars-pitch-deck-v2.pdf` | Le pitch deck des deux films en 16 diapositives (format 16:9), avec les titres dans le style des logos (*Doomsday* en vert métal, *Secret Wars* en rouge-orange) : le projet, « Tout meurt » / « Tout vit », chaque film (accroche, question, quatre moments, structure), les arcs sur deux films, les fils qui les relient, les intentions et ce qui est prêt. |
+| `pdf/Avengers-Doomsday-Secret-Wars-kit-production-teasers-v1.pdf` | Le kit de production des deux teasers animés en style comics (19 pages) : bible de style, 16 fiches personnages, découpage plan par plan avec prompts image et animation (21 plans pour Doomsday, 18 pour Secret Wars), 6 pages de comics, voix, musique, montage et versions TikTok. |
 | `video/Avengers-Doomsday-Secret-Wars-teaser-typographique-v2.mp4` | Le teaser typographique des deux films (1 min 38, 1920×1080, sans son), avec les titres dans le style des logos : de « Tout meurt. » à « Tout vit. », avec les répliques clés et les deux titres. |
 | `pdf/Avengers-Doomsday-dossier-presentation-v3.pdf` | Le dossier de présentation en 3 pages : accroche, fiche, quatre moments forts (dont le visage sous le masque), résumé avec Cassie et les Young Avengers, intention d'auteur et annonce de *Secret Wars*. C'est le document à montrer en premier. La ligne d'auteur de la couverture est à remplir à la main. |
 | `pdf/Avengers-Doomsday-scenario-final-v20.pdf` | Le scénario complet, dans sa dernière version. |
@@ -34,6 +35,7 @@ Texte de démonstration écrit à titre personnel, sans but commercial. Les pers
 - `source/sw_presentation.html` : la source du dossier de présentation de *Secret Wars*.
 - `source/pitch_deck.py` : génère `source/pitch_deck.html`, la source du pitch deck.
 - `source/logo.css` et `source/fonts/` : le style des titres façon logo (police libre Saira, licence OFL), commun au teaser et au pitch deck.
+- `source/kit_teasers/` : le kit de production des teasers ; `kit_data.py` contient les plans, prompts, personnages et voix, `build_kit.py` produit le HTML (rendu en PDF avec Playwright).
 - `source/teaser/teaser.html` : l'animation du teaser (une fonction `render(t)` par instant) ; `source/teaser/render.js` en tire les images, assemblées ensuite en MP4 avec ffmpeg.
 - `source/roadmap17.html` : la source de la roadmap v17 de *Secret Wars* ; `source/sw_docs/build_docs.py` génère, à partir de `plan_data.py`, `seq_data.py` et des minutages de `source/sw_timing.json`, le plan (`source/sw_plan.html`) et le séquencier (`source/sw_seq.html`) (les versions précédentes sont dans `pdf/archives/`).
 - `source/sw_e/a1.txt` à `a5.txt` : les cinq actes de *Secret Wars*, dans le même format, avec en plus `!! ` pour un carton ; `source/sw_script.py a1 a2 a3 a4 a5` les met en page dans `source/sw_scenario.html`.
