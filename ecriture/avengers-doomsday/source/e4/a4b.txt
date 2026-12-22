@@ -1,6 +1,6 @@
 = INT. WATCHTOWER — SALLE DES OPÉRATIONS — PLUS TARD
 Les écrans montrent l'autre Terre. Sur une carte, des dizaines de points rouges : les villes de l'autre côté.
-Reed et LE FAUVE, côte à côte devant la console, comme deux collègues qui se seraient toujours connus. Charles les a envoyés, lui et Forge, par un portail d'America. Forge démonte déjà un panneau pour voir ce qu'il y a derrière. Shuri le regarde faire, les bras croisés.
+Reed et LE FAUVE, côte à côte devant la console, comme deux collègues de toujours. Charles les a envoyés, lui et Forge, par un portail d'America. Forge démonte déjà un panneau pour voir ce qu'il y a derrière. Shuri le regarde faire, les bras croisés.
 @Shuri: Ça, c'est le système de climatisation.
 @Forge: Je sais. Il est mal fait.
 @Shuri: (un temps) Il est très mal fait.
@@ -67,7 +67,7 @@ Le dernier passe. Gambit lâche le pilier. Le pont se soulève derrière lui, le
 = EXT. TERRE-616 — CENTRAL PARK — LE CAMP — CONTINU
 Des milliers de tentes sur les pelouses. Des files de gens qui sortent d'un portail géant au milieu de la Grande Pelouse, hagards, certains en pyjama, d'autres encore avec leur sac de courses.
 Au milieu de tout ça, une table pliante. Derrière la table, PEGGY. Elle a un bloc-notes, un sifflet, et l'air de quelqu'un qui a déjà dirigé des choses plus difficiles.
-@Peggy: Familles avec enfants, à gauche. Blessés, à droite, vers les tentes blanches. Ceux qui savent soigner, avec moi. Ceux qui savent cuisiner, avec la dame en jaune. Ceux qui ne savent rien faire, vous allez apprendre à monter une tente.
+@Peggy: Familles avec enfants, à gauche. Blessés, à droite, vers les tentes blanches. Ceux qui savent soigner, avec moi. Ceux qui ne savent rien faire, vous allez apprendre à monter une tente.
 Un réfugié, un homme en costume, l'arrête.
 @Le réfugié: Vous êtes qui ? Vous êtes du gouvernement ?
 @Peggy: J'étais. Dans un autre monde. Ça revient vite.
@@ -104,7 +104,7 @@ Plus loin, une silhouette faite de nuit, des galaxies dans la poitrine. ÉTERNIT
 Dans sa visière, Johnny voit ses cheveux finir de blanchir.
 @Johnny: (un souffle) Même toi.
 = INT. LE CHÂTEAU DE PIERRE — CONTINU
-Sur un écran, la dernière étoile d'Éternité s'éteint. Dans un coin de la salle, Banner a lâché son crayon. Ses dessins de gants glissent par terre.
+Sur un écran, la dernière étoile d'Éternité s'éteint. Dans un coin, Banner a lâché son crayon.
 @Banner: C'était qui ?
 @Doom: Éternité. (un temps) Il n'y a plus rien au-dessus de nous.
 @Banner: Au-dessus de qui ?
@@ -128,7 +128,7 @@ Thor se lève.
 = EXT. TERRE DES X-MEN — L'ÉVACUATION — CONTINU
 Le tonnerre. Pas dans le ciel : partout.
 Une colonne de lumière s'abat au milieu de la rue. Quand elle disparaît, THOR est là, un genou à terre.
-Le bus scolaire tombe. Thor plante son bras de bois dans le bitume. Des racines jaillissent de la chaussée, s'enroulent autour du bus, le rattrapent à un mètre du sol et le reposent doucement sur ses quatre roues. La porte s'ouvre. Des enfants en sortent en pleurant.
+Le bus scolaire tombe. Thor plante son bras de bois dans le bitume. Des racines jaillissent de la chaussée, rattrapent le bus à un mètre du sol et le reposent sur ses roues. La porte s'ouvre. Des enfants en sortent en pleurant.
 Steve regarde Thor.
 @Steve: Tu as pris ton temps.
 @Thor: J'étais occupé à être un dieu. C'est plus long qu'on croit.

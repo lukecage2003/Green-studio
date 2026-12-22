@@ -431,7 +431,7 @@ Il sort. Reed reste seul au milieu des machines éteintes.
 FLASH-BACK
 INT. UNIVERSITÉ D'ÉTAT, TERRE-828 — LABORATOIRE — NUIT — VINGT ANS PLUS TÔT
 Un laboratoire d'étudiants, trop petit pour ce qu'on y construit. Au milieu, une machine faite de pièces volées, de câbles et de cuivre. Une porte. Ou ce qui veut en devenir une.
-REED, vingt ans, maigre, les manches roulées, une craie à la main. Et VICTOR VON DOOM, vingt ans. Pour la seule fois du film, on voit son visage en entier : beau, sérieux, des yeux qui n'ont jamais appris à se reposer.
+REED, vingt ans, maigre, les manches roulées, une craie à la main. Et VICTOR VON DOOM, vingt ans. Pour la seule fois du film, on voit son vrai visage en entier : beau, sérieux, des yeux qui n'ont jamais appris à se reposer.
 Victor serre les derniers boulons. Il parle sans lever la tête.
 Victor
 Dans mon village, on disait que ma mère était une sorcière. Qu'elle parlait aux morts. Ils l'ont tuée pour ça. J'avais sept ans.
@@ -1589,7 +1589,7 @@ Coupe.
 TROISIÈME ACTE
 INT. SALLE DU CONSEIL — NUIT — PRÉSENT
 Retour à la grande table. Reed vient de finir de parler. Personne ne bouge.
-Autour de lui : SUE, BEN, JOHNNY. SHURI, en civil, une tablette sur les genoux. NAMOR, droit comme un roi qui n'a pas été invité. AMERICA CHAVEZ, en veste de Kamar-Taj, les pieds sur une chaise. SHANG-CHI à côté d'elle. SCOTT LANG, qui a pris trop de biscuits. SAM WILSON, le bouclier contre sa jambe. JOAQUIN TORRES. STEVE. BUCKY, appuyé au mur. Et, en bout de table, les THUNDERBOLTS : YELENA, WALKER, RED GUARDIAN, GHOST, BOB.
+Autour de lui : SUE, BEN, JOHNNY. SHURI, une tablette sur les genoux. NAMOR, droit comme un roi qui n'a pas été invité. AMERICA CHAVEZ, les pieds sur une chaise. SHANG-CHI à côté d'elle. SCOTT LANG, qui a pris trop de biscuits. SAM WILSON, le bouclier contre sa jambe. JOAQUIN TORRES. STEVE. BUCKY, appuyé au mur. Et, en bout de table, les THUNDERBOLTS : YELENA, WALKER, RED GUARDIAN, GHOST, BOB.
 Une chaise vide. Celle de Thor.
 Ben
 Donc. Pour résumer. On va tous mourir.
@@ -1664,7 +1664,7 @@ Reed
 Des gens qui savent se battre dans un endroit qui n'existe pas.
 Sue ne dit rien. Sa main se pose sur la chaise vide à côté d'elle, à la hauteur d'un enfant de quatre ans. Reed le voit. Il continue.
 Scott
-Moi, je peux aider pour le vide. Enfin, pour la coque. Hank Pym a fabriqué des régulateurs pour qu'on ne se désagrège pas dans le monde quantique. Je suis resté cinq heures là-dedans. Dehors, il s'était passé cinq ans.
+Moi, je peux aider pour le vide. Enfin, pour la coque. Hank Pym a fabriqué des régulateurs pour qu'on ne se désagrège pas dans le monde quantique. Cinq heures là-dedans, et dehors, cinq ans.
 Reed
 Les régulateurs peuvent garder la coque entière. Vous êtes dans l'équipe.
 Reed touche le deuxième cercle.
@@ -2229,7 +2229,7 @@ Si je fais quelque chose, je ne sais pas où ça s'arrête.
 Red Guardian
 Alors ne fais rien. Mais fais-le avec conviction !
 Bob se recroqueville. Une ombre frémit sous ses pieds. Il la retient.
-— Sam remonte en flèche. Cyclope le suit du regard, la main à la visière. Un rayon. Sam pivote, le bouclier le prend, le rayon ricoche contre une façade et découpe une enseigne. Un deuxième. Sam plonge entre deux voitures qui flottent. Le rayon les traverse toutes les deux.
+— Sam remonte en flèche. Cyclope le suit du regard, la main à la visière. Un rayon. Le bouclier le prend, le rayon découpe une enseigne. Un deuxième traverse deux voitures qui flottent.
 Sam atterrit sur le toit d'un bus. Cyclope est en face, sur le toit d'un autre. Deux chefs, vingt mètres de vide entre eux.
 Cyclope
 Vous commandez depuis combien de temps ?
@@ -2239,7 +2239,7 @@ Cyclope
 Moi, depuis dix ans. Je vais vous dire ce qui arrive, à la fin. On choisit toujours qui meurt.
 Sam
 Alors on n'a pas le même métier.
-Il lance le bouclier. Cyclope tire. Le bouclier encaisse, dévie, revient vers Sam en traçant une courbe. Cyclope le suit des yeux une demi-seconde de trop. Sam est déjà sur lui. Ils roulent ensemble du toit du bus jusqu'au bitume.
+Il lance le bouclier. Cyclope tire. Le bouclier dévie le rayon et revient vers Sam. Cyclope le suit des yeux une demi-seconde de trop. Sam est déjà sur lui. Ils roulent ensemble du toit du bus jusqu'au bitume.
 — Magneto tend la main vers le ciel. Les ailes de Joaquin se raidissent, tirées vers lui comme par un aimant géant. Joaquin hurle, perd l'équilibre, part en vrille.
 Joaquin
 Mes ailes ! Il a pris mes ailes !
@@ -2248,7 +2248,7 @@ Le bras gauche de Bucky se lève tout seul. Le métal veut rejoindre Magneto. Bu
 Bucky
 (les dents serrées)
 Pas… encore… ce bras.
-Il tend le bras vers Joaquin au lieu de résister. Magneto le tire, Bucky se laisse tirer, et attrape Joaquin au passage par le col. Le bras de métal les porte tous les deux. Magneto sent ce qu'il vient de faire. Il ouvre la main. Ils retombent ensemble sur une pile de sacs-poubelle.
+Il tend le bras vers Joaquin au lieu de résister. Magneto le tire, et Bucky attrape Joaquin au passage par le col. Magneto sent ce qu'il vient de faire. Il ouvre la main. Ils retombent ensemble sur une pile de sacs-poubelle.
 Joaquin
 Merci.
 Bucky
@@ -2257,7 +2257,7 @@ Magneto regarde Bucky. Quelque chose comme du respect.
 — Un bruit énorme. Tout le monde lève la tête.
 Un camion-citerne s'est soulevé du sol, poussé par la gravité qui hésite. Il tourne lentement sur lui-même au-dessus de la foule qui fuit vers le portail d'America. La citerne se fissure. De l'essence coule en pluie.
 Personne ne donne d'ordre.
-Cyclope tire, d'instinct, et coupe le câble électrique qui pend sous la citerne avant qu'il fasse une étincelle. Sam s'envole et pousse la citerne vers le haut, loin des gens. Diablo apparaît au milieu de la foule, prend deux enfants, disparaît. Bucky retient une voiture qui allait rouler sur une poussette. Gambit charge une carte, hésite, la range.
+Cyclope tire et coupe le câble sous la citerne avant l'étincelle. Sam pousse la citerne vers le haut, loin des gens. Diablo apparaît au milieu de la foule, prend deux enfants, disparaît. Bucky retient une voiture qui allait rouler sur une poussette. Gambit charge une carte, hésite, la range.
 Pendant dix secondes, deux équipes qui se battaient sauvent les mêmes personnes, côte à côte, sans se regarder.
 La citerne retombe dans l'Hudson, loin, dans une gerbe d'eau.
 Silence.
@@ -2272,7 +2272,7 @@ Cyclope
 (un temps)
 On reprend.
 Ils reprennent. Mais plus lentement.
-— Dans la Watchtower, un pompier marche dans un couloir. Il croise deux gardes, les salue. Il entre dans la salle des opérations, vide. Sur les écrans, des cartes, des calculs, des cercles rouges sur des villes de l'autre Terre. Le pompier regarde longtemps. Son visage devient bleu. Mystique ne prend rien. Elle mémorise.
+— Dans la Watchtower, un pompier marche dans un couloir. Il entre dans la salle des opérations, vide. Sur les écrans, des cercles rouges sur des villes de l'autre Terre. Le pompier regarde longtemps. Son visage devient bleu. Mystique ne prend rien. Elle mémorise.
 — En l'air, la bombe s'arrête. Elle tremble. Magneto fronce les sourcils.
 À l'intérieur du cylindre, Ghost, à moitié fondue dans le métal, arrache une puce du détonateur. Elle ressort de l'autre côté, tombe de dix mètres. Bucky la rattrape d'un bras de métal.
 Ghost
@@ -2362,7 +2362,7 @@ Steve
 Je vais chercher les gens.
 INT. WATCHTOWER — SALLE DES OPÉRATIONS — PLUS TARD
 Les écrans montrent l'autre Terre. Sur une carte, des dizaines de points rouges : les villes de l'autre côté.
-Reed et LE FAUVE, côte à côte devant la console, comme deux collègues qui se seraient toujours connus. Charles les a envoyés, lui et Forge, par un portail d'America. Forge démonte déjà un panneau pour voir ce qu'il y a derrière. Shuri le regarde faire, les bras croisés.
+Reed et LE FAUVE, côte à côte devant la console, comme deux collègues de toujours. Charles les a envoyés, lui et Forge, par un portail d'America. Forge démonte déjà un panneau pour voir ce qu'il y a derrière. Shuri le regarde faire, les bras croisés.
 Shuri
 Ça, c'est le système de climatisation.
 Forge
@@ -2471,7 +2471,7 @@ EXT. TERRE-616 — CENTRAL PARK — LE CAMP — CONTINU
 Des milliers de tentes sur les pelouses. Des files de gens qui sortent d'un portail géant au milieu de la Grande Pelouse, hagards, certains en pyjama, d'autres encore avec leur sac de courses.
 Au milieu de tout ça, une table pliante. Derrière la table, PEGGY. Elle a un bloc-notes, un sifflet, et l'air de quelqu'un qui a déjà dirigé des choses plus difficiles.
 Peggy
-Familles avec enfants, à gauche. Blessés, à droite, vers les tentes blanches. Ceux qui savent soigner, avec moi. Ceux qui savent cuisiner, avec la dame en jaune. Ceux qui ne savent rien faire, vous allez apprendre à monter une tente.
+Familles avec enfants, à gauche. Blessés, à droite, vers les tentes blanches. Ceux qui savent soigner, avec moi. Ceux qui ne savent rien faire, vous allez apprendre à monter une tente.
 Un réfugié, un homme en costume, l'arrête.
 Le réfugié
 Vous êtes qui ? Vous êtes du gouvernement ?
@@ -2526,7 +2526,7 @@ Johnny
 (un souffle)
 Même toi.
 INT. LE CHÂTEAU DE PIERRE — CONTINU
-Sur un écran, la dernière étoile d'Éternité s'éteint. Dans un coin de la salle, Banner a lâché son crayon. Ses dessins de gants glissent par terre.
+Sur un écran, la dernière étoile d'Éternité s'éteint. Dans un coin, Banner a lâché son crayon.
 Banner
 C'était qui ?
 Doom
@@ -2563,7 +2563,7 @@ Tu dis toujours ça. Et tu le fais toujours. C'est très agaçant.
 EXT. TERRE DES X-MEN — L'ÉVACUATION — CONTINU
 Le tonnerre. Pas dans le ciel : partout.
 Une colonne de lumière s'abat au milieu de la rue. Quand elle disparaît, THOR est là, un genou à terre.
-Le bus scolaire tombe. Thor plante son bras de bois dans le bitume. Des racines jaillissent de la chaussée, s'enroulent autour du bus, le rattrapent à un mètre du sol et le reposent doucement sur ses quatre roues. La porte s'ouvre. Des enfants en sortent en pleurant.
+Le bus scolaire tombe. Thor plante son bras de bois dans le bitume. Des racines jaillissent de la chaussée, rattrapent le bus à un mètre du sol et le reposent sur ses roues. La porte s'ouvre. Des enfants en sortent en pleurant.
 Steve regarde Thor.
 Steve
 Tu as pris ton temps.
@@ -2687,7 +2687,7 @@ Magneto hoche la tête, à peine. Ils restent là.
 CINQUIÈME ACTE
 INT. WATCHTOWER — HANGAR — NUIT
 Trois jours plus tard.
-Le Radeau est fini. Une coque noire et argent, lisse, sans hublot, posée au centre du hangar comme une graine. À l'intérieur, on devine onze sièges en cercle, autour d'un cercle tracé au sol : la place d'America. Douze places en tout.
+Le Radeau est fini. Une coque noire et argent, sans hublot, posée au centre du hangar comme une graine. Onze sièges en cercle, autour de la place d'America. Douze places.
 Shuri et Forge vérifient les dernières soudures. Scott dort sur une caisse, un régulateur dans la main.
 Ben est assis par terre, dos à la coque. Il regarde l'ouverture du hangar. Il la regarde tous les soirs.
 Un point de lumière dans le ciel. Il grossit. Il ne monte pas : il tombe.
@@ -2755,7 +2755,7 @@ C'est quoi, alors ?
 Reed
 C'est tout ce qui restera.
 INT. WATCHTOWER — HANGAR — CONTINU
-Une heure plus tard. Tout le monde est là. Avengers, Thunderbolts, Quatre Fantastiques, X-Men. Charles au premier rang. Magneto au fond, contre le mur. Thor, assis sur une caisse, le bras tremblant. Johnny, enveloppé dans une couverture, entre Sue et Ben.
+Une heure plus tard. Tout le monde est là. Charles au premier rang, Magneto au fond, contre le mur. Johnny, enveloppé dans une couverture, entre Sue et Ben.
 Sam est debout devant le Radeau. Une feuille de papier à la main. Pas une tablette : du papier.
 Sam
 Le soir du Conseil, Reed m'a demandé de faire une liste. Je l'ai faite. Je l'ai refaite tous les soirs. Je ne l'ai montrée à personne.
@@ -3102,13 +3102,13 @@ Il me reste un coup.
 Sam
 Alors garde-le pour le moment où les douze seront dans l'escalier.
 INT. WATCHTOWER — HANGAR — CONTINU
-Ceux de la liste commencent à descendre l'escalier de service, un par un. Tous, sauf Sam et Thor, qui montent sur le toit avec les autres. Cyclope porte Charles dans ses bras. Personne ne court. Shuri et Forge, partis les premiers, sont déjà sous la coque.
+Ceux de la liste descendent l'escalier de service, un par un, sauf Sam et Thor, qui montent sur le toit. Cyclope porte Charles. Personne ne court.
 Steve arrive par l'autre porte. Peggy derrière lui. James lui tient la main, en pyjama, une veste trop grande sur les épaules.
 Steve s'arrête devant la coque noire et argent. Il regarde Peggy.
 Peggy
 On en a parlé. Vas-y.
 Steve pose sa paume à plat sur le métal.
-Rien, d'abord. Puis, autour de son poignet, un fil de lumière verte apparaît. Un deuxième autour du poignet de Peggy. Un troisième, minuscule, autour de celui de James. Ils sont là depuis onze ans. Personne ne les avait jamais vus.
+Autour de son poignet, un fil de lumière verte apparaît. Un autre autour de celui de Peggy. Un minuscule autour de celui de James. Ils sont là depuis onze ans. Personne ne les avait jamais vus.
 Les trois fils glissent. Ils quittent les poignets, coulent le long du bras de Steve et entrent dans la coque. Le métal bourdonne une seconde, comme un chat qu'on caresse.
 Sur l'écran de Shuri, le Radeau vient de disparaître.
 Shuri
@@ -3126,7 +3126,7 @@ C'est grave ?
 Steve s'accroupit devant lui.
 Steve
 Non. Ça veut dire qu'on n'a plus besoin de se cacher.
-Au-dessus d'eux, dans l'escalier de service, Ben s'arrête une seconde en voyant les fils disparaître. Il porte la main à sa tête pour retirer une casquette qu'il n'a plus. Le geste reste quand même. Puis il continue de descendre.
+Dans l'escalier, Ben voit les fils disparaître. Il porte la main à sa tête pour retirer une casquette qu'il n'a plus. Puis il continue de descendre.
 Peggy emmène James vers l'ascenseur. Steve monte l'escalier dans l'autre sens. Vers le toit. Il s'arrête une seconde dans la cuisine. Mjolnir est sur la table, à côté des assiettes. Il le prend.
 EXT. WATCHTOWER — TOIT — CONTINU
 Le vent. Le ciel blanc. Au-dessus des nuages, des formes immenses commencent à se dessiner, translucides, géométriques, si grandes qu'on ne sait pas où elles commencent.
@@ -3184,7 +3184,7 @@ Shuri
 (radio, tout bas)
 Il nous faut vingt minutes. Pas une de moins.
 Doom lève la main.
-— Namor attaque le premier. Il saute, les ailes de ses chevilles battant l'air, le poing levé. Doom ne bouge pas. Aux trois coins du toit, les sorcières encapuchonnées psalmodient, à genoux devant les signes qu'elles ont tracés à la craie. Un cercle de runes s'allume autour de Doom. Namor le traverse et ressort de l'autre côté du toit, comme s'il avait sauté dans une piscine vide. Il s'écrase contre une antenne.
+— Namor attaque le premier. Il saute, le poing levé. Doom ne bouge pas. Aux trois coins du toit, les sorcières psalmodient. Un cercle de runes s'allume. Namor le traverse comme une piscine vide et s'écrase contre une antenne.
 — Magneto lève la main vers l'armure. Il cherche le métal. Il le trouve. Il serre. L'armure ne plie pas : elle sonne, comme une cloche, et c'est Magneto qui recule, du sang au nez.
 Doom
 Ce métal vient d'un univers qui n'existe plus. Il n'écoute plus personne. (un temps) Tu devrais comprendre, Lehnsherr.
@@ -3214,7 +3214,7 @@ Joaquin, côté est. Shang-Chi, reste à sa gauche. Gambit, Yelena, dans trente 
 Yelena
 (radio)
 C'est mon genre d'ordre.
-— Gambit et Yelena ensemble. Gambit lance une poignée de cartes, Yelena court sous les explosions. Elle arrive au contact. Un couteau, deux, trois. Ils glissent sur l'armure. Doom la saisit par le col et la lance vers Walker. Ils tombent ensemble.
+— Gambit et Yelena ensemble. Gambit lance ses cartes, Yelena court sous les explosions. Trois couteaux glissent sur l'armure. Doom la saisit par le col et la lance vers Walker. Ils tombent ensemble.
 Walker
 (sous Yelena)
 On progresse.
@@ -3273,7 +3273,7 @@ Trouvé quoi ?
 Strange
 La seule issue. J'ai vu quatorze millions d'avenirs, autrefois. Aujourd'hui, j'ai beau regarder, il n'en reste qu'un. Et il passe par lui.
 Clea
-Il avait provoqué une incursion. Je l'ai emmené la réparer. Nous sommes arrivés trop tard. Puis à la suivante, trop tard. Toujours trop tard. Victor, lui, était déjà là.
+Nous arrivions toujours trop tard. Victor, lui, était déjà là.
 Strange
 J'ai déjà donné une pierre d'infinité pour sauver une seule vie, Capitaine. Je sais ce que ça coûte de tout miser sur une seule issue. Je le refais.
 Il referme les mains. Le bouclier orange disparaît. Il ne se bat plus. Il retourne à côté d'Owen, comme un garde.
@@ -3289,7 +3289,25 @@ Thor
 Pour mon frère, qui tient l'arbre que vous attendez de voir tomber.
 Il frappe.
 Un éclair, plus gros que la Watchtower, s'abat sur le toit. Il frappe Doom de plein fouet. Le toit explose. Les vitres de toute la rue éclatent.
-Quand la fumée se dissipe, Doom est toujours debout. Un genou plié. Une fissure dans le masque. C'est tout.
+Quand la fumée se dissipe, Doom est toujours debout. Un genou plié. La moitié du masque s'est détachée. Elle tombe sur le béton et tinte.
+Sous le métal, il n'y a pas de brûlure. Il y a un visage. Plus vieux. Plus dur. Une barbe taillée au cordeau. Un visage que la moitié des gens sur ce toit ont vu mourir.
+Thor le fixe de son seul œil.
+Thor
+Stark ?
+Steve
+(un souffle)
+Tony…
+Sam recule d'un pas. Strange ferme les yeux.
+Doom
+Non.
+Il ramasse la moitié du masque. Il la regarde, elle, pas eux.
+Doom
+Mon visage, je l'ai laissé dans un laboratoire, à vingt ans. Celui-là, je l'ai pris chez vous. Le seul homme du multivers qui ait claqué des doigts contre la fin de tout.
+Steve
+Il en est mort.
+Doom
+Je voulais son visage. Pas sa fin.
+Il remet le métal en place. Il se referme mal. Une fissure reste, du front au menton.
 Il se redresse.
 Doom
 Je savais que tu garderais celui-là.
@@ -3305,7 +3323,7 @@ Au bord du cercle d'Owen, posé sur le béton, le manche tourné vers Thor : le 
 Doom
 Je te l'avais dit. Celui-ci t'attend.
 Thor détourne la tête.
-Derrière Doom, la bâche près de l'antenne glisse. Une forme se lève. Trois mètres. Une armure grise et verte, rivetée, forgée dans le château de pierre. Un masque de métal à l'image de celui de Doom, trop petit pour la tête qu'il cache.
+Derrière Doom, la bâche près de l'antenne glisse. Une forme se lève. Trois mètres. Une armure grise et verte, rivetée. Un masque à l'image de celui de Doom, trop petit pour la tête qu'il cache.
 Elle fait un pas. Le toit tremble.
 Elle s'arrête devant Thor, à genoux. Elle lève un poing énorme.
 Thor lève son œil vers le masque. Il ne voit qu'une armure. Mais il a entendu le pas. Lourd. Un pas qui fait trembler le béton, et qui hésite quand même.
@@ -3429,7 +3447,7 @@ Régulateurs… ok… je crois. Oui. Oui !
 Forge
 Bulle à zéro. America, c'est à toi.
 America ferme les yeux. Elle frappe le sol du pied.
-Rien. Une étincelle. Le portail s'ouvre sur un centimètre et se referme en grésillant. Au plafond, des signes pâles apparaissent sur le béton, comme gravés par une main invisible : les runes du toit, qui descendent à travers la tour.
+Une étincelle. Le portail s'ouvre sur un centimètre et se referme en grésillant. Au plafond apparaissent les runes du toit, qui descendent à travers la tour.
 America
 Quelque chose me bloque !
 Shuri

@@ -99,26 +99,26 @@ Tout part en même temps.
 @Bob: Si je fais quelque chose, je ne sais pas où ça s'arrête.
 @Red Guardian: Alors ne fais rien. Mais fais-le avec conviction !
 Bob se recroqueville. Une ombre frémit sous ses pieds. Il la retient.
-— Sam remonte en flèche. Cyclope le suit du regard, la main à la visière. Un rayon. Sam pivote, le bouclier le prend, le rayon ricoche contre une façade et découpe une enseigne. Un deuxième. Sam plonge entre deux voitures qui flottent. Le rayon les traverse toutes les deux.
+— Sam remonte en flèche. Cyclope le suit du regard, la main à la visière. Un rayon. Le bouclier le prend, le rayon découpe une enseigne. Un deuxième traverse deux voitures qui flottent.
 Sam atterrit sur le toit d'un bus. Cyclope est en face, sur le toit d'un autre. Deux chefs, vingt mètres de vide entre eux.
 @Cyclope: Vous commandez depuis combien de temps ?
 @Sam: Un mois. Officiellement.
 @Cyclope: Moi, depuis dix ans. Je vais vous dire ce qui arrive, à la fin. On choisit toujours qui meurt.
 @Sam: Alors on n'a pas le même métier.
-Il lance le bouclier. Cyclope tire. Le bouclier encaisse, dévie, revient vers Sam en traçant une courbe. Cyclope le suit des yeux une demi-seconde de trop. Sam est déjà sur lui. Ils roulent ensemble du toit du bus jusqu'au bitume.
+Il lance le bouclier. Cyclope tire. Le bouclier dévie le rayon et revient vers Sam. Cyclope le suit des yeux une demi-seconde de trop. Sam est déjà sur lui. Ils roulent ensemble du toit du bus jusqu'au bitume.
 — Magneto tend la main vers le ciel. Les ailes de Joaquin se raidissent, tirées vers lui comme par un aimant géant. Joaquin hurle, perd l'équilibre, part en vrille.
 @Joaquin: Mes ailes ! Il a pris mes ailes !
 Il tombe. Ghost n'est pas là. Personne n'est assez près.
 Le bras gauche de Bucky se lève tout seul. Le métal veut rejoindre Magneto. Bucky est soulevé du sol, un mètre, deux mètres, traîné par son propre bras.
 @Bucky: (les dents serrées) Pas… encore… ce bras.
-Il tend le bras vers Joaquin au lieu de résister. Magneto le tire, Bucky se laisse tirer, et attrape Joaquin au passage par le col. Le bras de métal les porte tous les deux. Magneto sent ce qu'il vient de faire. Il ouvre la main. Ils retombent ensemble sur une pile de sacs-poubelle.
+Il tend le bras vers Joaquin au lieu de résister. Magneto le tire, et Bucky attrape Joaquin au passage par le col. Magneto sent ce qu'il vient de faire. Il ouvre la main. Ils retombent ensemble sur une pile de sacs-poubelle.
 @Joaquin: Merci.
 @Bucky: Remercie le vieux. Il a lâché.
 Magneto regarde Bucky. Quelque chose comme du respect.
 — Un bruit énorme. Tout le monde lève la tête.
 Un camion-citerne s'est soulevé du sol, poussé par la gravité qui hésite. Il tourne lentement sur lui-même au-dessus de la foule qui fuit vers le portail d'America. La citerne se fissure. De l'essence coule en pluie.
 Personne ne donne d'ordre.
-Cyclope tire, d'instinct, et coupe le câble électrique qui pend sous la citerne avant qu'il fasse une étincelle. Sam s'envole et pousse la citerne vers le haut, loin des gens. Diablo apparaît au milieu de la foule, prend deux enfants, disparaît. Bucky retient une voiture qui allait rouler sur une poussette. Gambit charge une carte, hésite, la range.
+Cyclope tire et coupe le câble sous la citerne avant l'étincelle. Sam pousse la citerne vers le haut, loin des gens. Diablo apparaît au milieu de la foule, prend deux enfants, disparaît. Bucky retient une voiture qui allait rouler sur une poussette. Gambit charge une carte, hésite, la range.
 Pendant dix secondes, deux équipes qui se battaient sauvent les mêmes personnes, côte à côte, sans se regarder.
 La citerne retombe dans l'Hudson, loin, dans une gerbe d'eau.
 Silence.
@@ -128,7 +128,7 @@ Sam atterrit. Cyclope est à trois mètres de lui. Ils se regardent. Ils sont to
 @Sam: On reprend ?
 @Cyclope: (un temps) On reprend.
 Ils reprennent. Mais plus lentement.
-— Dans la Watchtower, un pompier marche dans un couloir. Il croise deux gardes, les salue. Il entre dans la salle des opérations, vide. Sur les écrans, des cartes, des calculs, des cercles rouges sur des villes de l'autre Terre. Le pompier regarde longtemps. Son visage devient bleu. Mystique ne prend rien. Elle mémorise.
+— Dans la Watchtower, un pompier marche dans un couloir. Il entre dans la salle des opérations, vide. Sur les écrans, des cercles rouges sur des villes de l'autre Terre. Le pompier regarde longtemps. Son visage devient bleu. Mystique ne prend rien. Elle mémorise.
 — En l'air, la bombe s'arrête. Elle tremble. Magneto fronce les sourcils.
 À l'intérieur du cylindre, Ghost, à moitié fondue dans le métal, arrache une puce du détonateur. Elle ressort de l'autre côté, tombe de dix mètres. Bucky la rattrape d'un bras de métal.
 @Ghost: (haletante) Désarmée. Il peut la jeter dans le soleil, si ça l'amuse.
