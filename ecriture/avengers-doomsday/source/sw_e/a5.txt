@@ -342,8 +342,8 @@ Quand T'Challa passe devant elle, Shuri sort le petit haut-parleur de sa poche. 
 T'Challa s'arrête. Toute la file s'arrête derrière lui.
 Il écoute. Il ferme les yeux.
 Puis il les rouvre et regarde Shuri. Il ne peut pas parler. Il pose la main sur le haut-parleur, sur la main de sa sœur vivante. Sa main ne pèse rien. Elle n'est plus froide.
-@Shuri: (tout bas) Porte-les. Mais pas tout seul.
-T'Challa hoche la tête. Il regarde la jeune femme à côté de lui, sa sœur morte, celle qui a construit une coque pour un. Elle lui donne un coup de coude.
+@Shuri: (tout bas) Tu ne les portes plus tout seul.
+T'Challa hoche la tête. Il regarde la jeune femme à côté de lui, sa sœur morte, celle qui avait raison avant tout le monde. Elle lui donne un coup de coude.
 Il repart. La file repart.
 Au bout de la file, la femme au châle. Elle s'arrête. Elle se retourne vers la colline, au loin, où un homme sans masque est assis tout seul sur un rocher.
 Elle le regarde une dernière fois.
@@ -391,7 +391,7 @@ Un parc. De l'herbe. Des arbres. Un ciel bleu avec des nuages qui bougent. Une v
 Sam passe derrière eux, Mjolnir à la ceinture, un sandwich à la main. Kate se retourne.
 @Kate: Toi, tu avais un nom avant d'en avoir un autre. Comment on fait ?
 @Sam: (il réfléchit) On attend que quelqu'un vous appelle. Pas vous. Quelqu'un d'autre. (un temps) Le jour où une petite fille dans une rue crie votre nom parce qu'elle a peur, c'est votre nom.
-Il s'en va. Kamala raye une ligne dans son carnet. Puis une autre. Elle écrit quelque chose. Elle le cache avec sa main.
+Il s'en va. Kamala écrit quelque chose dans son carnet et le cache avec sa main.
 — Plus loin, sur un banc, Wanda. Billy à côté d'elle, les cheveux blancs. Elle lui tient la main. Il essaie, du bout des doigts, de faire une étincelle bleue. Rien ne vient. Wanda pose sa main sur la sienne.
 @Wanda: Ça reviendra.
 @Billy: Et si ça revient pas ?

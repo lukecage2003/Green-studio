@@ -180,25 +180,24 @@ Shuri le regarde, sans comprendre.
 @Shuri: Il n'y avait pas de Wakanda, sur sa Terre. Il me l'a dit. Il ne savait même pas que le mot existait.
 @T'Challa: Il y en avait un. (un temps) Personne ne le savait. Ma mère disait que le Wakanda avait survécu à tout parce qu'il savait se cacher.
 Shuri s'assoit, lentement. C'est la phrase de sa mère à elle aussi.
-@T'Challa: À dix-neuf ans, mon père m'a envoyé étudier à l'étranger. Pour voir comment pensent ceux qui n'ont pas de vibranium. Sous un faux nom. J'étais le fils d'un marchand de café. Personne n'a posé de questions. (un temps) Une salle, à l'université d'État. Reed au premier rang, qui levait la main avant la fin des questions. Victor à côté de lui, qui vérifiait ses calculs trois fois. Et moi au fond, près de la fenêtre.
-@T'Challa: Victor me battait aux échecs tous les jeudis. Une fois, j'ai perdu exprès. Il ne me l'a jamais pardonné.
-@T'Challa: Au bout d'un an, mon père est mort. Je suis rentré. Je suis devenu roi. Je n'ai dit au revoir à personne. (un temps) Six mois plus tard, Victor a tiré un levier dans un laboratoire. J'ai lu ça dans un journal, au Wakanda. Une explosion. Un étudiant défiguré. Il avait sa photo, avec un bandage.
+@T'Challa: À dix-neuf ans, mon père m'a envoyé étudier à l'étranger. Pour voir comment pensent ceux qui n'ont pas de vibranium. Sous un faux nom. J'étais le fils d'un marchand de café. Personne n'a posé de questions. (un temps) Une salle, à l'université d'État. Reed au premier rang, qui levait la main avant la fin des questions. Victor à côté de lui, qui vérifiait ses calculs trois fois. Et moi au fond, près de la fenêtre. (un temps) Victor me battait aux échecs tous les jeudis. Une fois, j'ai perdu exprès. Il ne me l'a jamais pardonné.
+@T'Challa: Au bout d'un an, mon père est mort. Je suis rentré, roi, sans dire au revoir. (un temps) Six mois plus tard, Victor a tiré un levier dans un laboratoire. J'ai lu ça dans un journal, au Wakanda. Une explosion. Un étudiant défiguré. Il avait sa photo, avec un bandage.
 @Shuri: Tu y es allé ?
-@T'Challa: Non. Un roi du Wakanda ne sort pas du Wakanda. (un temps) Pendant vingt ans, je l'ai regardé devenir ce qu'il est devenu. Sur nos écrans. Le masque. La Latvérie. Les onze millions. Et je suis resté caché, parce que c'est ce qu'on faisait.
-Shuri ne dit rien.
-@T'Challa: Et puis le ciel a commencé à montrer une autre Terre. Nos instruments l'ont vue avant tout le monde. On savait. Un an à l'avance, on savait.
-@Shuri: Vous n'avez rien dit ?
-@T'Challa: On a fait ce qu'on a toujours fait. On s'est caché. (un temps) Moi, j'ai juré devant le conseil qu'un roi ne quitte pas son peuple. Que je resterais avec eux jusqu'au bout.
-@Shuri: Alors comment tu es là ?
-T'Challa regarde la coque autour de lui. Le métal noir et violet, les coutures parfaites.
-@T'Challa: Ma sœur n'était pas au conseil. Elle n'avait rien juré.
-Shuri baisse les yeux.
-@T'Challa: Pendant un an, elle a construit ce vaisseau dans mon dos. Une place. Une seule. (un temps) Elle savait que si elle en construisait deux, je donnerais la mienne. Et que si elle en construisait une pour elle, je ne la laisserais pas partir seule.
-@Shuri: Alors elle a choisi pour toi.
-@T'Challa: La dernière nuit, elle m'a fait un thé. Elle a dit que je dormirais mieux. (un temps) Elle disait toujours que je ronflais trop fort pour entendre un moteur.
-Shuri sourit malgré elle, et elle s'en veut.
-@T'Challa: Je me suis réveillé dans le ciel. En bas, la Terre touchait l'autre Terre. Une lumière blanche. Plus rien. (un temps) Elle était partie la première. Il y avait un mot sur la couverture, de son écriture : « Porte-les. Mais pas tout seul. »
-Il touche un écran. Une courbe s'allume : la trajectoire du vaisseau, qui part tout droit, puis tourne, puis s'enroule sur elle-même.
+@T'Challa: Non. Un roi du Wakanda ne sort pas du Wakanda. (un temps) Pendant vingt ans, je l'ai regardé devenir ce qu'il est devenu. Le masque. La Latvérie. Les onze millions. Et je suis resté caché.
+@T'Challa: Ma sœur, elle, voulait qu'on sorte. Elle disait qu'un pays qui se cache finit par se cacher de lui-même. On se disputait tous les soirs, à table. Elle gagnait tous les soirs. Je ne cédais jamais.
+@Shuri: Elle est où ?
+@T'Challa: Elle est partie la première. (un temps) Une fièvre. Trois jours. Tout notre savoir, et trois jours.
+@T'Challa: Et puis le ciel a commencé à montrer une autre Terre. Nos instruments l'ont vue avant tout le monde. On savait. Des mois à l'avance, on savait. Et on s'est caché, comme toujours. (un temps) Le dernier soir, la deuxième Terre prenait la moitié du ciel. J'étais sur la terrasse du palais. Et j'ai entendu ma sœur, comme à table : un pays qui se cache finit par se cacher de lui-même.
+Il pose la main sur le métal de la coque.
+@T'Challa: J'ai pris le vaisseau du roi. Celui-là. Celui qui ne servait qu'aux cérémonies. J'ai mis dedans les plans d'un bouclier en vibranium, vingt ans de travail qu'on n'avait jamais montré à personne. Et pour la première fois depuis mon retour, je suis sorti du Wakanda.
+@Shuri: Pour aller où ?
+@T'Challa: Chez Reed. Je voulais frapper à sa porte, poser les plans sur sa table, et dire : je suis le garçon du fond de la salle. Je suis en retard de vingt ans. Laisse-moi aider. (un temps) J'étais au-dessus de l'Atlantique quand j'ai vu son vaisseau partir. Un trait de lumière, vers le haut. (un temps) Je suis monté derrière lui. Je voulais le rattraper. Je n'ai pas pu.
+Un temps.
+@T'Challa: En bas, les deux Terres se sont touchées. Une lumière blanche. Plus rien. Tous ceux qui s'étaient cachés. (un temps) Le seul Wakandais qui reste, c'est le seul qui est sorti.
+Shuri le regarde longtemps.
+@Shuri: Ta sœur avait raison.
+@T'Challa: Elle avait toujours raison. C'était très fatigant.
+Il touche un écran. La trajectoire du vaisseau s'allume, et s'enroule sur elle-même.
 @T'Challa: Pendant neuf jours, j'ai flotté entre les mondes. J'ai appelé. Personne n'a répondu.
 Shuri relève la tête d'un coup.
 @Shuri: Il y avait un point bleu sur ma carte. Au milieu de milliers de points gris. Je croyais que quelqu'un, ailleurs, construisait un radeau. (un temps) Il a clignoté neuf jours. Puis il s'est éteint. Je n'ai jamais su s'il était parti, ou s'il était mort.
@@ -212,11 +211,10 @@ Il tourne la tête vers l'écoutille, vers les tombeaux, dehors.
 Shuri regarde le haut-parleur sur la table. Le chant des morts, dedans.
 @Shuri: Alors ce que j'ai enregistré…
 @T'Challa: Ce sont les miens. (un temps) Ils t'aident parce que tu as son visage.
-Shuri reprend le haut-parleur. Elle le serre contre elle.
 Shuri va vers la porte. Elle s'arrête.
-@Shuri: Elle t'a fait boire un thé et elle t'a mis dans une boîte pour que tu vives.
+@Shuri: Tu es sorti trop tard.
 @T'Challa: Oui.
-@Shuri: (un temps) Je l'aurais fait aussi.
+@Shuri: (un temps) Mais tu es sorti. Elle aurait dit que c'est un début.
 Elle sort. T'Challa reste seul, les mains grises sur la table. Sur l'écran, la courbe du vaisseau continue de s'enrouler sur elle-même, sans fin.
 = EXT. UN VILLAGE DE MONTAGNE — JOUR
 Un village d'alpage, collé contre un glacier qui ne vient d'aucune montagne. Des chalets de bois, des drapeaux, une fanfare. Au milieu de la place, la statue de Doom, couverte de fleurs fraîches. C'est jour de fête.
