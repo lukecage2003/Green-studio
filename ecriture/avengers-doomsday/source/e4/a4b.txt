@@ -119,7 +119,7 @@ Steve regarde Thor.
 @Steve: Tu as pris ton temps.
 @Thor: J'étais occupé à être un dieu. C'est plus long qu'on croit.
 @Steve: Combien de portails tu peux ouvrir ?
-Thor regarde Stormbreaker. Il fixe le ciel, l'autre Terre, la nôtre.
+Thor regarde la lame, au bout de son bras de bois. Il fixe le ciel, l'autre Terre, la nôtre.
 @Thor: Un.
 @Steve: Ça ne suffira pas.
 @Thor: Un seul. Mais très grand.

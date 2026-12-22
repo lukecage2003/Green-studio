@@ -7,7 +7,7 @@ for pi,pg in enumerate(pages):
     h=float(re.search(r'height="([\d.]+)"',pg).group(1))
     for ln in re.finditer(r'<line xMin="[\d.]+" yMin="([\d.]+)"[^>]*>(.*?)</line>',pg,re.S):
         y=float(ln.group(1)); txt=html.unescape(' '.join(re.findall(r'>([^<]*)</word>',ln.group(2))))
-        if re.match(r'^(INT\.|EXT\.|INT/EXT|SÉRIE DE PLANS|PROLOGUE$|PREMIER ACTE$|DEUXIÈME ACTE$|TROISIÈME ACTE$|QUATRIÈME ACTE$|SCÈNE POST)',txt):
+        if re.match(r'^(INT\.|EXT\.|INT/EXT|SÉRIE DE PLANS|PROLOGUE$|PREMIER ACTE$|DEUXIÈME ACTE$|TROISIÈME ACTE$|QUATRIÈME ACTE$|CINQUIÈME ACTE$|SCÈNE POST)',txt):
             items.append((pi+(y-72)/(h-144),txt))
 last=pages[-1]; h=float(re.search(r'height="([\d.]+)"',last).group(1))
 ys=[float(y) for y in re.findall(r'<line xMin="[\d.]+" yMin="[\d.]+" xMax="[\d.]+" yMax="([\d.]+)"',last)]

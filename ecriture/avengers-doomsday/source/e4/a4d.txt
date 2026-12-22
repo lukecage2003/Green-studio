@@ -87,7 +87,7 @@ Il prend le bouclier.
 @Thor: Il me reste un coup.
 @Sam: Alors garde-le pour le moment où les douze seront dans l'escalier.
 = INT. WATCHTOWER — HANGAR — CONTINU
-Ceux de la liste commencent à descendre l'escalier de service, un par un. Tous, sauf Sam et Thor, restés sur le toit. Cyclope porte Charles dans ses bras. Personne ne court. Shuri et Forge, partis les premiers, sont déjà sous la coque.
+Ceux de la liste commencent à descendre l'escalier de service, un par un. Tous, sauf Sam et Thor, qui montent sur le toit avec les autres. Cyclope porte Charles dans ses bras. Personne ne court. Shuri et Forge, partis les premiers, sont déjà sous la coque.
 Steve arrive par l'autre porte. Peggy derrière lui. James lui tient la main, en pyjama, une veste trop grande sur les épaules.
 Steve s'arrête devant la coque noire et argent. Il regarde Peggy.
 @Peggy: On en a parlé. Vas-y.
@@ -137,7 +137,7 @@ Doom le regarde encore une seconde. Il n'aime pas cette réponse. Il ne sait pas
 Doom comprend qu'on se moque de lui. Il ne semble pas vexé.
 @Doom: Vous n'en avez aucun. Mais je vous écoute.
 @Shuri: (radio, tout bas) Il nous faut vingt minutes. Pas une de moins.
-Il lève la main.
+Doom lève la main.
 — Namor attaque le premier. Il saute, les ailes de ses chevilles battant l'air, le poing levé. Doom ne bouge pas. Aux trois coins du toit, les sorcières encapuchonnées psalmodient, à genoux devant les signes qu'elles ont tracés à la craie. Un cercle de runes s'allume autour de Doom. Namor le traverse et ressort de l'autre côté du toit, comme s'il avait sauté dans une piscine vide. Il s'écrase contre une antenne.
 — Magneto lève la main vers l'armure. Il cherche le métal. Il le trouve. Il serre. L'armure ne plie pas : elle sonne, comme une cloche, et c'est Magneto qui recule, du sang au nez.
 @Doom: Ce métal vient d'un univers qui n'existe plus. Il n'écoute plus personne. (un temps) Tu devrais comprendre, Lehnsherr.
@@ -242,7 +242,7 @@ Il se détourne. Ça ne l'intéresse pas.
 Le ciel est entièrement blanc, maintenant. Plus de bleu. Les formes immenses sont presque nettes. On ne peut pas les regarder longtemps.
 Le combat s'est arrêté tout seul. Personne n'a plus la force de frapper.
 Doom a repris sa place, au bord du toit, face au ciel. Owen est à côté de lui, à genoux, les mains à plat sur le béton.
-Steve se relève. Il saigne au front. Il marche vers Owen. Pas vers Doom.
+Steve se relève. Il saigne au front. Il ramasse Mjolnir. Il marche vers Owen. Pas vers Doom.
 Doom le voit. Il ne l'arrête pas.
 Steve s'accroupit à côté d'Owen. Les deux hommes face à face.
 @Steve: Owen, c'est ça ?
@@ -519,7 +519,7 @@ Un bruit. Le premier bruit de ce monde.
 Dans le ciel, une étoile de lumière s'ouvre.
 Une coque noire et argent en tombe. Elle frappe le sol, rebondit, glisse sur cent mètres dans la poussière, et s'arrête au pied de la colline.
 Doom lève lentement la tête.
-La porte de la coque s'ouvre en grinçant. De la fumée. Puis une silhouette, qui sort en titubant, le bouclier au bras. Sam. Derrière lui, Reed. Puis Cyclope, qui porte dans ses bras un Charles Xavier de quarante ans. Puis Ben, qui porte dans ses deux mains de pierre la branche de Thor, comme on porte quelqu'un.
+La porte de la coque s'ouvre en grinçant. De la fumée. Puis une silhouette, qui sort en titubant, le bouclier au bras. Sam. Derrière lui, Reed. Puis Cyclope, qui porte dans ses bras un Charles Xavier de quarante ans. Puis Ben, qui porte dans ses deux mains de pierre la branche de Thor, comme on porte quelqu'un. Au bout de la branche, un bourgeon s'ouvre. Une feuille. Ben ne la voit pas.
 Doom se lève.
 Pour la première fois du film, il ne dit rien. Il n'avait pas prévu ça.
 Reed lève les yeux vers lui. Il ne dit rien non plus.
