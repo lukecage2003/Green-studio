@@ -10,7 +10,6 @@ Ben vient se mettre à côté de lui. Ils regardent le ciel ensemble.
 Bob le regarde. Il sait. Ben sait qu'il sait.
 @Bob: D'accord.
 @Ben: Tu mens mal, toi aussi.
-@Bob: Je sais. (un temps) Mais c'était gentil de demander.
 Un peu plus loin, contre la coque du Radeau, Scott a mis sa combinaison. Il n'arrive pas à fermer le col. Ses mains tremblent. Cassie le fait pour lui.
 @Cassie: Tu as le trac.
 @Scott: J'ai toujours le trac. C'est pour ça que je fais des blagues.
@@ -19,9 +18,6 @@ Un peu plus loin, contre la coque du Radeau, Scott a mis sa combinaison. Il n'ar
 Cassie sort quelque chose de sa poche. Le badge du diner. DOROTHY. Elle l'accroche sur la combinaison de son père, à l'endroit du cœur.
 @Scott: Pourquoi celui-là ?
 @Cassie: Pour que tu te souviennes que j'ai été quelqu'un d'autre pendant une semaine. Et que tu m'as retrouvée quand même. (un temps) Là-dedans, dans le gant, si tu oublies qui tu es, tu regardes le badge. Tu te dis : il y a une serveuse qui m'attend. Elle sert très mal le café.
-@Scott: Tu sers très bien le café.
-@Cassie: Je l'ai renversé sur toi.
-@Scott: C'était le meilleur café de ma vie.
 Il la serre contre lui. Il ne fait pas de blague.
 Puis il appuie sur le bouton de sa combinaison. Il rétrécit. Une poussière dans la paume de Cassie.
 Elle marche jusqu'à Bob. Elle tend la main. Bob se penche. La poussière saute sur son col.
@@ -30,7 +26,6 @@ Elle marche jusqu'à Bob. Elle tend la main. Bob se penche. La poussière saute 
 T'Challa sort du tombeau des rois. Il s'arrête devant Bob. Il croise les bras sur sa poitrine. Le salut des rois.
 Bob ne sait pas quoi faire. Il essaie de l'imiter. Il croise les bras à l'envers.
 @T'Challa: C'est bien comme ça.
-Bob décroise les bras. Il regarde une dernière fois l'arbre, les dix, les cinq jeunes, la coque cachée sous le mandala de Clea.
 @Bob: Bon. (un temps) Je vais aller me faire regarder.
 Il monte. Doucement d'abord, comme une feuille. Puis plus vite. L'or s'allume autour de lui. Derrière, son ombre se déplie sur le ciel.
 Ben le regarde partir jusqu'à ce qu'il ne soit plus qu'un point.
@@ -240,8 +235,8 @@ Ben la rattrape à deux mains. Il la tient au-dessus de sa tête. Le feu lui cou
 @Ben: (les dents serrées) Leçon numéro un.
 @Clea: (sans se retourner, les mains levées) Quelle leçon ?
 @Ben: Tu regardes pas tes pieds.
-@Clea: Je ne regarde que la coque, depuis trois jours.
-@Ben: C'est pareil. Tu regardes ce que tu tiens. Pas ce qui brûle autour.
+@Clea: Je ne regarde que la coque.
+@Ben: C'est ça. Pas ce qui brûle autour.
 Clea serre les mains. Le mandala orange devient un peu plus net sur la coque. Elle ne regarde pas les flammes.
 = EXT. UNE MÉGAPOLE RECOUSUE — CONTINU
 Une ville faite de sept villes. Des gratte-ciel de Manhattan, des tours de Hong Kong, des marchés de Lagos, des ponts de Paris, cousus ensemble par des fils d'or. Des millions de gens dans les rues, qui ont arrêté de marcher en voyant le ciel devenir noir.
@@ -266,14 +261,11 @@ Il tient. Le sang coule. Ses mains tremblent sur les accoudoirs.
 @Charles: Il tient des millions de gens, ton banc.
 Cyclope pose sa main sur la sienne, sur l'accoudoir. Il ne dit plus rien.
 Les planeurs arrivent. Cinquante. Cent. Le rire descend sur la ville.
-Sur un pont, un vieil homme s'est arrêté au milieu de la foule. Il tient la main d'une petite fille qu'il ne connaissait pas ce matin, et qu'il connaît maintenant : sa petite-fille, née dans un monde qui n'existe plus. Il lui dit son prénom. Elle le répète.
-Un planeur plonge sur le pont. Une bombe citrouille tombe, droit sur eux.
-Sam est déjà en l'air. Il passe sous la bombe, la prend sur son aile, la renvoie vers le ciel, où elle éclate sans toucher personne. Il se pose sur le parapet, à côté du vieil homme.
-@Vieil homme: Vous êtes qui ?
-@Sam: Personne. (un temps) Comment elle s'appelle ?
+Sur un pont, un vieil homme tient la main d'une petite fille. Sa petite-fille, née dans un monde qui n'existe plus. Une bombe citrouille tombe, droit sur eux. Sam passe dessous, la prend sur son aile et la renvoie vers le ciel. Il se pose sur le parapet.
+@Sam: Comment elle s'appelle ?
 @Vieil homme: Amara.
 @Sam: Alors gardez-lui la main, à Amara.
-Il redécolle. Il remonte sur le toit.
+Il redécolle.
 Sam se tourne vers la rue. Il voit les gens lever la tête. Il voit la peur revenir, la même qu'au village.
 Il active le haut-parleur de son casque. Sa voix descend sur la ville, énorme.
 @Sam: Écoutez-moi. Vous ne me connaissez pas. Je ne vous demande pas de vous battre. (un temps) Je vous demande de rester debout.

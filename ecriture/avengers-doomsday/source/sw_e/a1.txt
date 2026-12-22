@@ -85,12 +85,18 @@ Forge sort la tête de sa trappe, de la graisse jusqu'aux coudes.
 @America: T'as une façon de dire les choses.
 Scott s'est assis. Il sort son téléphone de sa poche. Pas de réseau, évidemment. Il l'allume quand même. Sur l'écran, une photo : une jeune femme qui fait une grimace. Cassie. Il la regarde. Il éteint le téléphone pour garder la batterie.
 @Scott: (tout bas, pour lui) Cassie Lang.
-Reed se lève et va vers T'Challa.
+Reed se lève et va vers T'Challa. Il s'arrête à deux pas. Il le regarde longtemps, comme on cherche un nom.
+@Reed: Le fond de la salle. Près de la fenêtre. (un temps) Tu ne prenais jamais de notes.
+@T'Challa: Je retenais.
+@Reed: Tu es parti au bout d'un an. Victor disait que tu étais rentré chez toi. On ne savait même pas où c'était, chez toi.
+@T'Challa: Personne ne savait. C'était le principe.
+@Reed: Tu as vieilli.
+@T'Challa: Toi, non. (un temps) Notre Terre est morte il y a combien de temps, pour toi ?
+@Reed: Quelques semaines.
+@T'Challa: Pour moi, onze ans.
+Reed ne répond pas. Il regarde les tombeaux autour d'eux.
 @Reed: Cette ville. Elle était là avant ?
-@T'Challa: Avant quoi ?
-@Reed: Avant cette nuit.
-T'Challa réfléchit.
-@T'Challa: Mon Wakanda est mort il y a onze ans. Une incursion. J'étais dans le ciel. Quand je suis redescendu, il n'y avait plus de sol. Seulement le vaisseau, et moi. (un temps) Et eux. Ils sont venus avec moi. Partout où je me pose, la cité se pose avec moi.
+@T'Challa: Elle est venue avec moi. (un temps) Mon Wakanda est mort avec notre Terre. J'étais dans le ciel. Quand j'ai voulu redescendre, il n'y avait plus de sol. Seulement le vaisseau, et moi. Et eux. Partout où je me pose, la cité se pose avec moi.
 Charles a relevé la tête. Il ferme les yeux. Il écoute.
 @Charles: Il y en a beaucoup.
 @T'Challa: Des millions.
@@ -141,15 +147,16 @@ Shuri, depuis la porte :
 @Shuri: Et chez toi, je suis où ?
 T'Challa ne répond pas. Shuri hoche la tête. Elle a compris. Elle sort.
 Un temps. Reed fait semblant de regarder la carte.
-@T'Challa: Dans mon monde, il y avait un Reed Richards.
-@Reed: Je m'en doutais.
-@T'Challa: Il avait réuni autour d'une table les gens les plus intelligents de la Terre. Ils avaient un plan pour tout sauver. Ils ne l'ont dit à personne. (un temps) Il a voulu tout sauver seul.
-@Reed: Ça n'a pas marché.
-@T'Challa: Ça n'a pas marché.
+@T'Challa: À l'université, tu voulais déjà tout sauver tout seul.
+@Reed: Et Victor voulait tout sauver mieux que moi.
+@T'Challa: Et moi, je ne disais rien. (un temps) Trois idiots dans une salle.
 Reed pose la main sur le bord de la table.
-@Reed: Dans le mien non plus.
-T'Challa le regarde. Pour la première fois, quelque chose qui ressemble à un sourire.
-@T'Challa: Alors on commence bien.
+@Reed: Il a tiré le levier six mois après ton départ.
+@T'Challa: Je sais. Je l'ai lu dans un journal, chez moi. (un temps) Je ne suis pas revenu.
+@Reed: Ça n'aurait rien changé.
+@T'Challa: Tu n'en sais rien. Moi non plus. C'est pour ça que j'y pense encore.
+Reed le regarde. T'Challa a quelque chose qui ressemble à un sourire.
+@T'Challa: Cette fois, on n'est que deux idiots. On devrait faire mieux.
 Reed touche une couture rouge, près du palais.
 @Reed: Il faut que je voie ce monde. Pas sur une carte.
 @T'Challa: Pas toi. S'il te voit, il te reconnaît.
@@ -347,10 +354,10 @@ Doom ne se retourne pas. Il remet son masque, sans se presser. Banner est sous l
 @Banner: Owen, si.
 @Doom: Owen est le seul ici qui en a le droit.
 Banner s'approche de la fontaine. Il regarde l'eau, qui s'est calmée. Il n'y a plus de reflet que celui du masque.
-@Banner: Je l'ai connu, tu sais. Celui à qui ils appartenaient. (un temps) Il ne dormait pas non plus.
+@Banner: Je l'ai connu, celui à qui ils appartenaient. Il ne dormait pas non plus.
 Doom remet ses gants. Doigt par doigt.
 @Doom: Alors nous avons au moins ça en commun.
-Il s'en va. Banner reste seul devant la fontaine. Il plonge la main dans l'eau, comme pour vérifier qu'elle est froide. Elle l'est.
+Il s'en va. Banner reste seul devant la fontaine.
 = EXT. LA CITÉ DES TOMBEAUX — AU PIED DE L'ARBRE — JOUR
 Trois jours plus tard.
 La branche de Thor n'est plus une branche. C'est un arbre. Jeune, mince, de la taille d'un homme, avec une écorce claire et une vingtaine de feuilles. En trois jours.

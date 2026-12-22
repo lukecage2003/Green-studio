@@ -75,15 +75,19 @@ T'CHALLA.
 Il marche lentement. Il ne porte pas de masque. Il tient une lance, longue, noire, à la pointe d'argent : celle qui était couchée sur le tombeau du premier roi. Ses mains sont grises jusqu'aux épaules. Le gris lui monte au cou.
 Il s'arrête à côté de Reed. Il regarde Doom.
 @T'Challa: Victor.
-@Doom: Le roi des tombes. (un temps) Je ne t'ai jamais vu.
-@T'Challa: Moi, si. (un temps) À vingt ans. Dans un autre monde. Tu me battais aux échecs tous les jeudis.
-Doom le regarde. Pour la première fois, il ne sait pas.
-@T'Challa: Dans mon monde, tu as trouvé l'erreur avant lui. Tu n'as pas tiré le levier. Tu n'as jamais eu de masque. Tu es mort à une table, à côté de Reed, en essayant de sauver tout le monde.
-@Doom: Ce n'était pas moi.
-@T'Challa: Non. C'était toi, sans le levier.
+@Doom: Le roi des tombes. (un temps)
+Doom le regarde. Longtemps. Quelque chose remonte, de très loin.
+@Doom: Le fond de la salle. Le fils du marchand de café.
+@T'Challa: Tu me battais aux échecs tous les jeudis.
+@Doom: Tu as perdu exprès, une fois.
+@T'Challa: Tu ne me l'as jamais pardonné.
+@Doom: Tu es parti sans rien dire.
+@T'Challa: Mon père était mort. J'étais roi d'un pays que personne ne connaissait. (un temps) Six mois plus tard, tu as tiré le levier. Je l'ai lu dans un journal. Et je ne suis pas revenu.
+@Doom: Tu n'aurais rien changé.
+@T'Challa: C'est ce que dit Reed. Vous dites la même chose, tous les deux, quand ça vous arrange. (un temps) Pendant vingt ans, je t'ai regardé devenir ça, de derrière un mur. J'avais de quoi t'aider. Je ne l'ai pas fait.
 Doom serre les poings. Le métal des gants grince.
-@Doom: Tu es venu me dire que j'aurais pu être meilleur.
-@T'Challa: Non. Tu le sais déjà. (un temps) Je suis venu amener quelqu'un.
+@Doom: Tu es venu t'excuser.
+@T'Challa: Non. Je ne suis pas venu seul.
 T'Challa plante la lance dans l'herbe. Il ferme les yeux.
 @T'Challa: Elle veut te parler. Je ne l'ai pas amenée. Elle est venue seule. (un temps) Elle a choisi.
 Le gris monte d'un coup jusqu'à son menton. Il se plie, comme la première fois dans le tombeau. Quand il se redresse, son regard a changé. La voix qui sort de sa bouche est celle d'une femme, avec un accent de montagne.
@@ -255,7 +259,7 @@ Victor ouvre les yeux. Il porte la main à sa joue. Il la touche. Il ne comprend
 @Victor: (tout bas) C'est…
 @Reed: Le tien.
 Victor referme la main sur la sphère rouge et or. Il la serre. Il ne dit rien.
-Derrière Reed, T'Challa regarde ce visage. Il sourit. Il a vu ce visage rire devant un tableau noir, il y a trente ans, dans un autre monde.
+Derrière Reed, T'Challa regarde ce visage. Il sourit. Il a vu ce visage rire devant un tableau noir, il y a vingt ans, un jeudi, au-dessus d'un échiquier.
 @T'Challa: (à peine) Le voilà.
 La main grise glisse de l'épaule de Reed.
 = EXT. LA COLLINE DU PREMIER JOUR — CONTINU
@@ -287,10 +291,10 @@ Sam pose Mjolnir dans l'herbe. Il croise les bras sur sa poitrine. Ben aussi, ma
 Victor regarde. Il ne croise pas les bras. Mais il baisse la tête.
 Shuri lève les yeux vers lui, par-dessus le corps de son frère. Victor soutient son regard. Avec un visage qu'elle n'a jamais vu.
 @Shuri: Il t'a connu sans masque.
-@Victor: Pas moi. Un autre.
-@Shuri: Il disait que la seule différence entre vous, c'était une ligne de calcul.
+@Victor: Il est parti avant.
+@Shuri: Il disait qu'il aurait dû revenir.
 Victor ne répond pas. Il regarde ses mains. Il touche son visage, encore une fois.
-@Victor: (tout bas) La troisième.
+@Victor: (tout bas) Je l'aurais écouté, lui. (un temps) Il ne parlait jamais. On écoute ceux qui ne parlent jamais.
 Au premier rang des morts, la jeune femme qui ressemble à Shuri reste la main tendue.
 Et T'Challa se lève. Pas son corps : son corps reste dans l'herbe, entre les mains de Shuri. Lui. Il se lève, sans gris, sans froid, plus jeune. Il prend la main tendue. Il se retourne vers sa sœur, celle qui est vivante.
 Il ne peut plus parler. Les morts ne parlent pas.
@@ -387,8 +391,6 @@ Un parc. De l'herbe. Des arbres. Un ciel bleu avec des nuages qui bougent. Une v
 Sam passe derrière eux, Mjolnir à la ceinture, un sandwich à la main. Kate se retourne.
 @Kate: Toi, tu avais un nom avant d'en avoir un autre. Comment on fait ?
 @Sam: (il réfléchit) On attend que quelqu'un vous appelle. Pas vous. Quelqu'un d'autre. (un temps) Le jour où une petite fille dans une rue crie votre nom parce qu'elle a peur, c'est votre nom.
-@Kamala: Et si elle crie « les jeunes en retard » ?
-@Sam: Alors vous vous appelez comme ça.
 Il s'en va. Kamala raye une ligne dans son carnet. Puis une autre. Elle écrit quelque chose. Elle le cache avec sa main.
 — Plus loin, sur un banc, Wanda. Billy à côté d'elle, les cheveux blancs. Elle lui tient la main. Il essaie, du bout des doigts, de faire une étincelle bleue. Rien ne vient. Wanda pose sa main sur la sienne.
 @Wanda: Ça reviendra.
@@ -410,11 +412,7 @@ Il retourne à son arbre.
 @Gamin: T'es qui, toi ?
 @Ben: (un temps) Personne. (il lui pose la casquette sur la tête, beaucoup trop grande) Elle est trop grande. Tu grandiras dedans.
 Le gamin le regarde partir. Il garde la casquette.
-— Un terrain vague, au bord d'une ville. Forge a monté un atelier sous une bâche. Des enfants lui tendent des jouets cassés. Il les répare avec sa main mécanique, sans rien demander en échange. Charles, sur son banc, regarde. Cyclope a taillé un nouvel accoudoir. Le vieux s'était usé.
-@Charles: Quelque part, dans un autre monde de ce multivers, des enfants mutants commencent à naître. Je les entends, très loin. (un temps) Ils ont déjà quelqu'un. Ils ne sont pas à nous.
-@Cyclope: Personne n'est à nous.
-@Charles: (un sourire) Tu commences à parler comme Sam.
-— Un temple dans les montagnes, dans un monde neuf. Kamar-Taj. Clea monte les marches. Au sommet, un jeune moine l'attend, un livre dans les bras. Elle ouvre la main : un mandala orange, net, parfait. Elle a appris.
+— Un terrain vague, au bord d'une ville. Forge a monté un atelier sous une bâche. Des enfants lui tendent des jouets cassés. Il les répare avec sa main mécanique. Charles, sur son banc neuf, regarde. Cyclope a refait les accoudoirs.
 — Shuri, seule au bord d'un lac. Elle a croisé les bras sur sa poitrine. Elle les décroise. Elle sort un petit haut-parleur de sa poche. Elle appuie. On n'entend rien. Elle écoute quand même.
 = EXT. UN MONDE NEUF — UNE COLLINE — SOIR
 Une colline herbue, au-dessus de la ville neuve. Le soleil se couche. Un vrai coucher de soleil, avec des couleurs.
@@ -474,7 +472,7 @@ Une jeune femme sort de la boutique, un panier à la main. Ce n'est pas sa mère
 Elle hésite. Puis elle sourit, et elle pose une petite branche de thym dans sa main, comme on fait avec les voyageurs.
 @Herboriste: Pour la route.
 Victor regarde la branche dans sa main. À son poignet, le fichu brûlé.
-Il ne dit pas merci. Il ne sait plus comment. Il hoche la tête.
+Il hoche la tête.
 Il redescend la ruelle. Derrière lui, le petit garçon se retourne sur le banc, sans se réveiller.
 = EXT. LA CITADELLE, AU-DELÀ DU TEMPS — HORS DU TEMPS
 Le trône de racines. Les branches dorées, des millions, qui montent dans le ciel sans fond. Chacune, un monde.
