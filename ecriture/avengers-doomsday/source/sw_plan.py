@@ -39,9 +39,9 @@ acts=[
 ]),
 ("ACTE IV — LA GUERRE SECRÈTE","Tout arrive en même temps : Sentry contre Doom, la révolte, Wanda, Johnny, et Sam qui soulève Mjolnir.",[
 ("EXT. LE CIEL DE BATTLEWORLD","Le ciel devient noir en plein jour. Au milieu, un point d'or, comme une éclipse à l'envers. Le Sentry frappe le palais.","Bob / Sentry","Ouverture de la guerre.",2),
-("EXT. LES MORCEAUX DE BATTLEWORLD","Doom sort du palais pour la première fois. Le combat traverse la rue de Brooklyn, le désert, la forêt. Chaque coup fait trembler une couture. Owen serre la main dans son sommeil, et le monde tient.","Bob / Sentry, Doom","Le combat épique, à la place de Thanos.",4),
-("INT. LE PALAIS — SALLE DU TRÔNE","Pendant que Doom regarde le ciel, Scott rétrécit et entre dans les gants de Doom, guidé par les plans de Banner et la voix de Reed.","Scott, Reed","L'objectif du plan.",2),
-("EXT. LA RUE DE BROOKLYN","Bob fend le masque de Doom : dessous, le visage de Tony Stark, en sang. Doom saigne. « Tu te souviens de mon nom ? » Doom l'attrape par la nuque et lui arrache la colonne vertébrale, en ombre chinoise sur le soleil noir qui s'éteint. « D'où viens-tu ? Qui d'autre ? » Bob sourit et ne dit rien. Le Néant rit une dernière fois.","Bob / Sentry, Doom","Le sacrifice de Bob. Doom ne découvre toujours pas le Radeau.",4),
+("EXT. LES MORCEAUX DE BATTLEWORLD","Doom sort du palais pour la première fois. Le combat traverse la rue de Brooklyn, le désert, la forêt. Chaque coup fait trembler une couture. Owen serre la main dans son sommeil, et le monde tient.","Bob / Sentry, Doom","Le combat épique, à la place de Thanos.",3),
+("EXT. LE CIEL — SUR L'ÉPAULE DE BOB","Scott, réduit à la taille d'une fourmi, est accroché au col de Bob depuis le début du combat. Dans son oreille, la voix de Reed et les plans de Banner : il attend que Doom touche Bob à mains nues pour sauter dans les gants.","Scott, Bob / Sentry, Reed","L'objectif du plan, caché dans le combat.",2),
+("EXT. LA RUE DE BROOKLYN","Bob fend le masque de Doom : dessous, le visage de Tony Stark, en sang. Doom saigne. « Tu te souviens de mon nom ? » Doom l'attrape par la nuque. Au contact, Scott saute du col de Bob dans le gant. Doom arrache la colonne vertébrale de Bob, en ombre chinoise sur le soleil noir qui s'éteint. « D'où viens-tu ? Qui d'autre ? » Bob sourit et ne dit rien. Le Néant rit une dernière fois.","Bob / Sentry, Doom","Le sacrifice de Bob. Doom ne découvre toujours pas le Radeau.",4),
 ("EXT. LA NÉCROPOLE","Les Gobelins viennent brûler l'arbre. Le Radeau, toujours couvert par le fil de Loki, reste invisible. Ben couvre l'arbre de son corps ; le feu glisse sur sa pierre.","Ben, Clea, les Gobelins","Ben le jardinier. Le Radeau reste caché.",3),
 ("EXT. LES VILLES","La révolte. Sam commande. Charles réveille une ville entière. Cyclope attaque la caserne et arrache le masque d'un Gobelin : il n'y a personne à haïr.","Sam, Cyclope, Charles, America","La guerre des petites gens.",4),
 ("INT. LE PALAIS — L'ALCÔVE DE WANDA","Shuri et Forge arrivent par un portail de Clea. L'inverseur éteint les runes. Forge brise les chaînes, sans savoir de quel côté Wanda va tomber.","Shuri, Forge, Wanda, Billy, Tommy","Libérer la femme la plus dangereuse du monde.",3),
@@ -52,7 +52,7 @@ acts=[
 ("EXT. LE PALAIS","Doom emporte Owen vers la colline du premier jour. Reed le suit.","Doom, Owen, Reed","Fin de l'acte IV.",1),
 ]),
 ("ACTE V — CE QU'ON REND","Owen ouvre la main ; Reed refait le multivers sans recréer Franklin et rend à Victor le visage que voyait sa mère ; Owen et Loki échangent leurs places ; Victor, inconnu de tous, dit « Tout vit ».",[
-("EXT. LA COLLINE","Owen se réveille entre Reed et Doom. Doom : « Marsha t'attend. » Charles arrive par un portail d'America et montre la vérité à Owen : Marsha ne reviendra pas, et Doom le savait.","Owen, Doom, Reed, Charles, America","La vérité pour Owen.",4),
+("EXT. LA COLLINE","Owen se réveille entre Reed et Doom. Doom : « Marsha t'attend. » Charles arrive par un portail d'America et montre la vérité à Owen : Marsha ne reviendra pas, et Doom le savait.","Owen, Doom, Reed, Charles, America","La vérité pour Owen.",3),
 ("EXT. LA COLLINE","T'Challa arrive. La mère de Victor a choisi de parler. Par sa bouche : « Victor. Tu as assez porté. » Doom recule.","T'Challa, Doom, la mère de Doom","La seule chose que le dieu de Battleworld ne pouvait pas entendre.",4),
 ("EXT. LA COLLINE","Doom : « Avec ce pouvoir, tu aurais fait mieux ? » Reed : « Oui. » Un temps. « Je t'aurais demandé de l'aide. »","Reed, Doom","Cinquième temps : la question.",3),
 ("EXT. LA COLLINE","Owen ouvre la main. Le pouvoir passe dans les gants ; Scott, à l'intérieur, l'envoie vers Reed. Scott ressort. Pour lui, il s'est passé des mois, comme dans le monde quantique de Doomsday ; il a répété le nom de Cassie tout ce temps.","Owen, Scott, Reed, Doom","Le pouvoir change de main. Scott survit.",3),
@@ -65,6 +65,9 @@ acts=[
 ("EXT. UNE RUE — CONTINU","La même rue, au niveau du trottoir. Victor attend au bord. La jeune femme passe devant lui et lui sourit, comme on sourit à un inconnu. Il la regarde arriver de l'autre côté. Autour : des enfants, une marchande d'herbes, du bruit, des couleurs. Gros plan sur ce visage que personne ne connaît. Victor : « Tout vit. » Noir. Carton : RECOMMENCEMENT.","Victor","La boucle est bouclée. Doomsday s'ouvrait dans le noir sur Reed : « Tout meurt. » Secret Wars se ferme sur Victor, puis le noir : « Tout vit. »",1),
 ]),
 ]
+acts.append(("SCÈNE POST-GÉNÉRIQUE","Le teasing de la saga suivante : les mutants arrivent dans le nouvel univers.",[
+("INT. UN MANOIR DE WESTCHESTER — AUBE","Le nouvel univers. Un manoir vide, sans école encore. Charles descend au sous-sol ; Cyclope répare la grille. Charles pose un vieux casque sur sa tête. Silence. Puis un esprit s'allume, quelque part. Dix. Mille. Partout sur la planète, des enfants naissent avec le gène X, comme des fenêtres qui s'allument le soir. Charles retire le casque. « Ils arrivent. » Cyclope : « Combien ? » « Tous. » Sur les marches du perron, une fleur qui n'était pas là s'ouvre comme une porte. Au milieu du Pacifique, une île vivante sort de l'eau et respire. Charles touche la fleur : « Erik aurait adoré ça. » Carton : LES X-MEN REVIENDRONT.","Charles, Cyclope","Annonce la saga mutante qui suit Secret Wars dans le MCU (film X-Men prévu en 2028, X-Men joués par de nouveaux acteurs). L'île vivante, c'est Krakoa, créée par Hickman dans House of X (2019), le même auteur que Secret Wars. La fleur fait écho à l'arbre de Thor.",2),
+]))
 target={"ACTE I":28,"ACTE II":34,"ACTE III":30,"ACTE IV":38,"ACTE V":31}
 rows=[]; n=0; total=0; overview=[]
 for title,summ,scenes in acts:
@@ -84,7 +87,7 @@ checks=[
 ("Mjolnir","Planté dans le palais dès la scène 1 ; Doom passe à côté chaque jour. Sam le soulève (41)."),
 ("L'arbre de Thor","Planté (2), il grandit et attire les Beyonders (27), Doom le voit (29), Ben le protège (35), Loki descend par le dernier bourgeon (49)."),
 ("Tout meurt / Tout vit","Première réplique de Doomsday : Reed, dans le noir, « Tout meurt. » Dernière réplique de Secret Wars : Victor, avant le noir, « Tout vit. » (sc. 53)."),
-("Le visage de Doom","Dans Doomsday, sous le masque, le visage de Tony Stark : Doom a posé sur ses brûlures les nanites de l'armure de Tony, trouvées dans les ruines où il est mort ; elles ont reconstruit le seul visage qu'elles connaissaient et ne lâchent plus. Son vrai visage n'apparaît qu'à vingt ans. Masque fendu par Bob (34). Masque fendu par Bob (34), tombé sur la colline ; Reed efface le visage de Tony et lui rend le sien grâce au souvenir de sa mère (48). Les nanites se détachent sous la main de Reed et restent dans la paume de Victor. Victor vit dans le nouvel univers, inconnu de tous, les nanites en poche (51, 53). Cela permet de changer d'acteur, et prépare une suite à la Infamous Iron Man."),
+("Le visage de Doom","Dans Doomsday, sous le masque, le visage de Tony Stark : Doom a posé sur ses brûlures les nanites de l'armure de Tony, trouvées dans les ruines où il est mort ; elles ont reconstruit le seul visage qu'elles connaissaient et ne lâchent plus. Son vrai visage n'apparaît qu'à vingt ans. Masque fendu par Bob (34), tombé sur la colline ; Reed efface le visage de Tony et lui rend le sien grâce au souvenir de sa mère (48). Les nanites se détachent sous la main de Reed et restent dans la paume de Victor. Victor vit dans le nouvel univers, inconnu de tous, les nanites en poche (51, 53). Cela permet de changer d'acteur, et prépare une suite à la Infamous Iron Man."),
 ("Le mot interdit","Le vaisseau s'appelle toujours « le Radeau »."),
 ]
 ck=''.join(f'<tr><td><b>{a}</b></td><td>{b}</td></tr>' for a,b in checks)
@@ -94,19 +97,19 @@ h1{{font-size:21pt;margin:0 0 4px}}h2{{font-size:13.5pt;border-bottom:2px solid 
 table{{border-collapse:collapse;width:100%;margin:4px 0 10px}}td,th{{border:1px solid #bbb;padding:4px 5px;vertical-align:top;text-align:left;font-size:8.7pt}}th{{background:#eee}}
 tr{{page-break-inside:avoid}}.num{{text-align:center}}.note{{background:#f4f1e8;border-left:4px solid #b08d3c;padding:8px 10px;margin:8px 0}}
 .tag{{display:inline-block;font-size:8pt;background:#4a6d8c;color:#fff;padding:0 5px;border-radius:3px}}.pb{{page-break-before:always}}</style></head><body>
-<h1>Avengers : Secret Wars — plan scène par scène (v6)</h1>
+<h1>Avengers : Secret Wars — plan scène par scène (v7)</h1>
 <div class="sub">Étape 4 de la méthode · {n} scènes · cinq actes · film ≈ {total} min, soit ≈ 2 h 50 avec le titre et le générique</div>
-<div class="note"><b>Statut.</b> Ce plan suit toutes les décisions validées dans la roadmap v4. Le découpage, les répliques citées et les minutages sont une <span class="tag">PROPOSITION</span> à valider avant le séquencier et l'écriture des scènes. Les répliques sont des pistes de ton, pas du texte définitif.</div>
+<div class="note"><b>Statut.</b> Ce plan suit toutes les décisions validées dans la roadmap v10. Le découpage, les répliques citées et les minutages sont une <span class="tag">PROPOSITION</span> à valider avant le séquencier et l'écriture des scènes. Les répliques sont des pistes de ton, pas du texte définitif.</div>
 <h2>Vue d'ensemble</h2>
 <table><tr><th style="width:20%">Acte</th><th>Ce qui s'y passe</th><th style="width:9%">Scènes</th><th style="width:9%">Min.</th></tr>{ov}
 <tr><td colspan="2"><b>Film</b></td><td class="num"><b>{n}</b></td><td class="num"><b>{total}</b></td></tr>
 <tr><td colspan="3">Titre et générique</td><td class="num">≈ 9</td></tr>
 <tr><td colspan="3"><b>Total</b></td><td class="num"><b>≈ {total+9}</b></td></tr></table>
-<p><b>Pas de scène post-générique proposée</b> : la saga se referme sur « Tout vit » et « RECOMMENCEMENT ». C'est un choix à confirmer.</p>
+<p><b>Scène post-générique</b> : elle teste la saga suivante du MCU, celle des mutants. Elle compte dans le minutage du film.</p>
 <h2>Les fils tenus</h2><table><tr><th style="width:24%">Fil</th><th>Où il est tenu</th></tr>{ck}</table>
 {"".join(rows)}
 <h2>Étape suivante</h2>
-<p>Une fois ce plan validé (ou corrigé : scènes à déplacer, à couper, à ajouter), le séquencier détaille chaque scène en temps forts, puis l'écriture commence acte par acte, avec un minutage mesuré comme pour <i>Doomsday</i>.</p>
+<p>Le séquencier (v1) détaille chaque scène en temps forts. Une fois validé, l'écriture commence acte par acte, avec un minutage mesuré comme pour <i>Doomsday</i>.</p>
 <p style="color:#666;font-size:8.5pt;margin-top:14px">Texte de démonstration écrit à titre personnel, sans but commercial. Les personnages et l'univers Marvel appartiennent à leurs ayants droit.</p>
 </body></html>'''
 open('sw_plan.html','w').write(doc)
