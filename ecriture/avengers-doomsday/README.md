@@ -1,6 +1,6 @@
 # Avengers : Doomsday — ma version
 
-Un scénario de long métrage écrit en français. C'est une adaptation originale inspirée de *Secret Wars* (1984 et 2015), de *VisionQuest* et de *Spider-Man : Brand New Day*. Il dure environ 2 h 48 et fait 156 pages, en cinq actes, avec un prologue et une scène post-générique.
+Un scénario de long métrage écrit en français. C'est une adaptation originale inspirée de *Secret Wars* (1984 et 2015), de *VisionQuest* et de *Spider-Man : Brand New Day*. Il dure environ 2 h 50 et fait 163 pages, en cinq actes, avec un prologue et une scène post-générique.
 
 Texte de démonstration écrit à titre personnel, sans but commercial. Les personnages et l'univers Marvel appartiennent à leurs ayants droit.
 
@@ -9,9 +9,9 @@ Texte de démonstration écrit à titre personnel, sans but commercial. Les pers
 | Fichier | Contenu |
 |---|---|
 | `pdf/Avengers-Doomsday-dossier-presentation.pdf` | Le dossier de présentation en 2 pages : accroche, fiche, trois moments forts, résumé et intention d'auteur. C'est le document à montrer en premier. |
-| `pdf/Avengers-Doomsday-scenario-final-v12.pdf` | Le scénario complet, dans sa dernière version. |
-| `pdf/Avengers-Doomsday-dossier-final-v10.pdf` | Le dossier final de travail : les moments qui marquent, les coupes, le minutage, les personnages, les douze places, la continuité, les changements et les décisions. |
-| `pdf/Avengers-Secret-Wars-roadmap.pdf` | La roadmap de la suite, *Avengers : Secret Wars* : l'état des lieux à la fin de *Doomsday*, les fils à payer, une proposition de trame, le retour de Loki, les personnages, les décisions à prendre et les étapes de travail. Tout ce qui concerne la suite est une proposition. |
+| `pdf/Avengers-Doomsday-scenario-final-v13.pdf` | Le scénario complet, dans sa dernière version. |
+| `pdf/Avengers-Doomsday-dossier-final-v11.pdf` | Le dossier final de travail : les moments qui marquent, les coupes, le minutage, les personnages, les douze places, la continuité, les changements et les décisions. |
+| `pdf/Avengers-Secret-Wars-roadmap-v2.pdf` | La roadmap v2 de la suite, *Avengers : Secret Wars* : les décisions validées, la bible de Battleworld et la police des Gobelins, la confrontation Reed et Doom, T'Challa roi des morts, le plan de Reed et T'Challa avec le rôle de chaque personnage, une trame en cinq actes, les sacrifices et les points à valider. Ce qui n'a pas été décidé par l'auteur est marqué « proposition ». |
 | `pdf/archives/` | Toutes les versions précédentes, étape par étape (audit, bible, plan, rapports, anciennes versions du scénario). |
 
 ## Les sources
@@ -25,9 +25,9 @@ Texte de démonstration écrit à titre personnel, sans but commercial. Les pers
   - toute autre ligne : action.
 - `source/gen_full.py` : assemble les deux parties dans `full.html`, le scénario complet.
 - `source/presentation.html` : la source du dossier de présentation.
-- `source/roadmap.html` : la source de la roadmap de *Secret Wars*.
+- `source/roadmap2.html` : la source de la roadmap v2 de *Secret Wars* (la v1 est dans `pdf/archives/`).
 - `source/annexes/` : les sources HTML des documents de travail.
-- `outils/` : les scripts de modification (`e9.py` à `e23.py`), le calcul de la durée (`std.py`, `timing.py`) et la génération du dossier (`dossier.py`). Leurs chemins pointent vers l'ancien dossier de travail et sont à adapter avant de les relancer.
+- `outils/` : les scripts de modification (`e9.py` à `e26.py`), le calcul de la durée (`std.py`, `timing.py`) et la génération du dossier (`dossier.py`). Leurs chemins pointent vers l'ancien dossier de travail et sont à adapter avant de les relancer.
 - `historique/versions-precedentes.tar.gz` : toutes les anciennes versions des sources.
 
 ## Refaire le PDF du scénario

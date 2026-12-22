@@ -31,7 +31,6 @@ America baisse les yeux. Shang-Chi pose la main sur la table, près de la sienne
 @Shang-Chi: Non. Mais toi non plus.
 @America: (à Reed, sans le regarder) Puisqu'on parle de portails. Kamar-Taj a perdu un anneau de transport il y a deux mois. Quelqu'un s'en est servi depuis. Plusieurs fois. En Latvérie.
 @Reed: (un temps) En Latvérie.
-@America: Et le dernier sorcier qui est parti de Kamar-Taj sans prévenir, c'est Strange. Une femme est venue le chercher. Personne ne l'a revu.
 Reed ne répond pas. Il range l'information quelque part. On le voit faire.
 Scott lève la main. À moitié.
 @Scott: Petite question. Combien de places ?
@@ -264,6 +263,17 @@ Banner ne dit rien. Il sait qu'il n'y a rien à dire.
 Banner regarde les feuilles sous son bras. Un gant, dessiné, raturé, redessiné.
 @Banner: Je ne sais pas. Mais c'est le seul qui en fait.
 Owen repose le sablier sur le banc. Il retire ses mains. Le sable recommence à tomber.
+= EXT. AU-DELÀ DU DERNIER UNIVERS — HORS DE TOUT
+Une traînée de feu dans le noir. Johnny, seul, suit le battement d'un univers mort à l'autre. Derrière lui, des sphères grises, comme des lampions après la fête.
+Devant lui, en cercle autour d'un univers encore vivant, des géants sans visage, hauts de mille kilomètres. Les CÉLESTES. La main tendue au-dessus de la sphère, comme on protège une bougie du vent.
+@Johnny: (tout bas) Salut, les grands. Vous gardez quoi, là ?
+Il se cache derrière un rocher, sa flamme réduite à une braise.
+Les formes arrivent. Elles ne viennent de nulle part. Elles sont là.
+Un Céleste lève le bras. De sa paume sort une lumière qui a allumé des soleils. À mi-chemin, elle devient grise et tombe en poussière.
+Le gris remonte le bras du Céleste, puis le casque. Il se fend comme une statue. Un deuxième. Le cercle entier. La sphère pâlit, puis plus rien.
+Sur la poitrine de Johnny, le module bat, régulier. Comme quelqu'un qui coche une liste.
+@Johnny: Ok. (un temps) Ok, ok, ok.
+Il repart. Plus loin. Dans le sens où il ne faudrait pas aller.
 = SÉRIE DE PLANS — LES SEMAINES
 — Le hangar de la Watchtower. Les marques à la craie disparaissent sous une coque noire et argent. Shuri soude. Scott installe les régulateurs, un sous chaque siège, en vérifiant trois fois.
 — Le ciel de New York. La lune pâle a grossi. Elle prend un quart du ciel.

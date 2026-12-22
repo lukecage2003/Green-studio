@@ -515,26 +515,28 @@ Une forêt qui ressemble au Wakanda, collée à un désert qui ressemble à autr
 Au-dessus, un ciel qui n'a jamais existé.
 Au loin, immobiles, gigantesques, gris comme de la pierre, les formes des Beyonders. Elles ne bougent plus. On dirait des statues abandonnées au bord du monde.
 Au centre, sur une colline, Doom. Assis. Pas sur un trône : sur un rocher, la tête entre ses mains gantées, comme quelqu'un de très fatigué. À son poignet, le fichu brûlé de sa mère. Owen est allongé dans l'herbe, endormi. Dans son sommeil, sa main serre une main qui n'est pas là.
-Un bruit. Le premier bruit de ce monde.
-Dans le ciel, une étoile de lumière s'ouvre.
-Une coque noire et argent en tombe. Elle frappe le sol, rebondit, glisse sur cent mètres dans la poussière, et s'arrête au pied de la colline.
-Doom lève lentement la tête.
-La porte de la coque s'ouvre en grinçant. De la fumée. Puis une silhouette, qui sort en titubant, le bouclier au bras. Sam. Derrière lui, Reed. Puis Cyclope, qui porte dans ses bras un Charles Xavier de quarante ans. Puis Ben, qui porte dans ses deux mains de pierre la branche de Thor, comme on porte quelqu'un. Au bout de la branche, un bourgeon s'ouvre. Une feuille. Ben ne la voit pas.
-Doom se lève.
-Pour la première fois du film, il ne dit rien. Il n'avait pas prévu ça.
-Reed lève les yeux vers lui. Il ne dit rien non plus.
-Derrière Doom, Strange et Clea. Les trois sorcières. Banner, immense, assis dans l'herbe comme un enfant fatigué ; il regarde Reed sortir de la coque, puis détourne les yeux. Strange observe la coque fumante. Il n'a pas l'air surpris. Le coin de sa bouche bouge, à peine.
+À côté du rocher, un carré de béton qui n'a rien à faire là : un morceau de toit, avec une antenne tordue. Planté dedans, debout, le manche vers le ciel, Mjolnir. Là où Steve l'a laissé. Doom ne le regarde pas.
+Derrière lui, Strange et Clea. Les trois sorcières. Banner, immense, assis dans l'herbe comme un enfant fatigué.
+Très loin, à l'horizon, au-delà de trois coutures, une étoile de lumière s'ouvre dans le ciel. Une seconde.
+Strange lève deux doigts, sans que personne le voie. Un mandala orange, minuscule, passe devant l'étoile comme une main devant une lampe. La lumière disparaît.
+Doom n'a pas levé la tête.
 À l'écart, sur un rocher, une femme est assise de dos. Une robe rouge sombre. Autour de ses poignets, les mêmes runes qu'au château, qui brillent comme des chaînes. Elle n'a plus de poussière sur sa robe.
-Elle tourne lentement la tête vers le Radeau.
+Elle tourne lentement la tête vers l'horizon.
 WANDA MAXIMOFF. Ses yeux s'allument de rouge.
-Un deuxième bruit.
-Plus loin, une deuxième étoile s'ouvre dans le ciel. Un autre vaisseau en tombe. Noir et violet, en vibranium, la proue taillée comme la tête d'un félin. Lui ne s'écrase pas : il se pose.
+= EXT. UNE CITÉ DE TOMBEAUX — CONTINU
+Une forêt noire. Entre les arbres, des tombeaux de pierre sculptés de panthères, à perte de vue. Pas un oiseau. Une ville faite pour les morts.
+Une coque noire et argent tombe entre les arbres, casse des branches, glisse dans la mousse et s'arrête contre une statue de panthère.
+La porte s'ouvre en grinçant. De la fumée. Puis une silhouette, qui sort en titubant, le bouclier au bras. Sam. Derrière lui, Reed. Puis Cyclope, qui porte dans ses bras un Charles Xavier de quarante ans. Puis Ben, qui porte dans ses deux mains de pierre la branche de Thor, comme on porte quelqu'un. Au bout de la branche, un bourgeon s'ouvre. Une feuille. Ben ne la voit pas.
+Reed regarde autour de lui. Des tombeaux. Le silence.
+@Ben: Super. On a atterri dans un cimetière.
+Un deuxième bruit. Un autre vaisseau descend entre les arbres. Noir et violet, en vibranium, la proue taillée comme la tête d'un félin. Lui ne s'écrase pas : il se pose, comme s'il connaissait le chemin.
 Shuri sort du Radeau en boitant. Elle reconnaît la coque : le point bleu de sa carte, celui qui s'était éteint.
 La rampe s'abaisse. Un homme en armure noire descend et retire son masque. T'CHALLA. Plus âgé. Une cicatrice sur la joue. Vivant.
 @T'Challa: Chez moi, c'est toi qui es partie la première.
 @Shuri: (la voix cassée) Chez moi, c'était toi.
-Il pose son front contre le sien. Une seconde. Puis il relève la tête et regarde tout : les rescapés, les statues grises, Doom sur sa colline. Owen bouge dans son sommeil ; Doom tourne aussitôt la tête vers lui. T'Challa l'a vu.
+Il pose son front contre le sien. Une seconde. Puis il regarde les tombeaux. Les tombeaux ont l'air de le regarder aussi.
+@T'Challa: (à Reed) Ici, il ne regarde jamais. Il ne croit pas aux morts.
 Il ramasse une poignée de terre. Moitié terre rouge, moitié sable. Une ligne nette entre les deux, comme une couture.
-@T'Challa: (à Doom) Les coutures se voient.
+@T'Challa: Et les coutures se voient.
 >> NOIR.
 = FIN

@@ -35,6 +35,7 @@ moments=[
 ("Acte II","Thor donne son œil et son bras ; Odin apparaît.","« J'ai donné un œil pour savoir. Tu as donné le tien pour les autres. » / « Sauve ceux que tu peux. Et apprends le nom des autres. »","Ça se referme deux fois : Thor qui donne son nom à Bob (« Robert. Ils le connaîtront. ») et la scène des noms dans le Radeau."),
 ("Acte III","Le Conseil.","Steve : « Une option, c'est une excuse qui attend son jour. » / Reed : « Noé avait une promesse : la terre reviendrait. Nous, on construit le bateau sans. »","Le dilemme du film, en deux phrases qu'on peut citer."),
 ("Acte III","Cassie refuse la place de son père.","« Je veux que quelqu'un, là-bas, sache comment je m'appelle. »","Ça se referme dans le Radeau : Scott est le premier à dire un nom, et c'est le sien."),
+("Actes III-IV","Johnny voit les Beyonders effacer les Célestes, puis le Tribunal Vivant et Éternité.","Le Tribunal : « Je juge tout ce qui existe. Qui vous juge, vous ? » / Johnny : « Même toi. » / Doom : « Il n'y a plus rien au-dessus de nous. » Banner : « Au-dessus de qui ? »","Comme dans les comics : les dieux de Marvel meurent sans que leurs bourreaux s'arrêtent. Ça prépare la phrase de Johnny : « Les dieux, ça veut quelque chose. »"),
 ("Acte IV","La citerne au-dessus de la foule.","Pendant dix secondes, les deux équipes sauvent les mêmes gens. « On reprend ? » « On reprend. » Mais plus lentement.","La guerre entre héros s'arrête sans un discours."),
 ("Acte IV","L'arc-en-ciel de Thor entre les deux Terres.","Diablo : « Après le déluge, il y a eu un arc dans le ciel. Une promesse : plus jamais. Cette fois, c'est un homme qui la tient à bout de bras. »","Une image biblique sur un plan spectaculaire, sans jamais insister."),
 ("Acte IV","Magneto, seul entre les deux ciels, dit le Kaddish pour sa propre Terre avant de la détruire, puis Steve le retrouve sur un toit.","« Pour dire le Kaddish, il faut être dix. Ce jour-là, il ne restait personne pour le dire. » / « Celui qui fait la paix dans les hauteurs… qu'Il la fasse sur nous. » / « Pas une de plus. » / « Vous allez me dire que j'ai fait le bon choix. » « Non. Je vais juste rester là. »","Le moment le plus dur du film, suivi du plus simple. Magneto ne parle pas de politique : il revient à la grille d'Auschwitz et dit la prière des morts qu'on n'a jamais dite pour sa mère, pour des milliards de gens qui n'auront personne pour la dire. Il est lui-même « dans les hauteurs », et c'est lui qui va faire la paix."),
@@ -46,14 +47,14 @@ moments=[
 ("Radeau","Les deux places vides. Sam sort la liste ; chacun dit un nom.","Scott : « Cassie Lang. » / Ben : « J'ai jamais su leurs noms. Eux, ils savaient le mien. » / Charles : « Et des milliards d'autres. Je les ai tous entendus. On a le temps. Je vais commencer. »","Ça referme Odin, Cassie et Thor en même temps. Les survivants deviennent ceux qui se souviennent."),
 ("Acte V","Doom vient de prendre le pouvoir des Beyonders.","« Chez moi, celui qui choisit se met en dernier. Toi, tu t'es mis en premier. » « Tu es le seul ici que je n'ai jamais vu venir, Rogers. »","Steve gagne la discussion en perdant tout. Puis il lui tourne le dos."),
 ("Fin","La danse dans la cuisine.","« Danse avec moi, Steve Rogers. Comme le premier soir. » « Le premier soir, j'avais quatre ans de retard. » « Tu es toujours en retard. Mais tu arrives toujours. » Puis : 1943 — DÉBUT / 2028 — FIN.","La dernière image avant le générique : un homme qui danse mal, et une vie entière en deux dates."),
-("Post-générique","Le Radeau tombe sur Battleworld.","Doom, pour la première fois, ne dit rien. Wanda tourne la tête. T'Challa : « Les coutures se voient. »","Le film s'arrête sur trois menaces pour la suite, sans les expliquer."),
+("Post-générique","Le Radeau tombe sur Battleworld, loin de Doom, dans une cité de tombeaux.","Strange cache la lumière d'un geste ; Doom ne lève pas la tête. Mjolnir est planté à côté de son rocher. Wanda tourne la tête vers l'horizon. T'Challa : « Ici, il ne regarde jamais. Il ne croit pas aux morts. » / « Et les coutures se voient. »","Doom ne découvre jamais le Radeau. Le film s'arrête sur les menaces et les promesses de la suite, sans les expliquer."),
 ]
 momrows=''.join(f'<tr><td>{a}</td><td>{b}</td><td><i>{c}</i></td><td>{d}</td></tr>' for a,b,c,d in moments)
 cuts=[
 ("Série 1","7 coupes","Peggy et Sue font les valises ; le début de Brooklyn ; Ramonda à Talokan ; trois échanges de coups dans la bataille ; trois attaques sur le toit ; les réactions pendant la liste ; deux répliques au Conseil.","≈ 4:30"),
 ("Série 2","15 coupes","Le Manoir X resserré ; les questions trop explicatives à Loki ; la scène New York / Terre-828 (doublon avec l'acte III) ; Walker contre Sam au Conseil (redit dans la cuisine) ; Talokan et la petite fille ; Atlanta ; Johnny / Joaquin et Ghost dans la cuisine ; plusieurs répliques et coups en trop.","5:55"),
 ("Série 3","Répliques secondaires","Pour garder la durée après la scène d'Owen : Deadpool (« Tu sais ce qui est drôle ? »), « Si vous nous mentez… », Ben / Scott, Joaquin « Présent », James et le type rouge, Shang-Chi qui dévie, Sam / Joaquin radio, Red Guardian « excellent dans le vide », la vague de Namor.","≈ 2:00"),
-("Post-générique","Teasing resserré","La scène de T'Challa ramenée à l'essentiel : le vaisseau, le masque, deux répliques avec Shuri, son regard sur Owen, « Les coutures se voient ».","≈ 0:50"),
+("Post-générique","Teasing resserré","La scène de T'Challa ramenée à l'essentiel : le vaisseau, le masque, deux répliques avec Shuri, la cité des morts où Doom ne regarde jamais, « Les coutures se voient ».","≈ 0:50"),
 ]
 cutrows=''.join(f'<tr><td>{a}</td><td>{b}</td><td>{c}</td><td>{d}</td></tr>' for a,b,c,d in cuts)
 
@@ -75,7 +76,7 @@ chars=[
 ("Loki","Hors du temps","Tient l'arbre du temps. A caché les Rogers. Explique comment le fil se donne.","Vivant sur son trône. Sent mourir la branche de Thor."),
 ("Bob / Sentry","Terre-616","Reçoit la place de Sue, la rend pour suivre Thor.","Meurt dans le ciel, effacé."),
 ("Shuri","Terre-616","Construit la coque. Voit mourir deux Terres. Repère l'autre radeau.","Survit. Retrouve un T'Challa."),
-("T'Challa (variant)","L'univers du point bleu repéré par Shuri à l'acte III","Dans son monde, c'est Shuri qui est morte la première. Son vaisseau en vibranium a quitté sa Terre avant la fin et a dérivé jusqu'à Battleworld. Teasing : il remarque que Doom surveille Owen. Le stratège de la suite.","Vivant sur Battleworld."),
+("T'Challa (variant)","L'univers du point bleu repéré par Shuri à l'acte III","Dans son monde, c'est Shuri qui est morte la première. Son vaisseau en vibranium a quitté sa Terre avant la fin et a dérivé jusqu'à Battleworld. Il pose son vaisseau dans la cité des morts, là où Doom ne regarde jamais. Le stratège et le roi des morts de la suite.","Vivant sur Battleworld."),
 ("Namor","Terre-616","Donne le vibranium, propose d'effacer la mémoire de Steve.","Meurt."),
 ("America Chavez","Terre-616","Formée à Kamar-Taj. Ouvre la porte du Radeau.","Survit."),
 ("Shang-Chi","Terre-616","Démasque Strange sur le toit.","Meurt."),
@@ -109,7 +110,7 @@ cont=[
 ("Règle des semaines","L'autre Terre grandit dans le ciel pendant des semaines. Après le contact, il reste quelques heures (3 h 11 dans l'incursion vue du Wakanda)."),
 ("Règle du monde quantique","5 heures pour Scott, 5 ans dehors."),
 ("Le fil de Loki","Il rend invisible aux instruments et aux runes. Il ne se coupe pas : il se donne, une fois, à une seule chose. Il cache ce qui part, pas la porte. Après le don, tout le monde voit les Rogers."),
-("Ce qui empêche Doom de voir le Radeau","1. Toutes les lumières de la tour. 2. Forge et Shuri éteignent les runes des sorcières. 3. Thor et Bob attirent son regard vers le ciel. 4. Le fil de Steve efface la trace du Radeau. 5. Strange voit la porte et ment. Doom ne découvre le Radeau qu'après le générique."),
+("Ce qui empêche Doom de voir le Radeau","1. Toutes les lumières de la tour. 2. Forge et Shuri éteignent les runes des sorcières. 3. Thor et Bob attirent son regard vers le ciel. 4. Le fil de Steve efface la trace du Radeau. 5. Strange voit la porte et ment. 6. Sur Battleworld, le Radeau tombe loin de Doom, Strange cache la lumière et il se pose dans la cité des morts. Doom ne découvre jamais le Radeau."),
 ("Thor","Monte la garde près de Loki entre ses apparitions (d'où sa chaise vide au Conseil). Garde un œil (il sacrifie l'œil de Rocket), perd le bras droit. Pas aveugle. Grâce à la Force d'Odin, le manche de Stormbreaker, taillé dans le bras de Groot, prend racine dans son épaule et devient un bras de bois qui tient la hache pour toujours. Il confie Mjolnir à Steve dans la cuisine (acte III). Mjolnir prouve qu'on est digne, pas qui on est. Il ne remplace jamais Loki."),
 ("Banner","Bras guéri depuis She-Hulk. Après Spider-Man: Brand New Day, bracelet inhibiteur, bunker vide, lunettes sur la table. Humain au château, géant en armure sur le toit."),
 ("Wanda","Endormie et enchaînée au château dès l'acte II. Sa magie alimente les sorcières (« quelqu'un qui dort »). Se réveille après le générique."),
@@ -120,8 +121,8 @@ cont=[
 ("La branche de Thor","Cassée de son bras mort et laissée sur son siège : « Il faudra un arbre, là-bas, pour que mon frère puisse venir un jour. » Ben la porte à l'arrivée ; un bourgeon s'ouvre, sans qu'il le voie. Accroche pour le retour de Loki dans Secret Wars."),
 ("Charles rajeuni","Les régulateurs de Pym sont installés sous chaque siège (montage des semaines). Hors de son siège, Charles est exposé à la fuite quantique, comme Scott dans Endgame : il en ressort avec quarante ans de moins. Cassie évoque la camionnette à l'acte III (« le rat qui a appuyé sur le bouton »)."),
 ("Chronologie des actes IV et V","Johnny part environ un mois avant son retour. La Terre des X-Men est détruite par Magneto ; trois jours plus tard, Johnny revient et les Beyonders arrivent. Après le contact à New York, il reste trois heures."),
-("Doom, Steve et Owen","Doom tutoie Steve et vouvoie Owen. Il sait que Reed lui ment sur les trois passagers cachés, mais ne trouve jamais le Radeau."),
-("Fin","Doom gagne. Personne ne survit sur Terre. Dernière image avant le générique : la danse dans la cuisine. Carton « 1943 — DÉBUT / 2028 — FIN ». Après le générique : Battleworld, le Radeau, Wanda, puis le vaisseau de T'Challa."),
+("Doom, Steve et Owen","Doom tutoie Steve et vouvoie Owen. Il sait que Reed lui ment sur les trois passagers cachés, mais ne trouve jamais le Radeau, même sur Battleworld."),
+("Fin","Doom gagne. Personne ne survit sur Terre. Dernière image avant le générique : la danse dans la cuisine. Carton « 1943 — DÉBUT / 2028 — FIN ». Après le générique : Battleworld, Doom qui ne voit rien, Wanda, puis le Radeau et le vaisseau de T'Challa dans la cité des morts."),
 ]
 controws=''.join(f'<tr><td><b>{a}</b></td><td>{b}</td></tr>' for a,b in cont)
 
@@ -152,6 +153,9 @@ changes=[
 "Dernière relecture : l'autre Terre est déjà visible, comme une deuxième lune, quand Reed vient chez Steve (James en parle dans le jardin) ; Wong compte les anneaux puis repart chercher Strange ; on explique comment Le Fauve et Forge arrivent à la Watchtower ; Magneto a enfin un moment face à Doom sur le toit ; Bucky suit Steve jusqu'à la cuisine au lieu d'y être déjà.",
 "Magneto, avant de détruire sa Terre : la grille d'Auschwitz et le Kaddish, dit seul (« il faut être dix »), jusqu'à « Celui qui fait la paix dans les hauteurs ».",
 "Thor : aux racines, le manche de Stormbreaker (le bras que Groot a donné) prend racine dans son épaule et devient son bras. Il confie Mjolnir à Steve. Sur le toit, Steve cloue Doom à genoux avec Mjolnir. Le bras de Thor meurt après la grande frappe, puis refleurit quand le marteau noir le refuse. Une feuille tombe du ciel après sa mort. Il laisse une branche sur son siège.",
+"Les Beyonders effacent les entités, comme dans les comics : deux scènes courtes pendant le voyage de Johnny (les Célestes ; le Tribunal Vivant et Éternité) et un plan de Doom qui regarde mourir Éternité. Le récit de Johnny est raccourci en conséquence.",
+"Scène post-générique réécrite : le Radeau tombe loin de Doom, dans une cité de tombeaux wakandaise ; Strange cache la lumière ; Doom ne découvre jamais le Radeau. Mjolnir est planté à côté de son rocher.",
+"Pour compenser : les explications de Reed sur la signature de Steve et la redite d'America sur Strange sont raccourcies.",
 "Dernière relecture : Thor ne se contredit plus sur Mjolnir (il revient encore quand on l'appelle, mais il hésite) ; Steve ramasse Mjolnir après avoir sauvé Bucky ; la hache est désignée comme son bras ; un bourgeon s'ouvre sur la branche de Thor, sur Battleworld.",
 "Quatrième acte coupé en deux pour être plus digeste : l'acte IV va de l'incursion de la Terre des X-Men jusqu'à Magneto et Steve sur le toit ; l'acte V commence au retour de Johnny, trois jours plus tard, et va jusqu'à la danse.",
 "Acte V resserré : le toit suit maintenant le compte à rebours de Shuri (vingt minutes, dix, deux), les attaques suivent les ordres de Sam, et la tour soulevée par Owen est coupée. Les redites sur le Radeau et la salle des opérations sont supprimées.",
@@ -165,7 +169,7 @@ changes=[
 chrows=''.join(f'<li>{c}</li>' for c in changes)
 
 qs=[
-("Durée","Environ 2 h 48, titre et générique compris. Validé."),
+("Durée","Environ 2 h 50, titre et générique compris (2 h 48 avant l'ajout des scènes des entités)."),
 ("1943","Gardé sur le carton de fin."),
 ("T'Challa","Univers choisi : celui du point bleu. Scène courte, en teasing."),
 ("Wanda","Son retour après Multiverse of Madness passe par VisionQuest. Le film ne l'explique pas à l'écran : c'est voulu."),
@@ -181,7 +185,7 @@ tr{page-break-inside:avoid}tr.act td{background:#222;color:#fff;font-weight:bold
 li{margin-bottom:4px}.pb{page-break-before:always}"""
 html_=f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>{css}</style></head><body>
 <h1>Avengers : Doomsday — ma version</h1><div class="sub">Étape 9 : livrables — dossier final</div>
-<div class="note"><b>Version finale.</b> Le scénario final est joint à part. Durée mesurée : environ 2 h 48, titre et générique compris. Ce dossier commence par les moments qui doivent rester en tête après le film : ce qu'on voit, la réplique, et pourquoi ça marque. Le plus souvent, c'est parce que le moment a été préparé plus tôt.</div>
+<div class="note"><b>Version finale.</b> Le scénario final est joint à part. Durée mesurée : environ 2 h 50, titre et générique compris. Ce dossier commence par les moments qui doivent rester en tête après le film : ce qu'on voit, la réplique, et pourquoi ça marque. Le plus souvent, c'est parce que le moment a été préparé plus tôt.</div>
 <h2>1. Les moments qui marquent</h2>
 <table><tr><th>Où</th><th>Le moment</th><th>La réplique ou l'image</th><th>Pourquoi ça marque</th></tr>{momrows}</table>
 <h2 class="pb">2. Coupes appliquées</h2>

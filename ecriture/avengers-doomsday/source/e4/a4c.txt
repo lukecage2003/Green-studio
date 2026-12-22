@@ -20,9 +20,9 @@ Il s'accroche au bras de Reed.
 @Johnny: Et au bout, il y avait un univers. Il ne se cognait contre personne. Il devenait blanc. Tout seul.
 @Johnny: Et j'ai vu… ce qui le faisait.
 @Reed: Qu'est-ce que tu as vu ?
-Johnny cherche ses mots. Il n'en trouve pas.
-@Johnny: Des formes. Plus grandes que des étoiles. Pas de visage. Elles ne bougeaient pas vraiment. C'était le monde qui partait, autour d'elles. La couleur d'abord. Puis le bruit. Puis le reste.
-@Ben: Des quoi ? Des dieux ?
+Johnny ferme les yeux.
+@Johnny: Les Célestes. Le Tribunal. Éternité. Ils les ont effacés comme le reste. Ils ne se sont même pas arrêtés.
+@Ben: Alors c'est quoi ? Des dieux plus gros ?
 @Johnny: Non. Les dieux, ça veut quelque chose.
 @Johnny: J'ai lu leur signal. Le battement, dans les incursions. Ce n'était pas un message, Reed. C'était un inventaire. Ils comptent. Ils cochent.
 @Johnny: Ils ne nous détestent pas. Ils rangent.
