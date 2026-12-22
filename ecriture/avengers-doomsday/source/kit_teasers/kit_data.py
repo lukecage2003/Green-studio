@@ -2,10 +2,10 @@
 # Données du kit de production des teasers animés.
 
 STYLE = {
- 'DD': "stylized 3D animated film look with hand-painted textures, bold ink contour lines, halftone dot shading in the shadows, like a graphic novel page brought to life, palette of steel greys, sickly emerald green and harsh white light, cinematic lighting, dramatic composition, subtle film grain, 16:9",
- 'SW': "stylized 3D animated film look with hand-painted textures, bold ink contour lines, halftone dot shading in the shadows, like a graphic novel page brought to life, palette of burnt orange, molten gold and deep night violet, cinematic lighting, dramatic composition, subtle film grain, 16:9",
+ 'DD': "cinematic live-action film still, shot on anamorphic lenses, widescreen 2.39:1 composition, realistic lighting and textures, shallow depth of field, cold desaturated steel and teal palette with sickly green accents, deep blacks, subtle film grain, original faces that do not resemble any real actor",
+ 'SW': "cinematic live-action film still, shot on anamorphic lenses, widescreen 2.39:1 composition, realistic lighting and textures, shallow depth of field, warm burnt orange and molten gold palette with deep violet nights, deep blacks, subtle film grain, original faces that do not resemble any real actor",
 }
-NEG = "text, letters, captions, speech balloons, logos, watermark, signature, real actor likeness, photorealistic skin, extra fingers, deformed hands, blurry face"
+NEG = "text, letters, captions, logos, watermark, signature, celebrity or real actor likeness, cartoon, illustration, comic book panels, extra fingers, deformed hands, blurry face"
 
 # (jeton, nom, rôle, description FR, description EN courte à coller à la place du jeton)
 CHARS = [
@@ -65,10 +65,12 @@ DD = {
  'len': "1 min 40 environ",
  'logline': "Le teaser ne raconte pas l'histoire. Il pose une règle (tout meurt), montre ceux qui vont se battre contre elle, puis laisse entrer Doom par le silence.",
  'movements': [
-  ("MOUVEMENT 1 — L'ANNONCE", "0:00 – 0:26", "Reed parle seul. Musique presque absente : un tic d'horloge, un souffle grave.", [
-   ('D01','0:00',4,'Noir total','Noir. On n\'entend que le silence, puis un tic d\'horloge.', None, None,
-    "Reed (hors champ, calme, fatigué) : « Tout meurt. »", ''),
-   ('D02','0:04',5,'Très gros plan','Le visage de Reed sort de la page de comics (voir page A). Il n\'a pas dormi depuis des jours.',
+  ("MOUVEMENT 1 — L'ANNONCE", "0:00 – 0:26", "Comme l'ouverture d'Infinity War : l'espace, le silence, une voix off. Chaque réplique est séparée par un court noir.", [
+   ('D01','0:00',6,'Très grand plan large, espace','La Terre vue de l\'orbite, dans le silence. Derrière son bord, une deuxième Terre se lève lentement, comme une lune beaucoup trop grosse.',
+    "Earth seen from low orbit in total silence, the sun flaring on its edge, and behind its curve a second Earth slowly rising like an enormous moon, black space, stars",
+    "very slow drift forward, the second Earth rises a little more above the horizon, the sun flare grows",
+    "Reed (hors champ, calme, fatigué) : « Tout meurt. » Puis un court noir.", ''),
+   ('D02','0:04',5,'Très gros plan','Le visage de Reed sort du noir. Il n\'a pas dormi depuis des jours.',
     "[REED] extreme close-up of his face in near darkness, lit from below by a single desk lamp, sleepless red-rimmed eyes staring straight ahead, chalk equations blurred on a blackboard behind him",
     "very slow push-in toward his eyes, he blinks once, dust floating in the lamp light, otherwise perfectly still",
     "Reed : « Vous. Moi. Cette planète. Tout ce qui a commencé finira. »", ''),
@@ -84,10 +86,10 @@ DD = {
     "low-angle wide shot of a New York avenue at dusk, a second gigantic Earth fills the sky above the skyscrapers, oceans and clouds visible on it, crowds frozen in the street looking up",
     "slow tilt up from the crowd to the second Earth, a light wind lifts dust and paper, window lights flicker",
     "Reed (hors champ) : « C'est presque pire. »", ''),
-   ('C1','0:24',2,'Carton','Case de légende comics sur fond noir.', None, None,
+   ('C1','0:24',2,'Carton','Texte blanc, sobre, qui apparaît lentement sur le noir.', None, None,
     "Reed (hors champ) : « Chacun a sa Terre. Chacun a ses héros. »", "CHACUN A SES HÉROS."),
   ]),
-  ("MOUVEMENT 2 — LES HÉROS", "0:26 – 0:50", "La page B s'ouvre case par case. Une pulsation de cordes démarre et accélère.", [
+  ("MOUVEMENT 2 — LES HÉROS", "0:26 – 0:50", "Des scènes calmes, presque intimes. Piano et cordes très bas, un noir entre chaque plan.", [
    ('D06','0:26',4,'Plan moyen','Une cuisine des années 50, la nuit. Steve, deux tasses de café sur la table. On frappe à la porte.',
     "[STEVE] sitting at a formica table in a small 1950s kitchen at night, two coffee cups in front of him, one untouched, warm yellow lamp, rain on the window, a shadow passing behind the frosted glass of the front door",
     "he slowly turns his head toward the door, steam rising from the cups, the shadow stops behind the glass",
@@ -113,10 +115,10 @@ DD = {
     "the twelve seats light up one by one with a soft violet glow, the camera slowly pushes through the hatch",
     "Pas de réplique. Un « bip » à chaque siège.", "UN RADEAU. DOUZE PLACES."),
   ]),
-  ("MOUVEMENT 3 — DOOM", "0:50 – 1:07", "Coupure nette de la musique. On n'entend plus que la pluie. Puis des cuivres graves remontent.", [
-   ('D12','0:50',5,'De dos, pleine page','Page C (splash) qui s\'anime : Doom de dos sous la pluie, au bord d\'un toit. La ville s\'éteint quartier par quartier.',
-    "[DOOM] seen from behind standing at the edge of a skyscraper rooftop in heavy rain at night, his green hooded cloak soaked, the city below going dark",
-    "city lights go out block by block toward the horizon, rain lashes, he does not move at all",
+  ("MOUVEMENT 3 — DOOM SORT DE L'OMBRE", "0:50 – 1:07", "Coupure nette de la musique. On n'entend plus que la pluie. Le méchant apparaît comme dans les teasers d'Infinity War : il sort lentement du noir. Puis des cuivres graves remontent.", [
+   ('D12','0:50',6,'Révélation, plan rapproché','Noir presque complet. Une silhouette se lève lentement. Un éclair accroche d\'abord le métal du masque, puis la capuche verte. On ne le voit jamais en entier.',
+    "[DOOM] in near total darkness inside a ruined hall, only the edge of his riveted iron mask and green hood caught by a cold rim light, rain falling through a broken roof",
+    "he slowly rises from a stone seat into the light, the mask emerges from the darkness, one lightning flash",
     "Doom (voix grave, lente, jamais forte) : « Tout se paie. Moi, je lis la facture avant de signer. »", ''),
    ('D13','0:55',4,'Flash-back, plan moyen','Vingt ans plus tôt. Deux étudiants devant un tableau. L\'un des deux a le visage dans l\'ombre.',
     "a university classroom twenty years earlier in warm sepia light, two young students at a chalkboard covered in equations, one tall and lanky with dark hair, the other in the back row with his face hidden in shadow by the window",
@@ -131,7 +133,7 @@ DD = {
     "the red light pulses, he takes one step forward toward the camera",
     "Steve : « Si un jour vous appuyez sur ce bouton… je serai en face de vous. »", ''),
   ]),
-  ("MOUVEMENT 4 — LA CHUTE", "1:07 – 1:24", "Musique pleine. Un coup sourd sur chaque coupe. Plans de plus en plus courts.", [
+  ("MOUVEMENT 4 — LA CHARGE", "1:07 – 1:24", "Le thème héroïque éclate enfin. Un coup sourd sur chaque coupe, plans de plus en plus courts, jusqu'au grand plan où tout le monde charge.", [
    ('D16','1:07',3,'Gros plan','Johnny, le corps qui s\'allume, une tablette pleine de chiffres.',
     "[JOHNNY] in a hangar, his shoulders flickering with flames, eyes wide, sweat on his face, holding a tablet full of numbers",
     "flames flare up around his shoulders as he looks up",
@@ -148,47 +150,30 @@ DD = {
     "close-up of fingers made of living wood and bark closing on the handle of a great axe, golden runes glowing in the wood grain",
     "the wooden fingers flex and grip, bark creaks, small sparks of lightning",
     "Pas de voix. Craquement de bois + tonnerre.", ''),
-   ('D20','1:17',3,'Très gros plan','La foudre frappe le masque de Doom. Il se fend. Une lumière chaude passe par la fissure. On coupe AVANT de voir ce qu\'il y a dessous.',
+   ('D20','1:17',4,'Grand plan large, ralenti','Le plan où tout le monde charge. Sous l\'orage, Sam en tête, les héros courent ensemble vers la caméra, sur un toit inondé.',
+    "[SAM] leading a group of heroes running together toward the camera across a flooded rooftop under a violent night storm: a huge warrior with a tattered red cloak, a soldier with a metal arm, a big bearded man in a red uniform, all in motion, lightning splitting the sky behind them",
+    "the heroes charge toward the camera in slow motion, rain splashing under their feet, lightning flashes behind them",
+    "Sam : « Tous les autres, avec moi. On monte. » — le thème est à son sommet.", ''),
+   ('D21','1:17',3,'Très gros plan','La foudre frappe le masque de Doom. Il se fend. Une lumière chaude passe par la fissure. On coupe AVANT de voir ce qu\'il y a dessous.',
     "[DOOM] close-up of his riveted iron mask on a rain-soaked rooftop, struck by lightning, a thin crack running down the middle, warm golden light shining from inside the crack, nothing behind it visible",
     "lightning flash, the crack spreads with sparks, the shot ends on the flash before anything inside can be seen",
-    "Tonnerre, puis coupe sèche au noir. Onomatopée : KRAK.", ''),
-   ('D21','1:20',4,'Plan large','Le petit vaisseau monte seul dans un ciel qui devient entièrement blanc.',
+    "Tonnerre, puis coupe sèche au noir.", ''),
+   ('D22','1:20',4,'Plan large','Le petit vaisseau monte seul dans un ciel qui devient entièrement blanc.',
     "a small dark round vessel rising alone into a sky that turns completely white, the city below dissolving into light",
     "the white swallows everything from the edges inward, the vessel becomes a tiny dot",
     "Reed (hors champ, presque chuchoté) : « C'est tout ce qui restera. »", ''),
-   ('T1','1:24',6,'Titre','Logo AVENGERS DOOMSDAY (vert métal), fait au montage.', None, None,
+   ('T1','1:24',6,'Titre','Le logo AVENGERS DOOMSDAY sort lentement du noir, une lumière glisse sur le métal vert. Fait au montage.', None, None,
     "Grand impact sonore, puis silence.", "AVENGERS DOOMSDAY"),
   ]),
   ("LA SCÈNE BONUS (après le titre)", "1:30 – 1:40", "Silence total. Une seule réplique.", [
-   ('D22','1:30',6,'Champ large, face à face','Reed et Doom face à face dans une pièce sombre. Un long silence.',
+   ('D23','1:30',6,'Champ large, face à face','Reed et Doom face à face dans une pièce sombre. Un long silence.',
     "[REED] and [DOOM] face to face in a dark room lit by a single cold window, Reed tired and pleading, the masked man perfectly still",
     "after a long stillness the masked man tilts his head very slightly",
     "Doom : « Tu as toujours très mal menti, Reed. »", "PROCHAINEMENT"),
   ]),
  ],
- 'pages': [
-  ('Page A — « La règle »', 'à 0:03, avant D02',
-   "Six cases. La caméra plonge dans la case 3, qui devient le plan D02.",
-   "a comic book page with six panels separated by clean white gutters: panel 1 two planets almost touching in a black sky, panel 2 a crowd in a street looking up, panel 3 a tired man's eyes lit by a desk lamp, panel 4 a young woman in a dark lab lit by a blue hologram, panel 5 a long council table in darkness, panel 6 an entirely white panel"),
-  ('Page B — « Les héros »', 'à 0:26, sur le carton C1',
-   "Cinq cases verticales étroites, une par héros. Chaque case s'anime l'une après l'autre (D06 à D10).",
-   "a comic book page with five tall narrow vertical panels side by side separated by white gutters: a man alone at a kitchen table at night, a man in a flight suit catching a round shield at sunset, a huge warrior with a red cloak under lightning, a weary man in a torn red and blue suit in a burning street, a man in a wheelchair under a night sky with floating metal"),
-  ('Page C — « Splash »', 'à 0:50, pour D12',
-   "Une seule grande image pleine page, comme les pages d'ouverture des comics. Elle devient le plan D12.",
-   "a full-page comic book splash panel: a tall masked figure in a soaked green hooded cloak seen from behind at the edge of a skyscraper rooftop in heavy rain, the whole city below going dark, huge sense of scale"),
- ],
- 'music': [
-  ('0:00 – 0:24', "Quasi rien : un tic d'horloge, un souffle grave, une note tenue."),
-  ('0:24 – 0:50', "Une pulsation de cordes démarre et accélère. Un battement de cœur sous chaque plan."),
-  ('0:50 – 0:55', "Coupure totale. Seulement la pluie."),
-  ('0:55 – 1:07', "Des cuivres très graves remontent lentement. Tension."),
-  ('1:07 – 1:20', "Tout l'orchestre. Un coup sourd sur chaque coupe."),
-  ('1:20 – 1:24', "Le blanc : la musique s'aspire elle-même, silence."),
-  ('1:24 – 1:30', "Un seul énorme impact sur le titre."),
-  ('1:30 – 1:40', "Silence. La réplique de Doom. Noir."),
- ],
- 'suno': "dark orchestral movie trailer music, 100 seconds, starts almost silent with a ticking clock and a low drone, string ostinato that accelerates, heartbeat percussion, sudden total silence at 50 seconds, slow rising deep brass, huge orchestral hits from 67 seconds, everything sucked into silence at 80 seconds, one final massive impact at 84 seconds, no vocals",
- 'short': ['D01','D02','D05','D06','D07','D08','D12','D14','D16','D18','D20','D21','T1','D22'],
+ 'suno': "dark orchestral superhero event film teaser music, 110 seconds, sparse piano notes over a low drone during a voiceover, starts almost silent with a ticking clock and a low drone, string ostinato that accelerates, heartbeat percussion, sudden total silence at 50 seconds, slow rising deep brass, a heroic brass theme bursting out with huge hits around 70 seconds, everything sucked into silence at 80 seconds, one final massive impact at 84 seconds, no vocals",
+ 'short': ['D01','D02','D05','D06','D07','D08','D12','D14','D16','D18','D20','D21','D22','T1','D23'],
 }
 
 SW = {
@@ -199,7 +184,7 @@ SW = {
   ("MOUVEMENT 1 — LE MONDE DE DOOM", "0:00 – 0:24", "Le vent, une cloche, une petite boîte à musique déréglée.", [
    ('S01','0:00',3,'Noir','Noir. Le vent. Rien d\'autre.', None, None,
     "Doom (hors champ) : « Debout. »", ''),
-   ('S02','0:03',6,'Très grand plan large','La page D (splash) s\'anime : un monde fait de morceaux recousus. Un palais pousse de la roche en quelques secondes.',
+   ('S02','0:03',6,'Très grand plan large','Lent plan aérien : un monde fait de morceaux recousus. Un palais pousse de la roche en quelques secondes.',
     "an impossible patchwork world under a grey sunless dawn, a forest, a desert and a city street at the edge of an ocean stitched together with seams of light, a stone palace growing out of a hill, a tiny masked figure in a green cloak with raised hands",
     "columns, stairs and vaults grow out of the rock in seconds, the camera slowly cranes up",
     "Bruit de pierre qui pousse. Pas de voix.", ''),
@@ -207,7 +192,7 @@ SW = {
     "a mountain village square at dawn, a moss-covered verdigris bronze statue of a masked ruler in a hooded cloak, an old woman laying fresh flowers on top of withered ones, a bell tower behind",
     "the bell swings, the old woman steps back and bows her head",
     "Un enfant (hors champ, récite) : « … et Doom a fait le monde, et le monde a dit merci. »", ''),
-   ('S04','0:14',5,'Travelling avant','Doom sur un trône de pierre. Derrière lui, un vieux marteau planté dans un bloc de béton fissuré.',
+   ('S04','0:14',5,'Travelling avant','Le méchant sort de l\'ombre : Doom sur un trône de pierre, la lumière des torches monte sur lui. Derrière lui, un vieux marteau planté dans un bloc de béton fissuré.',
     "[DOOM] seated on a massive stone throne in a vast palace hall, burnt orange torchlight, a burned scrap of cloth knotted around his wrist, an old war hammer planted in a block of cracked concrete in the middle of the hall",
     "slow push-in on the mask, the torches flicker, he does not move",
     "Doom : « Ici, rien ne meurt. »", ''),
@@ -216,8 +201,8 @@ SW = {
     "all hundred heads turn toward the camera at exactly the same moment",
     "Le même rire, cent fois. Doom (hors champ) : « Un monde qui ne pose pas de questions. »", ''),
   ]),
-  ("MOUVEMENT 2 — LES SURVIVANTS", "0:24 – 0:58", "Percussions sourdes, un chœur très bas qui ne chante pas encore.", [
-   ('S06','0:24',5,'Plan large, brume','La page E s\'ouvre. Le Radeau couché entre des tombeaux sculptés de panthères. Les survivants dorment dans l\'herbe.',
+  ("MOUVEMENT 2 — LES SURVIVANTS", "0:24 – 0:58", "Des scènes calmes séparées par des noirs. Percussions sourdes, un chœur très bas qui ne chante pas encore.", [
+   ('S06','0:24',5,'Plan large, brume','Le Radeau couché entre des tombeaux sculptés de panthères. Les survivants dorment dans l\'herbe.',
     "a small dark round vessel lying between ancient stone tombs carved with panthers, half covered in leaves and dust, a very thin golden thread running across its hull, exhausted survivors sleeping in the wet grass, grey dawn mist",
     "the mist drifts, the golden thread shimmers and the vessel almost fades from view",
     "Pas de voix.", "QUELQUE PART, AU BORD DU MONDE…"),
@@ -246,7 +231,7 @@ SW = {
     "the glowing futures spin around him and go dark one by one until only one remains",
     "Strange : « Il y en a un. Un seul où vous vous en sortez. » (un temps) « Il passe par lui. »", ''),
   ]),
-  ("MOUVEMENT 3 — LA GUERRE", "0:58 – 1:14", "Tambours de guerre, le chœur explose. Plans très courts.", [
+  ("MOUVEMENT 3 — LA GUERRE", "0:58 – 1:14", "Le thème éclate : tambours de guerre, chœur. Plans très courts jusqu'à la charge de l'armée des morts.", [
    ('S13','0:58',3,'Contre-plongée','Doom lève les deux gantelets. La salle se fissure.',
     "[DOOM] raising both iron gauntlets, white-gold light pouring from them, the stones of the hall cracking, orange embers in the air",
     "the light surges, cracks race across the floor toward the camera",
@@ -263,7 +248,7 @@ SW = {
     "[BOB] close-up, half of his face glowing gold, the other half swallowed by living shadow",
     "the shadow breathes across his face",
     "Bob : « Il faut juste qu'il me regarde longtemps. »", ''),
-   ('S17','1:07',5,'Plan large héroïque','Page F (splash) qui s\'anime : sur une colline à l\'aube, une armée de fantômes. T\'Challa, de dos, lève la lance. Tous lèvent la leur.',
+   ('S17','1:07',5,'Plan large héroïque','Le plan où tout le monde charge : sur une colline à l\'aube, une armée de fantômes. T\'Challa, de dos, lève la lance. Tous lèvent la leur.',
     "on a green hillside at dawn thousands of translucent ghostly warriors with spears and shields glowing silver stand in rows, in the foreground [TCHALLA] seen from behind raising an ancient spear to the sky, golden sun rising",
     "he raises the spear and all the ghostly warriors raise theirs at the same moment",
     "T'Challa (de toute sa voix) : « Yibambe ! » — L'armée : « Yibambe ! »", ''),
@@ -271,7 +256,7 @@ SW = {
     "[DOOM] extreme close-up of the iron mask lit by orange fire, embers crossing the frame",
     "the eye slits catch the light, embers drift, then a hard cut",
     "Coupe sèche au noir.", ''),
-   ('T2','1:14',6,'Titre','Logo AVENGERS SECRET WARS (orange feu), fait au montage.', None, None,
+   ('T2','1:14',6,'Titre','Le logo AVENGERS SECRET WARS sort lentement du noir, une lumière glisse sur le métal orange. Fait au montage.', None, None,
     "Grand impact, puis silence.", "AVENGERS SECRET WARS"),
   ]),
   ("LA SCÈNE BONUS (après le titre)", "1:20 – 1:26", "Un peu d'humour pour finir, comme le font les bandes-annonces.", [
@@ -281,26 +266,7 @@ SW = {
     "Johnny : « Il est toujours aussi joyeux, chez vous ? »", "PROCHAINEMENT"),
   ]),
  ],
- 'pages': [
-  ('Page D — « Le monde recousu »', 'à 0:03, pour S02',
-   "Grande page splash, presque une double page. Elle devient le plan S02.",
-   "a full-page comic book splash panel: an impossible patchwork world under a grey sunless sky, a forest, a desert and a city street by an ocean stitched together with seams of light, a stone palace on a hill, a tiny masked ruler with raised hands, epic scale"),
-  ('Page E — « Les survivants »', 'à 0:24, sur S06',
-   "Cinq cases : la caméra glisse de case en case, puis la grande case du haut devient le plan S06.",
-   "a comic book page with one wide panel on top and four smaller panels below separated by white gutters: a small dark vessel hidden between stone tombs in the mist, a man's tired hands, a hooded man in black armor with cold breath, a man made of orange rock under a small tree, a young man lying on a tomb with his arms spread"),
-  ('Page F — « L\'armée des morts »', 'à 1:07, pour S17',
-   "Splash pleine page. Elle devient le plan S17.",
-   "a full-page comic book splash panel: thousands of translucent silver ghostly warriors with spears on a green hillside at dawn, a lone figure in black armor seen from behind raising an ancient spear to the rising sun"),
- ],
- 'music': [
-  ('0:00 – 0:24', "Le vent, une cloche, une boîte à musique un peu fausse. Trop calme."),
-  ('0:24 – 0:58', "Percussions sourdes. Un chœur très grave, bouche fermée."),
-  ('0:58 – 1:07', "Tambours de guerre qui accélèrent."),
-  ('1:07 – 1:12', "Le cri « Yibambe ! » sur un énorme coup de tambour, le chœur s'ouvre."),
-  ('1:12 – 1:20', "Coupe au noir, puis impact sur le titre."),
-  ('1:20 – 1:26', "Silence, le feu qui crépite, la réplique de Johnny."),
- ],
- 'suno': "epic orchestral movie trailer music, 85 seconds, opens with wind, a distant bell and a slightly detuned music box, low male choir humming, muffled percussion that builds, powerful war drums from 58 seconds, a huge drum hit and full choir at 67 seconds, hard stop at 72 seconds, final impact at 74 seconds, no lyrics",
+ 'suno': "epic orchestral superhero event film teaser music, 90 seconds, opens with wind, a distant bell and a slightly detuned music box, low male choir humming, muffled percussion that builds, powerful war drums from 58 seconds, a huge drum hit and full choir at 67 seconds, hard stop at 72 seconds, final impact at 74 seconds, no lyrics",
  'short': ['S01','S02','S04','S05','S07','S09','S10','S12','S13','S17','S18','T2','S19'],
 }
 
