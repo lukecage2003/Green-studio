@@ -31,7 +31,6 @@ America baisse les yeux. Shang-Chi pose la main sur la table, près de la sienne
 @Shang-Chi: Non. Mais toi non plus.
 @America: (à Reed, sans le regarder) Puisqu'on parle de portails. Kamar-Taj a perdu un anneau de transport il y a deux mois. Quelqu'un s'en est servi depuis. Plusieurs fois. En Latvérie.
 @Reed: (un temps) En Latvérie.
-Reed ne répond pas. Il range l'information quelque part. On le voit faire.
 Scott lève la main. À moitié.
 @Scott: Petite question. Combien de places ?
 Reed regarde America. C'est elle qui répond.
@@ -241,6 +240,14 @@ Elle descend de la balançoire et s'assoit dans l'herbe à côté de lui. Elle p
 @Cassie: Raconte-moi encore l'histoire du rat qui a appuyé sur le bouton de la camionnette.
 @Scott: (riant à travers ses larmes) Tu l'as entendue cent fois.
 @Cassie: Cent une, alors.
+Un klaxon dans la rue. Deux coups. Une vieille voiture s'arrête devant la clôture. Au volant, KAMALA KHAN. À côté d'elle, KATE BISHOP, un arc sur les genoux. À l'arrière, deux garçons qui se ressemblent sans se ressembler : BILLY et TOMMY. Tommy porte des lunettes bourrées d'électronique.
+@Kamala: (par la fenêtre) Cassie ! On a un plan !
+@Kate: On a un début de plan.
+@Scott: C'est qui ?
+@Cassie: Mes amis.
+Billy descend de la voiture. Il regarde Scott, sérieux.
+@Billy: Quand tout ferme, je sais ouvrir. (un temps) Je ne la laisserai pas.
+Cassie embrasse son père sur le front et monte dans la voiture.
 = INT. LE CHÂTEAU DE PIERRE — UNE CHAMBRE — NUIT
 Une pièce de pierre, sans fenêtre. Quelqu'un l'a remplie de couleurs : un tapis rouge, une lampe jaune, une radio verte. Au milieu, un banc de jardin, repeint du même vert écaillé que celui du carrefour gris.
 OWEN est assis dessus. Rasé, maintenant. Il porte un vieux blouson trop propre. Il tient un sablier entre ses mains. Le sable s'est arrêté au milieu de sa chute, en l'air, immobile.
@@ -275,11 +282,11 @@ Sur la poitrine de Johnny, le module bat, régulier. Comme quelqu'un qui coche u
 @Johnny: Ok. (un temps) Ok, ok, ok.
 Il repart. Plus loin. Dans le sens où il ne faudrait pas aller.
 = SÉRIE DE PLANS — LES SEMAINES
-— Le hangar de la Watchtower. Les marques à la craie disparaissent sous une coque noire et argent. Shuri soude. Scott installe les régulateurs, un sous chaque siège, en vérifiant trois fois.
+— Le hangar. Une coque noire et argent recouvre les marques à la craie. Scott installe les régulateurs en vérifiant trois fois.
 — Le ciel de New York. La lune pâle a grossi. Elle prend un quart du ciel.
 — Une fosse sous l'océan. Les forgerons de Talokan travaillent autour d'un cylindre. Namor les regarde sans rien dire.
-— America dans le hangar, au centre de la coque. Elle ouvre un portail. Il tient trois secondes. Elle tombe à genoux. Shang-Chi l'aide à se relever. Elle recommence.
-— La salle d'entraînement. Walker et Yelena se disputent. Bob est assis dans un coin. Une ombre autour de lui grandit, puis se rétracte. Red Guardian lui tend une barre chocolatée.
+— America ouvre un portail. Il tient trois secondes. Elle tombe à genoux. Shang-Chi l'aide à se relever. Elle recommence.
+— Bob, seul dans un coin. Une ombre autour de lui grandit, puis se rétracte. Red Guardian lui tend une barre chocolatée.
 — Le ciel. La deuxième Terre prend la moitié de l'horizon. Les nuits ne sont plus noires : elles sont bleues.
 — Sur la Terre des X-Men, le même ciel, à l'envers. Une Terre qui ressemble à la leur. Gambit la regarde, une carte entre les doigts. Il ne la bat plus.
 — Le hangar, la nuit. Reed seul sous la coque presque finie. Il compte les places. Douze.

@@ -1,14 +1,13 @@
 = INT. WATCHTOWER — LABORATOIRE — NUIT
 Reed seul. Les yeux rouges. Il branche le cristal de Victor sur la console. Il superpose les coordonnées de la déchirure aux données de Johnny.
 Les deux cartes se recouvrent parfaitement.
-Reed recule d'un pas.
-Sur l'écran, ses propres calculs. Des semaines de travail. Une courbe qui converge vers un point. Un seul. Ici. Cette Terre. Cette ville.
+Sur l'écran, des semaines de calculs convergent vers un point. Ici. Cette ville.
 @Reed: (tout bas) Non…
 @Doom: Si.
 Reed se retourne.
 Au fond du laboratoire, là où Victor s'était assis la dernière fois, il y a un homme en armure verte et grise. Le masque de métal. La cape. DOOM.
 À côté de lui, un homme ordinaire. La quarantaine. Un vieux blouson. Il serre ses mains l'une contre l'autre pour qu'elles arrêtent de trembler. OWEN REECE.
-Dans l'embrasure de la porte, deux silhouettes en manteaux de sorciers, le visage caché par des masques de métal lisses. Un homme. Une femme. Elles ne bougent pas.
+Dans l'embrasure de la porte, deux sorciers, un homme et une femme, le visage caché par des masques de métal lisses.
 @Reed: Tu n'es pas venu seul.
 @Doom: Tu as tes amis, Reed. J'ai des gens utiles. C'est plus fiable.
 @Reed: Tu m'as aidé.
@@ -44,9 +43,7 @@ Un silence. Doom regarde ses propres mains, les gants que Banner a dessinés.
 @Doom: Tu m'as sorti du feu, une fois. Ce soir, je te laisse la vie. Nous sommes quittes.
 @Reed: Tu n'as rien sauvé, Victor. Tu as seulement attendu que tout meure pour être le dernier debout.
 @Doom: Quelqu'un doit éteindre la lumière. Toi, tu n'as jamais su quitter une pièce.
-Doom se tourne vers la baie vitrée. Dehors, au-dessus de New York, le ciel commence à blanchir. Pas l'aube : autre chose. Une lumière sans couleur.
-@Doom: Je te connais, Reed. Ce soir encore, tu vas essayer de sauver tout le monde. Et ce soir encore, tu n'en sauveras aucun.
-Reed ne répond pas. Pour une fois, il n'essaie pas.
+Dehors, au-dessus de New York, le ciel commence à blanchir. Pas l'aube : une lumière sans couleur.
 @Doom: Ils arrivent. Je vais sur le toit. Tu peux venir regarder.
 Il s'arrête à la porte, sans se retourner.
 @Doom: Une question. Ton vaisseau, quand tu as quitté notre Terre. Mes instruments ont compté cinq passagers. Ton vaisseau pesait le poids de huit. Qui étaient les trois autres ?
@@ -106,7 +103,7 @@ Steve s'accroupit devant lui.
 Dans l'escalier, Ben voit les fils disparaître. Il porte la main à sa tête pour retirer une casquette qu'il n'a plus. Puis il continue de descendre.
 Peggy emmène James vers l'ascenseur. Steve monte l'escalier dans l'autre sens. Vers le toit. Il s'arrête une seconde dans la cuisine. Mjolnir est sur la table, à côté des assiettes. Il le prend.
 = EXT. WATCHTOWER — TOIT — CONTINU
-Le vent. Le ciel blanc. Au-dessus des nuages, des formes immenses commencent à se dessiner, translucides, géométriques, si grandes qu'on ne sait pas où elles commencent.
+Le vent. Le ciel blanc. Au-dessus des nuages, des formes immenses, translucides, géométriques, commencent à se dessiner.
 Doom ne les regarde pas. Il regarde Owen.
 @Owen: C'est eux ?
 @Doom: Ne levez pas les yeux. Concentrez-vous sur ce que vous ressentez.
@@ -138,11 +135,11 @@ Doom comprend qu'on se moque de lui. Il ne semble pas vexé.
 @Doom: Vous n'en avez aucun. Mais je vous écoute.
 @Shuri: (radio, tout bas) Il nous faut vingt minutes. Pas une de moins.
 Doom lève la main.
-— Namor attaque le premier. Il saute, le poing levé. Doom ne bouge pas. Aux trois coins du toit, les sorcières psalmodient. Un cercle de runes s'allume. Namor le traverse comme une piscine vide et s'écrase contre une antenne.
-— Magneto lève la main vers l'armure. Il cherche le métal. Il le trouve. Il serre. L'armure ne plie pas : elle sonne, comme une cloche, et c'est Magneto qui recule, du sang au nez.
+— Namor attaque le premier. Aux trois coins du toit, les sorcières psalmodient. Namor traverse un cercle de runes comme une piscine vide et s'écrase contre une antenne.
+— Magneto serre le poing vers l'armure. Elle ne plie pas : elle sonne, comme une cloche, et c'est Magneto qui recule, du sang au nez.
 @Doom: Ce métal vient d'un univers qui n'existe plus. Il n'écoute plus personne. (un temps) Tu devrais comprendre, Lehnsherr.
 Magneto baisse la main.
-— Diablo se téléporte, encore et encore, tout autour de Doom. Un coup de pied, disparu. Un coup de poing, disparu. Il gagne trois secondes. Puis Doom le saisit au vol par la queue, sans même regarder.
+— Diablo se téléporte tout autour de Doom. Il gagne trois secondes. Puis Doom le saisit au vol par la queue, sans regarder.
 @Doom: Tu pries beaucoup, mutant. Pour qui ?
 @Diablo: Pour vous aussi, mein Herr.
 Doom le lâche. Diablo roule sur le toit.
@@ -156,10 +153,10 @@ Steve tend la main. Mjolnir s'arrache de la paume de Doom et revient dans la sie
 Sam parle bas dans sa radio, sans quitter Doom des yeux.
 @Sam: (radio) Joaquin, côté est. Shang-Chi, reste à sa gauche. Gambit, Yelena, dans trente secondes. Même si ça ne sert à rien. Surtout si ça ne sert à rien.
 @Yelena: (radio) C'est mon genre d'ordre.
-— Gambit et Yelena ensemble. Gambit lance ses cartes, Yelena court sous les explosions. Trois couteaux glissent sur l'armure. Doom la saisit par le col et la lance vers Walker. Ils tombent ensemble.
+— Gambit lance ses cartes ; Yelena court sous les explosions. Doom la saisit au vol et la lance contre Walker.
 @Walker: (sous Yelena) On progresse.
-— Joaquin tourne autour du toit, très vite, des boucles serrées, toujours entre Doom et la façade nord. La façade où se trouve l'escalier de service.
-Doom lève les yeux vers lui. Il le suit un instant. Puis son regard glisse vers la façade nord. Vers les fenêtres de l'escalier. Derrière l'une d'elles, une silhouette passe. Un bras de pierre orange. Ben.
+— Joaquin tourne autour du toit, très vite, toujours entre Doom et la façade nord, celle de l'escalier de service.
+Doom le suit un instant. Puis son regard glisse vers les fenêtres de l'escalier. Derrière l'une d'elles passe un bras de pierre orange. Ben.
 Doom tourne la tête.
 @Mystique: Victor.
 Doom s'arrête.
@@ -177,14 +174,14 @@ Il ne regarde plus la façade nord.
 @Shuri: (radio) La moitié est en bas. Dix minutes.
 — Bucky avance seul vers Doom, le bras de métal serré. Doom tend deux doigts. Des runes s'allument sur le bras de Bucky. Le bras se retourne contre lui, sa main de métal se referme sur sa propre gorge.
 @Doom: Ton bras a eu beaucoup de maîtres, sergent. Il en accepte un de plus.
-Bucky tombe à genoux, étouffé par sa propre main. Steve lâche le marteau et se jette sur lui, attrape le poignet de métal à deux mains, tire de toutes ses forces. Les doigts se desserrent, un par un.
+Bucky tombe à genoux, étouffé par sa propre main. Steve lâche le marteau, attrape le poignet de métal à deux mains et tire. Les doigts se desserrent, un par un.
 Doom les regarde faire avec une curiosité sincère.
 @Doom: Deux hommes d'un autre siècle, qui se ramassent l'un l'autre dans une ruelle de Brooklyn. Le monde finit, et vous en êtes encore là.
 @Steve: (haletant) On gagnait, des fois.
-— Shang-Chi se tourne vers le sorcier masqué, resté en retrait à côté d'Owen. Ses anneaux filent. Le sorcier lève les mains : un bouclier de mandalas orange, qui tourne. Les anneaux rebondissent dessus.
+— Shang-Chi se tourne vers le sorcier masqué, resté en retrait à côté d'Owen. Ses anneaux filent. Le sorcier lève un bouclier de mandalas orange. Les anneaux rebondissent.
 Shang-Chi s'arrête. Il connaît ce sort. Il l'a vu cent fois à Kamar-Taj.
 @Shang-Chi: Non…
-Il relance. Cette fois, les anneaux ne visent pas le bouclier. Ils passent dessous, en rasant le béton, remontent, et frappent le masque de plein fouet. Le métal se fend en deux et tombe.
+Il relance. Les anneaux passent sous le bouclier, remontent et frappent le masque. Le métal se fend et tombe.
 Un visage creusé, mal rasé, plus vieux qu'il ne devrait. Une cicatrice sur la tempe. STEPHEN STRANGE.
 À côté de lui, la femme masquée retire elle-même son masque. CLEA. Des yeux qui ont vu d'autres dimensions.
 Steve se fige. Bucky aussi.
@@ -199,7 +196,7 @@ Sur une radio, une voix : Shuri.
 @Shuri: (radio) Ils sont presque tous en bas. Il nous faut encore deux minutes.
 Sam se tourne vers Thor.
 @Sam: Maintenant.
-Thor fait un pas en avant. Il lève son bras de bois. Ce qu'il reste de la Force d'Odin remonte dans l'écorce, faiblement, comme une braise qu'on souffle. Au bout, la lame de Stormbreaker s'allume.
+Thor lève son bras de bois. Ce qu'il reste de la Force d'Odin y remonte, comme une braise qu'on souffle. La lame de Stormbreaker s'allume.
 @Thor: Pour mon frère, qui tient l'arbre que vous attendez de voir tomber.
 Il frappe.
 Un éclair, plus gros que la Watchtower, s'abat sur le toit. Il frappe Doom de plein fouet. Le toit explose. Les vitres de toute la rue éclatent.
@@ -229,7 +226,7 @@ Thor détourne la tête.
 Derrière Doom, la bâche près de l'antenne glisse. Une forme se lève. Trois mètres. Une armure grise et verte, rivetée. Un masque à l'image de celui de Doom, trop petit pour la tête qu'il cache.
 Elle fait un pas. Le toit tremble.
 Elle s'arrête devant Thor, à genoux. Elle lève un poing énorme.
-Thor lève son œil vers le masque. Il ne voit qu'une armure. Mais il a entendu le pas. Lourd. Un pas qui fait trembler le béton, et qui hésite quand même.
+Thor lève son œil vers le masque. Il a reconnu le pas. Lourd, et qui hésite quand même.
 @Thor: Ce pas-là, je l'ai entendu dans une arène. Sur Sakaar. Il a bien failli me tuer.
 Le poing reste en l'air. Au poignet du géant, entre deux plaques d'armure, pend un bracelet de métal fendu en deux.
 @Thor: (doucement) Ami du travail ?
@@ -316,7 +313,7 @@ Au plafond, les runes pâlissent. Une à une, elles s'éteignent.
 @Forge: (en lisant la courbe) Bizarre. Ce n'est pas leur magie à elles. Elles la puisent ailleurs. Chez quelqu'un de très puissant. Quelqu'un qui dort.
 @Shuri: Tu viens de démonter de la magie avec un tournevis.
 @Forge: Un tournevis et beaucoup de rancune. Vas-y, petite.
-Dans toute la tour, en même temps, chaque ampoule, chaque réacteur, chaque ascenseur s'allume à pleine puissance, comme Reed l'a demandé. La Watchtower brille comme un phare sous le ciel blanc.
+Dans toute la tour, chaque ampoule, chaque réacteur s'allume à pleine puissance. La Watchtower brille comme un phare sous le ciel blanc.
 Reed fixe un écran. Une courbe dépasse encore toutes les autres.
 @Reed: Ça ne suffit pas. Le Radeau, il ne le voit plus. Mais dès qu'America ouvre, il verra la porte.
 @Shuri: Il nous faut plus de bruit. Beaucoup plus.
@@ -485,6 +482,15 @@ Au-dessus du toit, les Beyonders s'arrêtent. Quelque chose dans leur géométri
 Doom lève les deux mains vers eux.
 Leur lumière se plie. Elle descend vers lui en spirale, comme de l'eau vers un siphon. Elle passe dans ses gants, ceux que Banner a dessinés, puis dans ses bras, dans le masque fissuré. Le masque se répare.
 Les formes, dans le ciel, pâlissent. Elles deviennent grises. Elles s'immobilisent.
+= EXT. SAN FRANCISCO — LE JARDIN DE CASSIE — CONTINU
+Le ciel est blanc. La balançoire ne bouge plus. Dans l'herbe grise, cinq jeunes gens en cercle, main dans la main : Cassie, Kamala, Kate, Billy, Tommy. Sur les lunettes de Tommy, des chiffres tombent vers zéro.
+Billy a les yeux fermés. Ses mains brillent de bleu.
+@Tommy: Billy. On n'a plus le temps.
+@Billy: Attends. (un temps) Je la sens.
+@Billy: Maman. (il ouvre les yeux ; ils sont bleus) Elle est avec lui. Dans le cercle. Il reste un fil.
+@Kamala: Alors tire dessus.
+Billy serre les mains. La lumière bleue monte et prend le cercle. Le blanc arrive sur le jardin. Les cinq disparaissent dedans. Partis, ou morts : on ne sait pas.
+= EXT. WATCHTOWER — TOIT — CONTINU
 Steve, Bucky, Yelena, Walker, tous ceux qui sont encore sur le toit regardent sans pouvoir bouger.
 Doom tourne la tête vers eux. Sa voix est différente. Plus calme. Immense.
 @Doom: Votre monde était perdu avant que vous sachiez qu'il était malade.

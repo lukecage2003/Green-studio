@@ -162,7 +162,7 @@ Un portail en étoile s'ouvre dans une ruelle, entre deux poubelles en fer. Amer
 @Sam: On en sort.
 Ils débouchent dans la rue.
 Brooklyn, années quarante. Des voitures arrondies, des enseignes peintes à la main, une odeur de pain chaud. Propre comme une carte postale. Trop propre.
-Une femme secoue un tapis à sa fenêtre. Deux gamins jouent aux billes sur le trottoir. Un livreur pousse un pain de glace sur un diable. Tout le monde a l'air d'avoir toujours habité là.
+Une femme secoue un tapis à sa fenêtre. Deux gamins jouent aux billes sur le trottoir. Un livreur pousse un pain de glace sur un diable. Un coursier en casquette de télégraphe passe à vélo, beaucoup trop vite. Tout le monde a l'air d'avoir toujours habité là.
 Sam s'arrête devant une affiche : le masque de Doom, en grand, au-dessus d'une phrase. IL A FAIT LE MONDE. DITES MERCI.
 @Sam: Il a pas perdu de temps.
 @America: Il a eu une nuit.
@@ -173,6 +173,7 @@ Cyclope regarde les gens passer.
 Sam ne répond pas.
 Devant une petite boutique, TAILLEUR — RETOUCHES, un VIEUX TAILLEUR, des épingles plein la bouche, est accroupi devant sa vitrine. Il dessine à la craie sur la vitre, du côté de la rue.
 America s'approche. Des toits. Un ciel. Et au-dessus des toits, un rond blanc. Une lune.
+En face, derrière la vitre d'un diner, une jeune SERVEUSE essuie le comptoir. Elle s'arrête. Elle regarde la lune à la craie, de l'autre côté de la rue, plus longtemps que les autres. Puis elle reprend son chiffon.
 @America: C'est joli.
 @Tailleur: (sans se retourner, les épingles entre les dents) C'est faux. Mais c'est joli.
 @America: Pourquoi c'est faux ?
@@ -186,7 +187,7 @@ Dans toute la rue, les gens baissent la tête en même temps. La femme rentre so
 Trois planeurs descendent entre les immeubles. Trois GOBELINS se posent devant la boutique, sans bruit. Le rire s'arrête d'un coup, chez les trois en même temps.
 Le premier regarde la vitrine. Il passe la main sur la vitre. La lune s'efface sous son gant.
 @Gobelin: (une voix polie, sans âge) Monsieur Kaplan ?
-Le tailleur pose sa craie.
+Le tailleur pose sa craie. Au fond de la boutique, derrière le comptoir, un garçon d'une vingtaine d'années enfile une aiguille. Il lève la tête.
 @Tailleur: J'ai rien fait de mal.
 @Gobelin: Personne n'a dit ça. On va vous aider à mieux dormir.
 Deux Gobelins le prennent par les bras. Doucement. C'est le pire : c'est doux.
@@ -197,12 +198,14 @@ Sam lui attrape le poignet.
 @Sam: Pas aujourd'hui.
 @Cyclope: Tu dis ça souvent.
 @Sam: Et je le redirai. Aujourd'hui, on regarde.
-Le tailleur passe devant eux, encadré par les Gobelins. Il croise le regard de Sam.
+Le tailleur passe devant eux, encadré par les Gobelins. Il se retourne vers sa boutique.
+@Tailleur: Ferme, William. Je reviens.
+Le garçon, sur le seuil, ne répond pas. Le tailleur croise le regard de Sam.
 @Tailleur: Ruth.
 Sam ne comprend pas tout de suite. Puis si : le prénom.
 Les planeurs décollent. Le rire repart, au-dessus des toits, et s'éloigne.
 La rue reprend. Les gamins ressortent leurs billes. La femme secoue un autre tapis.
-America revient devant la vitrine. La lune a disparu. Pas tout à fait : dans un coin, il reste une courbe blanche, que le gant n'a pas effacée.
+America revient devant la vitrine. La lune a disparu. Pas tout à fait : dans un coin, il reste une courbe blanche, que le gant n'a pas effacée. Derrière la vitre, le garçon tire le rideau. Une seconde, la courbe de craie brille d'un bleu très pâle.
 @America: Ils ont oublié un bout.
 Sam sort la liste de sa poche. Il la retourne. Il sort le crayon. Cette fois, il écrit. Un seul mot, en haut du dos blanc : Ruth.
 @Cyclope: Tu la connais même pas.
