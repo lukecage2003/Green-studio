@@ -1,5 +1,5 @@
 import os
-CSS='''@page{size:1280px 720px;margin:0}*{box-sizing:border-box}
+CSS=open('logo.css').read()+'''@page{size:1280px 720px;margin:0}*{box-sizing:border-box}
 body{margin:0;background:#0d0d10;color:#ece8de;font-family:'Liberation Sans',Arial,sans-serif}
 .s{width:1280px;height:720px;position:relative;overflow:hidden;page-break-after:always;padding:60px 88px 70px;background:#0d0d10;display:flex;flex-direction:column;justify-content:center}
 .s:last-child{page-break-after:auto}
@@ -17,7 +17,7 @@ p,li{font-size:21px;line-height:1.5;margin:0 0 12px;color:#d6d1c4}
 .card{border:1px solid #2f2d29;background:#141418;padding:20px 22px;border-top:3px solid var(--a,#c9a24a)}
 .card p{font-size:19.5px;line-height:1.45;margin:0}
 .card .q2{font-family:Georgia,serif;font-style:italic;color:#ece8de;font-size:19.5px;margin-top:12px}
-.dd{--a:#c8473f}.sw{--a:#4f9a74}
+.dd{--a:#4fb37e}.sw{--a:#f07a2a}
 .act{display:grid;grid-template-columns:180px 1fr;gap:6px 22px;align-items:baseline}
 .act b{font-family:Georgia,serif;font-weight:normal;color:var(--a);font-size:23px}
 .act span{font-size:21px;line-height:1.42;color:#d6d1c4;margin-bottom:8px}
@@ -27,18 +27,16 @@ p,li{font-size:21px;line-height:1.5;margin:0 0 12px;color:#d6d1c4}
 table{border-collapse:collapse;width:100%}td{padding:11px 12px;border-bottom:1px solid #2a2824;font-size:19.5px;line-height:1.4;vertical-align:top;color:#d6d1c4}
 td.n{font-family:Georgia,serif;font-size:22px;color:#ece8de;width:150px}
 th{text-align:left;font-weight:normal;font-size:14px;letter-spacing:2px;text-transform:uppercase;padding:6px 12px;border-bottom:1px solid #4a463e}
-th.dd{color:#c8473f}th.sw{color:#4f9a74}
+th.dd{color:#4fb37e}th.sw{color:#f07a2a}
 .foot{position:absolute;left:88px;bottom:28px;font-size:12px;color:#5f5a52}
 '''
 S=[]
 def slide(cls,html): S.append((cls,html))
 # 1
-slide('','''<div style="position:absolute;inset:0;background:linear-gradient(90deg,#2a0f0e 0%,#0d0d10 48%,#0d0d10 52%,#0d2219 100%)"></div>
+slide('','''<div style="position:absolute;inset:0;background:linear-gradient(90deg,#0d2219 0%,#0d0d10 48%,#0d0d10 52%,#2a0f0e 100%)"></div>
 <div style="position:relative;height:100%;display:flex;flex-direction:column;justify-content:center">
 <div class="k">Deux longs métrages · Adaptation originale</div>
-<h1 style="color:#e7b3ad">AVENGERS : DOOMSDAY</h1>
-<div style="height:14px"></div>
-<h1 style="color:#a9d6bd">AVENGERS : SECRET WARS</h1>
+<div style="display:flex;gap:90px;align-items:center;margin-top:10px"><div class="logo dd" style="--s:118px"><div class="av">AVENGERS</div><div class="sw2"><div class="sub">DOOMSDAY</div><div class="rule"></div></div></div><div class="logo sw" style="--s:118px"><div class="av">AVENGERS</div><div class="sw2"><div class="sub">SECRET WARS</div><div class="rule"></div></div></div></div>
 <p style="margin-top:34px;font-size:24px" class="serif">La fin du monde. Et ce qu'on en rend.</p>
 <p class="dim" style="margin-top:40px;font-size:17px">Scénarios originaux écrits par : ______________________________</p></div>''')
 # 2
@@ -52,9 +50,9 @@ slide('','''<div class="bar"></div><div class="k">Le projet</div>
 <p style="margin-top:34px;font-size:20px" class="dim">Pas d'Iron Man à l'écran : Tony Stark n'existe plus que dans une armure qui se souvient de son visage.</p>''')
 # 3
 slide('','''<div style="display:flex;height:100%;align-items:center;gap:60px">
-<div style="flex:1" class="dd"><div class="k">Première réplique de Doomsday</div><div class="big" style="color:#e7b3ad">Tout meurt.</div><p class="who">REED RICHARDS</p></div>
+<div style="flex:1" class="dd"><div class="k">Première réplique de Doomsday</div><div class="big" style="color:#a9d6bd">Tout meurt.</div><p class="who">REED RICHARDS</p></div>
 <div style="width:1px;height:300px;background:#3a3732"></div>
-<div style="flex:1" class="sw"><div class="k">Dernière réplique de Secret Wars</div><div class="big" style="color:#a9d6bd">Tout vit.</div><p class="who">VICTOR VON DOOM</p></div></div>''')
+<div style="flex:1" class="sw"><div class="k">Dernière réplique de Secret Wars</div><div class="big" style="color:#ffb070">Tout vit.</div><p class="who">VICTOR VON DOOM</p></div></div>''')
 # 4 Doomsday logline
 slide('dd','''<div class="bar"></div><div class="k">Film 1 · Avengers : Doomsday</div>
 <h2 style="font-size:40px">Caché depuis onze ans avec Peggy et leur fils dans un univers qui n'est pas le sien, Steve Rogers est retrouvé au moment où les Terres du multivers commencent à se détruire entre elles.</h2>
@@ -93,7 +91,7 @@ slide('sw','''<div class="bar"></div><div class="k">Film 2 · Avengers : Secret 
 slide('sw','''<div class="bar"></div><div class="k">La question de Secret Wars</div>
 <h2>Que fait-on du pouvoir, une fois qu'on l'a pris ?</h2>
 <div class="q" style="margin-top:30px">« Avec ce pouvoir… Tu aurais fait mieux ? »</div>
-<div class="q" style="margin-top:14px;color:#a9d6bd">« Je t'aurais demandé de l'aide. »</div>
+<div class="q" style="margin-top:14px;color:#ffb070">« Je t'aurais demandé de l'aide. »</div>
 <p style="margin-top:34px">Doom a tout pris pour ne plus dépendre de personne. Des gens qui n'ont presque rien le battent en faisant l'inverse : en demandant de l'aide, et en se la donnant.</p>''')
 # 10 moments SW
 slide('sw','''<div class="bar"></div><div class="k">Secret Wars · Quatre moments</div>
@@ -151,9 +149,9 @@ slide('','''<div class="bar"></div><div class="k">Ce qui est prêt</div>
 </div>
 <p style="margin-top:36px;font-size:22px" class="serif">Deux films de la même durée, minutés au dixième de minute, où chaque scène a une fonction et chaque fil posé dans le premier film se referme dans le second.</p>''')
 # 16 fin
-slide('','''<div style="position:absolute;inset:0;background:linear-gradient(90deg,#2a0f0e 0%,#0d0d10 48%,#0d0d10 52%,#0d2219 100%)"></div>
+slide('','''<div style="position:absolute;inset:0;background:linear-gradient(90deg,#0d2219 0%,#0d0d10 48%,#0d0d10 52%,#2a0f0e 100%)"></div>
 <div style="position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
-<div class="q" style="font-size:46px">« Tout meurt. »</div><div class="q" style="font-size:46px;color:#a9d6bd;margin-top:10px">« Tout vit. »</div>
+<div class="q" style="font-size:46px">« Tout meurt. »</div><div class="q" style="font-size:46px;color:#ffb070;margin-top:10px">« Tout vit. »</div>
 <p style="margin-top:46px;font-size:20px;letter-spacing:4px" class="dim">AVENGERS : DOOMSDAY · AVENGERS : SECRET WARS</p>
 <p class="dim" style="margin-top:14px;font-size:16px">Scénarios originaux écrits par : ______________________________</p></div>''')
 out=''

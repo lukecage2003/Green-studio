@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><link rel="stylesheet" href="../logo.css"><style>
 html,body{margin:0;width:1920px;height:1080px;background:#000;overflow:hidden}
 #st{position:absolute;inset:0;background:#000}
 .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;opacity:0;padding:0 220px}
@@ -16,7 +16,7 @@ html,body{margin:0;width:1920px;height:1080px;background:#000;overflow:hidden}
 #vig{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.75) 100%)}
 </style></head><body><div id="st"></div><div id="seam"></div><div id="vig"></div><div id="flash"></div><div id="grain"></div>
 <script>
-const R='#e7a39b', G='#9fd6b8', Au='#c9a24a';
+const R='#8fe0b0', G='#ffad62', Au='#c9a24a';
 // [start, end, html, opts]
 const S=[
 [1.0,5.0,`<div class="k" style="color:${Au}">Deux films · Une fin du monde</div>`,{}],
@@ -27,7 +27,7 @@ const S=[
 [23.5,27.5,`<div class="q">« Il ne veut pas de moi !<br>Tu entends, Victor ? »</div><div class="who">Thor</div>`,{}],
 [27.5,31.5,`<div class="q">« Je voulais sa force.<br>Pas sa fin. »</div><div class="who">Victor von Doom</div>`,{}],
 [31.5,36.0,`<div class="q">« Tu es toujours en retard.<br>Mais tu arrives toujours. »</div><div class="who">Peggy Carter</div>`,{}],
-[37.6,43.0,`<div class="t" style="color:${R};text-shadow:0 0 40px rgba(200,71,63,.55)">AVENGERS<br><span style="font-size:110px;letter-spacing:22px">DOOMSDAY</span></div>`,{slow:1}],
+[37.6,43.0,`<div class="logo dd" style="--s:210px"><div class="av">AVENGERS</div><div class="sw2"><div class="sub">DOOMSDAY</div><div class="rule"></div></div></div>`,{slow:1}],
 [45.5,49.5,`<div class="l">Le multivers est mort.</div>`,{}],
 [49.5,54.0,`<div class="l">Un dieu a recousu le monde.<br><span style="color:#9c968a">Personne ne se souvient d'avant.</span></div>`,{}],
 [54.0,58.0,`<div class="l">Il ne regarde jamais<br><span style="color:${G}">chez les morts.</span></div>`,{}],
@@ -35,9 +35,9 @@ const S=[
 [62.5,66.0,`<div class="q">« Elle est à moi, l'ombre. »</div><div class="who">Bob</div>`,{}],
 [66.0,69.8,`<div class="huge" style="color:${G};font-style:italic">Yibambe !</div><div class="who">T'Challa</div>`,{pulse:[66.4,67.4,68.4]}],
 [69.8,76.0,`<div class="q">« Avec ce pouvoir…<br>Tu aurais fait mieux ? »</div><div class="who">Victor von Doom</div><div class="q" data-late="72.3" style="color:${G};margin-top:44px">« Je t'aurais demandé de l'aide. »</div><div class="who" data-late="72.3">Reed Richards</div>`,{}],
-[76.8,82.5,`<div class="t" style="color:${G};text-shadow:0 0 40px rgba(79,154,116,.55)">AVENGERS<br><span style="font-size:110px;letter-spacing:22px">SECRET WARS</span></div>`,{slow:1}],
+[76.8,82.5,`<div class="logo sw" style="--s:210px"><div class="av">AVENGERS</div><div class="sw2"><div class="sub">SECRET WARS</div><div class="rule"></div></div></div>`,{slow:1}],
 [83.5,89.5,`<div class="huge" style="color:${G}" data-type="Tout vit."></div><div class="who">Victor von Doom</div>`,{type:[84.1,85.6]}],
-[90.0,97.0,`<div class="k" style="color:${R};font-size:30px;letter-spacing:12px">Avengers : Doomsday</div><div class="k" style="color:${G};font-size:30px;letter-spacing:12px;margin-top:26px">Avengers : Secret Wars</div><div class="who" style="margin-top:60px">Deux scénarios originaux · 2 × 2 h 50</div><div class="sans" style="position:absolute;bottom:60px;font-size:17px;color:#55524c">Texte de démonstration écrit à titre personnel, sans but commercial. Personnages et univers Marvel : leurs ayants droit.</div>`,{}],
+[90.0,97.0,`<div style="display:flex;gap:140px;align-items:center"><div class="logo dd" style="--s:92px"><div class="av">AVENGERS</div><div class="sw2"><div class="sub">DOOMSDAY</div><div class="rule"></div></div></div><div class="logo sw" style="--s:92px"><div class="av">AVENGERS</div><div class="sw2"><div class="sub">SECRET WARS</div><div class="rule"></div></div></div></div><div class="who" style="margin-top:60px">Deux scénarios originaux · 2 × 2 h 50</div><div class="sans" style="position:absolute;bottom:60px;font-size:17px;color:#55524c">Texte de démonstration écrit à titre personnel, sans but commercial. Personnages et univers Marvel : leurs ayants droit.</div>`,{}],
 ];
 const DUR=98;
 const st=document.getElementById('st');
