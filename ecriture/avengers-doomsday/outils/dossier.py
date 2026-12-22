@@ -37,11 +37,11 @@ moments=[
 ("Acte III","Cassie refuse la place de son père.","« Je veux que quelqu'un, là-bas, sache comment je m'appelle. »","Ça se referme dans le Radeau : Scott est le premier à dire un nom, et c'est le sien."),
 ("Acte IV","La citerne au-dessus de la foule.","Pendant dix secondes, les deux équipes sauvent les mêmes gens. « On reprend ? » « On reprend. » Mais plus lentement.","La guerre entre héros s'arrête sans un discours."),
 ("Acte IV","L'arc-en-ciel de Thor entre les deux Terres.","Diablo : « Après le déluge, il y a eu un arc dans le ciel. Une promesse : plus jamais. Cette fois, c'est un homme qui la tient à bout de bras. »","Une image biblique sur un plan spectaculaire, sans jamais insister."),
-("Acte IV","Magneto détruit sa Terre, puis Steve le retrouve sur un toit.","« Pas une de plus. » / « Vous allez me dire que j'ai fait le bon choix. » « Non. Je vais juste rester là. »","Le moment le plus dur du film, suivi du plus simple."),
+("Acte IV","Magneto, seul entre les deux ciels, dit le Kaddish pour sa propre Terre avant de la détruire, puis Steve le retrouve sur un toit.","« Pour dire le Kaddish, il faut être dix. Ce jour-là, il ne restait personne pour le dire. » / « Celui qui fait la paix dans les hauteurs… qu'Il la fasse sur nous. » / « Pas une de plus. » / « Vous allez me dire que j'ai fait le bon choix. » « Non. Je vais juste rester là. »","Le moment le plus dur du film, suivi du plus simple. Magneto ne parle pas de politique : il revient à la grille d'Auschwitz et dit la prière des morts qu'on n'a jamais dite pour sa mère, pour des milliards de gens qui n'auront personne pour la dire. Il est lui-même « dans les hauteurs », et c'est lui qui va faire la paix."),
 ("Acte IV","Johnny revient des Beyonders, les cheveux blancs.","« Ce n'était pas un message, Reed. C'était un inventaire. Ils ne nous détestent pas. Ils rangent. »","La menace est encore plus effrayante parce qu'elle est indifférente."),
 ("Acte IV","Sam lit sa liste ; Sue reste avec Franklin.","« Et le dernier nom, c'est le mien. » / « Je sais quel âge il a. Je l'ai porté. »","Les choix du film ont un prix, et on le voit sur des visages."),
 ("Acte IV","Steve donne le fil au Radeau.","James : « Papa. J'ai froid. » Steve : « Ça veut dire qu'on n'a plus besoin de se cacher. »","Onze ans de cachette prennent fin en une phrase d'enfant."),
-("Acte IV","Thor tente de soulever le marteau noir, puis Mjolnir revient à lui.","« Il ne veut pas de moi ! Tu entends, Victor ? » / « Robert. Ils le connaîtront. » / « Attends-moi, Robert. C'est toi qui paies. »","Doom avait préparé Thor à se croire indigne. Le retournement se fait en riant."),
+("Acte IV","Thor refuse de reprendre Mjolnir à Steve, tente de soulever le marteau noir, puis son bras de bois refleurit.","« Il ne veut pas de moi ! Tu entends, Victor ? » / « Robert. Ils le connaîtront. » / « Attends-moi, Robert. C'est toi qui paies. »","Doom avait annoncé que « ce bras » refuserait Thor, et le bras meurt après la grande frappe. Le marteau des indignes ne veut pas de lui : il est donc digne. Une feuille pousse sur le bois mort. Le retournement se fait en riant, sans reprendre Mjolnir, qui reste à Steve pour se battre."),
 ("Acte IV","Bob s'efface dans le ciel.","« Ça va. Je connais. C'est calme, ici. »","Le plus dangereux de tous meurt sans avoir peur."),
 ("Radeau","Les deux places vides. Sam sort la liste ; chacun dit un nom.","Scott : « Cassie Lang. » / Ben : « J'ai jamais su leurs noms. Eux, ils savaient le mien. » / Charles : « Et des milliards d'autres. Je les ai tous entendus. On a le temps. Je vais commencer. »","Ça referme Odin, Cassie et Thor en même temps. Les survivants deviennent ceux qui se souviennent."),
 ("Acte IV","Doom vient de prendre le pouvoir des Beyonders.","« Chez moi, celui qui choisit se met en dernier. Toi, tu t'es mis en premier. » « Tu es le seul ici que je n'ai jamais vu venir, Rogers. »","Steve gagne la discussion en perdant tout. Puis il lui tourne le dos."),
@@ -66,12 +66,12 @@ chars=[
 ("Sue Storm","Terre-828","Reste avec Franklin, donne sa place à Bob.","Meurt."),
 ("Franklin Richards","Terre-828","4 ans, comme à la fin de First Steps. Regarde les étoiles en plein jour.","Meurt avec Sue."),
 ("Johnny Storm","Terre-828","Revient des Beyonders les cheveux blancs, avec ce qu'il a vu.","Survit."),
-("Ben Grimm","Terre-828","Yancy Street, la casquette, porte Stormbreaker à l'arrivée.","Survit."),
+("Ben Grimm","Terre-828","Yancy Street, la casquette, porte la branche de Thor à l'arrivée.","Survit."),
 ("Victor von Doom","Terre-828","L'ami de Reed défiguré par l'accident. Sa mère a été tuée comme sorcière par son village quand il avait sept ans ; il porte son fichu brûlé au poignet. A laissé mourir la Latvérie pour avoir une chance. Ne cause pas les incursions : il attend la fin pour prendre le pouvoir des Beyonders. Offre une place à Reed, Sue et Franklin, et laisse la vie à Reed pour payer sa dette. Son but : « un monde où ils n'auraient pas pu ».","Gagne. Seul maître de Battleworld, épuisé."),
 ("Owen Reece","Univers effacé","Le « point immobile ». Ce qu'il touche reste comme c'est : « je sais pas lâcher ». A lâché la main de Marsha une seule fois, à sa demande, et elle est devenue grise. Doom lui promet de la lui rendre. « Je lâcherai pas la sienne. »","Vivant sur Battleworld, endormi, la main serrée sur une main absente. La faille de Doom."),
 ("Sam Wilson","Terre-616","Captain America. Commande, fait la liste des douze, se met en dernier.","Survit."),
 ("Bucky Barnes","Terre-616","Ancien député. Parrain de James. Reste.","Meurt dans la cuisine."),
-("Thor","Terre-616","Rejoint Loki aux racines, y perd l'œil de Rocket et son bras droit. Refuse le marteau de l'indigne, Mjolnir revient à lui.","Meurt en tuant trois Beyonders."),
+("Thor","Terre-616","Rejoint Loki aux racines, y perd l'œil de Rocket et son bras droit. Stormbreaker devient son bras (le manche est le bras de Groot). Confie Mjolnir à Steve. Le marteau de l'indigne le refuse, son bras refleurit.","Meurt en tuant trois Beyonders."),
 ("Loki","Hors du temps","Tient l'arbre du temps. A caché les Rogers. Explique comment le fil se donne.","Vivant sur son trône. Sent mourir la branche de Thor."),
 ("Bob / Sentry","Terre-616","Reçoit la place de Sue, la rend pour suivre Thor.","Meurt dans le ciel, effacé."),
 ("Shuri","Terre-616","Construit la coque. Voit mourir deux Terres. Repère l'autre radeau.","Survit. Retrouve un T'Challa."),
@@ -94,7 +94,7 @@ chars=[
 ("Doctor Strange","Terre-616","Le sorcier masqué de Doom. Voit le Radeau partir et ment.","Sur Battleworld, avec Doom."),
 ("Clea","Dimension noire","Vient chercher Strange, sert Doom. Comprend le mensonge.","Sur Battleworld."),
 ("Les trois sorcières","Latvérie","Les cercles de runes.","Sur Battleworld."),
-("Bruce Banner","Terre-616","Bracelet inhibiteur. Dessine les gants de Doom pour qu'il reste un monde pour son fils. Confident d'Owen au château. Refuse de frapper Thor, retient la tour.","Sur Battleworld."),
+("Bruce Banner","Terre-616","Bracelet inhibiteur. Dessine les gants de Doom pour qu'il reste un monde pour son fils. Confident d'Owen au château. Refuse de frapper Thor, refuse d'arrêter Thor et Bob.","Sur Battleworld."),
 ("Wanda Maximoff","—","Prisonnière, source d'énergie des sorcières depuis l'acte II.","Se réveille sur Battleworld."),
 ("Odin, Frigga","Asgard","Vision aux racines, souvenir d'enfance.","—"),
 ]
@@ -110,12 +110,14 @@ cont=[
 ("Règle du monde quantique","5 heures pour Scott, 5 ans dehors."),
 ("Le fil de Loki","Il rend invisible aux instruments et aux runes. Il ne se coupe pas : il se donne, une fois, à une seule chose. Il cache ce qui part, pas la porte. Après le don, tout le monde voit les Rogers."),
 ("Ce qui empêche Doom de voir le Radeau","1. Toutes les lumières de la tour. 2. Forge et Shuri éteignent les runes des sorcières. 3. Thor et Bob attirent son regard vers le ciel. 4. Le fil de Steve efface la trace du Radeau. 5. Strange voit la porte et ment. Doom ne découvre le Radeau qu'après le générique."),
-("Thor","Monte la garde près de Loki entre ses apparitions (d'où sa chaise vide au Conseil). Garde un œil (il sacrifie l'œil de Rocket), perd le bras droit. Pas aveugle. Mjolnir prouve qu'on est digne, pas qui on est. Le marteau de Jane lui revient. Il ne remplace jamais Loki."),
+("Thor","Monte la garde près de Loki entre ses apparitions (d'où sa chaise vide au Conseil). Garde un œil (il sacrifie l'œil de Rocket), perd le bras droit. Pas aveugle. Grâce à la Force d'Odin, le manche de Stormbreaker, taillé dans le bras de Groot, prend racine dans son épaule et devient un bras de bois qui tient la hache pour toujours. Il confie Mjolnir à Steve dans la cuisine (acte III). Mjolnir prouve qu'on est digne, pas qui on est. Il ne remplace jamais Loki."),
 ("Banner","Bras guéri depuis She-Hulk. Après Spider-Man: Brand New Day, bracelet inhibiteur, bunker vide, lunettes sur la table. Humain au château, géant en armure sur le toit."),
 ("Wanda","Endormie et enchaînée au château dès l'acte II. Sa magie alimente les sorcières (« quelqu'un qui dort »). Se réveille après le générique."),
 ("Le Radeau","Jamais « l'Arche ». Douze places, héros seulement. Liste de Sam. Deux places laissées vides. Dix survivants."),
 ("Civils","Évacués dans des camps à New York, au Wakanda et à Talokan."),
-("Stormbreaker","Laissée par Thor sur son siège. Ben la porte à l'arrivée."),
+("Stormbreaker","Devient le bras de Thor aux racines (acte II). Meurt avec lui dans le ciel."),
+("Mjolnir","Confié à Steve par Thor (acte III). Steve ne s'en sert pas contre des gens : il reste dans la cuisine pendant l'évacuation. Steve le lance sur Doom, qui ne peut pas le soulever, puis le pose debout sur le toit avant de rentrer."),
+("La branche de Thor","Cassée de son bras mort et laissée sur son siège : « Il faudra un arbre, là-bas, pour que mon frère puisse venir un jour. » Ben la porte à l'arrivée."),
 ("Charles rajeuni","Les régulateurs de Pym sont installés sous chaque siège (montage des semaines). Hors de son siège, Charles est exposé à la fuite quantique, comme Scott dans Endgame : il en ressort avec quarante ans de moins. Cassie évoque la camionnette à l'acte III (« le rat qui a appuyé sur le bouton »)."),
 ("Chronologie de l'acte IV","Johnny part environ un mois avant son retour. La Terre des X-Men est détruite par Magneto ; trois jours plus tard, Johnny revient et les Beyonders arrivent. Après le contact à New York, il reste trois heures."),
 ("Doom, Steve et Owen","Doom tutoie Steve et vouvoie Owen. Il sait que Reed lui ment sur les trois passagers cachés, mais ne trouve jamais le Radeau."),
@@ -148,6 +150,9 @@ changes=[
 "Une trentaine d'incohérences corrigées (Otto qui « lâche », le Blackbird, Thor et la garde, la chronologie, les heures avant la fin, le tutoiement de Doom, le hangar et l'escalier, etc.).",
 "Steve et Doom, deuxième passe : seize répliques réécrites pour retirer les formules toutes faites (« Quelqu'un doit l'être », « Ils fuient. Évidemment. », « Tu crois savoir ») et donner à chacun sa façon de parler. Steve est concret et sec ; Doom est précis, froid, et blessé.",
 "Dernière relecture : l'autre Terre est déjà visible, comme une deuxième lune, quand Reed vient chez Steve (James en parle dans le jardin) ; Wong compte les anneaux puis repart chercher Strange ; on explique comment Le Fauve et Forge arrivent à la Watchtower ; Magneto a enfin un moment face à Doom sur le toit ; Bucky suit Steve jusqu'à la cuisine au lieu d'y être déjà.",
+"Magneto, avant de détruire sa Terre : la grille d'Auschwitz et le Kaddish, dit seul (« il faut être dix »), jusqu'à « Celui qui fait la paix dans les hauteurs ».",
+"Thor : aux racines, le manche de Stormbreaker (le bras que Groot a donné) prend racine dans son épaule et devient son bras. Il confie Mjolnir à Steve. Sur le toit, Steve cloue Doom à genoux avec Mjolnir. Le bras de Thor meurt après la grande frappe, puis refleurit quand le marteau noir le refuse. Une feuille tombe du ciel après sa mort. Il laisse une branche sur son siège.",
+"Acte IV resserré : le toit suit maintenant le compte à rebours de Shuri (vingt minutes, dix, deux), les attaques suivent les ordres de Sam, et la tour soulevée par Owen est coupée. Les redites sur le Radeau et la salle des opérations sont supprimées.",
 "Moments forts renforcés : la phrase de Peter sur les grandes responsabilités, la raison de Loki (« Personne ne rend jamais rien »), la prière de Thor resserrée, les répliques d'Odin, la danse finale (Peggy ne parle plus d'une danse « promise » : « Comme le premier soir »).",
 "Nouvelle scène courte dans le Radeau : les survivants disent les noms de ceux qui sont restés. Charles termine : « Je vais commencer. »",
 "Touche biblique légère, dans l'esprit de Secret Wars : le déluge et le bateau qu'on construit pendant que le monde se noie. Cinq répliques : Reed au Conseil (« Noé avait une promesse : la terre reviendrait. Nous, on construit le bateau sans. »), Diablo qui évacue « deux par deux », Diablo devant l'arc-en-ciel de Thor (la promesse d'après le déluge, tenue à bout de bras), Steve et ceux « qui frappaient contre la coque », Doom et les sept jours de Dieu. Le vaisseau garde son nom : le Radeau.",
@@ -162,7 +167,7 @@ qs=[
 ("1943","Gardé sur le carton de fin."),
 ("T'Challa","Univers choisi : celui du point bleu. Scène courte, en teasing."),
 ("Wanda","Son retour après Multiverse of Madness passe par VisionQuest. Le film ne l'explique pas à l'écran : c'est voulu."),
-("Pour la suite","Accroches laissées ouvertes : qui soulèvera Stormbreaker ; Marsha, la promesse que Doom n'a pas tenue ; Wanda réveillée ; Strange, qui a menti ; T'Challa, qui a vu la faille de Doom."),
+("Pour la suite","Accroches laissées ouvertes : qui soulèvera Mjolnir, resté debout sur le toit ; l'arbre qui poussera de la branche de Thor ; Marsha, la promesse que Doom n'a pas tenue ; Wanda réveillée ; Strange, qui a menti ; T'Challa, qui a vu la faille de Doom."),
 ]
 qrows=''.join(f'<tr><td><b>{a}</b></td><td>{b}</td></tr>' for a,b in qs)
 
@@ -191,7 +196,7 @@ html_=f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>{css
 <h2>5. Les douze places du Radeau</h2>
 <p>Liste écrite par Sam, lue dans le hangar, son nom en dernier. Sue a donné sa place à Bob. Steve et Bucky ont refusé.</p>
 <table><tr><th>#</th><th>Place</th><th>Sort</th></tr>{twrows}</table>
-<p><b>Dix survivants :</b> America, Reed, Shuri, Forge, Ben, Sam, Cyclope, Charles, Scott, Johnny. Deux sièges restent vides, Stormbreaker attachée sur celui de Thor.</p>
+<p><b>Dix survivants :</b> America, Reed, Shuri, Forge, Ben, Sam, Cyclope, Charles, Scott, Johnny. Deux sièges restent vides, la branche de Thor attachée sur le sien.</p>
 <h2>6. Fiche de continuité</h2>
 <table>{controws}</table>
 <h2>7. Liste des changements</h2>

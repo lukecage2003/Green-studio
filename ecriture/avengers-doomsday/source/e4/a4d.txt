@@ -54,23 +54,16 @@ Il s'arrête à la porte, sans se retourner.
 @Doom: (un temps) Tu as toujours très mal menti, Reed.
 Doom sort, Owen derrière lui. Les deux sorciers masqués s'effacent dans le couloir.
 Reed reste seul. Il regarde la porte. Il réfléchit à toute vitesse.
-@Reed: (à lui-même) Il a parlé des Beyonders. D'Owen. De moi. De mes calculs.
-@Reed: Il n'a pas parlé du Radeau.
+@Reed: (à lui-même) Il n'a pas parlé du Radeau.
 = INT. WATCHTOWER — SALLE DES OPÉRATIONS — CONTINU
 Sam devant les écrans. Une caméra montre le toit : Doom, debout, Owen à côté de lui. Le ciel qui blanchit.
-Steve, Yelena, Namor, Magneto, Bucky. Thor, assis contre le mur, la main posée sur Mjolnir. Reed arrive en courant.
+Steve, Yelena, Namor, Magneto, Bucky. Thor, assis contre le mur, son bras de bois en travers des genoux. Reed arrive en courant.
 @Reed: Il ne sait pas pour le Radeau.
 @Sam: Tu es sûr ?
-@Reed: Il n'en a pas parlé. Victor parle toujours de ce qu'il sait. Il s'attend à ce que j'essaie de sauver tout le monde. Il ne cherche pas un bateau de douze places. Il ne peut pas imaginer que j'aie accepté de perdre.
-@Reed: Il m'a posé une seule question. Qui étaient les trois autres, dans notre vaisseau. Ses instruments ont compté cinq passagers. Mais il a pesé le vaisseau. On était huit.
-Tout le monde se tourne vers Steve.
-@Steve: Loki.
+@Reed: Victor parle toujours de ce qu'il sait. Il s'attend à ce que j'essaie de sauver tout le monde. Il ne peut pas imaginer que j'aie accepté de perdre.
 @Reed: Mais il va regarder la tour. Ses instruments verront n'importe quelle source d'énergie qui s'allume.
 @Shuri: (radio, depuis le hangar) Et le portail d'America, quand elle l'ouvre, c'est un phare.
 @Reed: Alors on allume tout le reste. Les réacteurs. Les labos. Les ascenseurs. Chaque ampoule de ce bâtiment. Le Radeau ne sera qu'une étincelle dans un incendie.
-@Forge: (radio) Et les sorcières ? Leurs runes brouillent tout ce qui ressemble à un portail.
-@Reed: C'est ton problème.
-@Forge: (radio) J'aime bien quand c'est mon problème.
 @Steve: Les lumières cachent le départ. Pas ce qui vient après. Quand il aura ce qu'il veut, il regardera partout. Il trouvera un bateau.
 @Reed: Tu as mieux ?
 @Steve: Onze ans. Ni la TVA ni lui ne m'ont trouvé. (un temps) Il ne trouvera pas le Radeau non plus.
@@ -111,7 +104,7 @@ James regarde son poignet. Il n'y a plus rien dessus. Il frissonne.
 Steve s'accroupit devant lui.
 @Steve: Non. Ça veut dire qu'on n'a plus besoin de se cacher.
 Au-dessus d'eux, dans l'escalier de service, Ben s'arrête une seconde en voyant les fils disparaître. Il porte la main à sa tête pour retirer une casquette qu'il n'a plus. Le geste reste quand même. Puis il continue de descendre.
-Peggy emmène James vers l'ascenseur. Steve monte l'escalier dans l'autre sens. Vers le toit.
+Peggy emmène James vers l'ascenseur. Steve monte l'escalier dans l'autre sens. Vers le toit. Il s'arrête une seconde dans la cuisine. Mjolnir est sur la table, à côté des assiettes. Il le prend.
 = EXT. WATCHTOWER — TOIT — CONTINU
 Le vent. Le ciel blanc. Au-dessus des nuages, des formes immenses commencent à se dessiner, translucides, géométriques, si grandes qu'on ne sait pas où elles commencent.
 Doom ne les regarde pas. Il regarde Owen.
@@ -143,24 +136,28 @@ Doom le regarde encore une seconde. Il n'aime pas cette réponse. Il ne sait pas
 @Sam: De tout. On a le temps.
 Doom comprend qu'on se moque de lui. Il ne semble pas vexé.
 @Doom: Vous n'en avez aucun. Mais je vous écoute.
+@Shuri: (radio, tout bas) Il nous faut vingt minutes. Pas une de moins.
 Il lève la main.
 — Namor attaque le premier. Il saute, les ailes de ses chevilles battant l'air, le poing levé. Doom ne bouge pas. Aux trois coins du toit, les sorcières encapuchonnées psalmodient, à genoux devant les signes qu'elles ont tracés à la craie. Un cercle de runes s'allume autour de Doom. Namor le traverse et ressort de l'autre côté du toit, comme s'il avait sauté dans une piscine vide. Il s'écrase contre une antenne.
 — Magneto lève la main vers l'armure. Il cherche le métal. Il le trouve. Il serre. L'armure ne plie pas : elle sonne, comme une cloche, et c'est Magneto qui recule, du sang au nez.
 @Doom: Ce métal vient d'un univers qui n'existe plus. Il n'écoute plus personne. (un temps) Tu devrais comprendre, Lehnsherr.
 Magneto baisse la main.
-— Shang-Chi lance ses anneaux. Ils filent, s'enroulent autour de Doom. Doom prononce un mot. Les anneaux s'arrêtent dans l'air, tremblent, puis repartent vers Shang-Chi, qui les rattrape de justesse.
-@Doom: Des anneaux qui parlent à ce qui est au-delà. Je les ai entendus aussi.
-— Gambit et Yelena ensemble. Gambit lance une poignée de cartes, Yelena court sous les explosions. Elle arrive au contact. Un couteau, deux, trois. Ils glissent sur l'armure. Doom la saisit par le col et la lance vers Walker. Ils tombent ensemble.
-@Walker: (sous Yelena) On progresse.
 — Diablo se téléporte, encore et encore, tout autour de Doom. Un coup de pied, disparu. Un coup de poing, disparu. Il gagne trois secondes. Puis Doom le saisit au vol par la queue, sans même regarder.
 @Doom: Tu pries beaucoup, mutant. Pour qui ?
 @Diablo: Pour vous aussi, mein Herr.
 Doom le lâche. Diablo roule sur le toit.
 @Doom: Le fantôme de Loki. Pourquoi es-tu encore là, Rogers ?
 @Steve: Parce que vous êtes encore là.
+Il lance Mjolnir. Le marteau traverse le cercle de runes comme s'il n'existait pas. Doom lève la main par réflexe et l'attrape.
+Le marteau l'entraîne. Son bras plie. Son genou touche le béton. Pour la première fois, Doom est à genoux, la main clouée au sol sous un marteau qu'il ne peut pas soulever.
+@Doom: (les dents serrées) Un marteau qui juge. Une superstition d'Asgard.
+@Steve: Alors pourquoi vous êtes à genoux ?
+Steve tend la main. Mjolnir s'arrache de la paume de Doom et revient dans la sienne. Doom se relève lentement. Il regarde son gant vide.
 Sam parle bas dans sa radio, sans quitter Doom des yeux.
-@Sam: (radio) Joaquin, côté est. Shang-Chi, reste à sa gauche. Yelena, recommence dans trente secondes, même si ça ne sert à rien. Surtout si ça ne sert à rien.
+@Sam: (radio) Joaquin, côté est. Shang-Chi, reste à sa gauche. Gambit, Yelena, dans trente secondes. Même si ça ne sert à rien. Surtout si ça ne sert à rien.
 @Yelena: (radio) C'est mon genre d'ordre.
+— Gambit et Yelena ensemble. Gambit lance une poignée de cartes, Yelena court sous les explosions. Elle arrive au contact. Un couteau, deux, trois. Ils glissent sur l'armure. Doom la saisit par le col et la lance vers Walker. Ils tombent ensemble.
+@Walker: (sous Yelena) On progresse.
 — Joaquin tourne autour du toit, très vite, des boucles serrées, toujours entre Doom et la façade nord. La façade où se trouve l'escalier de service.
 Doom lève les yeux vers lui. Il le suit un instant. Puis son regard glisse vers la façade nord. Vers les fenêtres de l'escalier. Derrière l'une d'elles, une silhouette passe. Un bras de pierre orange. Ben.
 Doom tourne la tête.
@@ -177,9 +174,10 @@ Doom la regarde longtemps. Derrière lui, la fenêtre de l'escalier est vide, ma
 Il lève la main. Mystique est projetée en arrière. En roulant sur le béton, elle reprend sa peau bleue.
 @Doom: Joli. Inutile. Mais joli.
 Il ne regarde plus la façade nord.
+@Shuri: (radio) La moitié est en bas. Dix minutes.
 — Bucky avance seul vers Doom, le bras de métal serré. Doom tend deux doigts. Des runes s'allument sur le bras de Bucky. Le bras se retourne contre lui, sa main de métal se referme sur sa propre gorge.
 @Doom: Ton bras a eu beaucoup de maîtres, sergent. Il en accepte un de plus.
-Bucky tombe à genoux, étouffé par sa propre main. Steve se jette sur lui, attrape le poignet de métal à deux mains, tire de toutes ses forces. Les doigts se desserrent, un par un.
+Bucky tombe à genoux, étouffé par sa propre main. Steve lâche le marteau et se jette sur lui, attrape le poignet de métal à deux mains, tire de toutes ses forces. Les doigts se desserrent, un par un.
 Doom les regarde faire avec une curiosité sincère.
 @Doom: Deux hommes d'un autre siècle, qui se ramassent l'un l'autre dans une ruelle de Brooklyn. Le monde finit, et vous en êtes encore là.
 @Steve: (haletant) On gagnait, des fois.
@@ -195,28 +193,26 @@ Steve se fige. Bucky aussi.
 @Shang-Chi: Trouvé quoi ?
 @Strange: La seule issue. J'ai vu quatorze millions d'avenirs, autrefois. Aujourd'hui, j'ai beau regarder, il n'en reste qu'un. Et il passe par lui.
 @Clea: Il avait provoqué une incursion. Je l'ai emmené la réparer. Nous sommes arrivés trop tard. Puis à la suivante, trop tard. Toujours trop tard. Victor, lui, était déjà là.
-@Steve: Contre Thanos, c'est vous qui avez ouvert les portails. Je vous ai vu.
 @Strange: J'ai déjà donné une pierre d'infinité pour sauver une seule vie, Capitaine. Je sais ce que ça coûte de tout miser sur une seule issue. Je le refais.
 Il referme les mains. Le bouclier orange disparaît. Il ne se bat plus. Il retourne à côté d'Owen, comme un garde.
 Sur une radio, une voix : Shuri.
 @Shuri: (radio) Ils sont presque tous en bas. Il nous faut encore deux minutes.
 Sam se tourne vers Thor.
 @Sam: Maintenant.
-Thor fait un pas en avant. Il lève Stormbreaker. Ce qu'il reste de la Force d'Odin remonte dans son bras, faiblement, comme une braise qu'on souffle. Mjolnir tourne autour de lui une dernière fois.
+Thor fait un pas en avant. Il lève son bras de bois. Ce qu'il reste de la Force d'Odin remonte dans l'écorce, faiblement, comme une braise qu'on souffle. Au bout, la lame de Stormbreaker s'allume.
 @Thor: Pour mon frère, qui tient l'arbre que vous attendez de voir tomber.
 Il frappe.
 Un éclair, plus gros que la Watchtower, s'abat sur le toit. Il frappe Doom de plein fouet. Le toit explose. Les vitres de toute la rue éclatent.
 Quand la fumée se dissipe, Doom est toujours debout. Un genou plié. Une fissure dans le masque. C'est tout.
 Il se redresse.
 @Doom: Je savais que tu garderais celui-là.
-Thor tombe à genoux. Plus rien ne brille en lui. Mjolnir tombe à côté, lourd, ordinaire.
-Thor tend la main. Il referme les doigts sur le manche. Il tire. Mjolnir ne bouge pas.
-Il tire encore. Rien. Le marteau reste collé au béton, comme s'il pesait une planète.
+Thor tombe à genoux. Plus rien ne brille en lui. Son bras de bois craque, grisonne, se fend comme une branche morte. La lame de Stormbreaker s'éteint.
+Il essaie de lever le bras. Le bois ne répond plus. Il pèse comme un tronc.
 Thor le fixe de son seul œil. Il ne comprend pas. Puis il comprend.
-@Thor: (tout bas, au marteau) J'ai laissé mourir un monde. Tu as raison.
-@Doom: Il t'a jugé. Plus vite que je ne pensais.
+@Thor: (tout bas) J'ai laissé mourir un monde, Père. Tu as raison.
+@Doom: Ton bras t'a jugé. Plus vite que je ne pensais.
 Au bord du cercle d'Owen, posé sur le béton, le manche tourné vers Thor : le marteau noir des racines.
-@Doom: L'autre t'attend.
+@Doom: Je te l'avais dit. Celui-ci t'attend.
 Thor détourne la tête.
 Derrière Doom, la bâche près de l'antenne glisse. Une forme se lève. Trois mètres. Une armure grise et verte, rivetée, forgée dans le château de pierre. Un masque de métal à l'image de celui de Doom, trop petit pour la tête qu'il cache.
 Elle fait un pas. Le toit tremble.
@@ -239,27 +235,9 @@ Il baisse le poing. Il ne frappe pas.
 @Banner: Va-t'en, Thor. À New York, j'ai failli tuer un gamin en costume rouge et bleu. Je ne frapperai plus jamais quelqu'un qui ne peut pas se défendre.
 Sam attrape Thor par le bras.
 @Sam: (radio) Le hangar, on vous envoie Thor. Je suis juste derrière. Thor, va. Va !
-Thor se relève. Il recule vers la porte du toit, s'appuyant sur Stormbreaker comme sur une canne. Doom le regarde partir.
+Thor se relève. Il recule vers la porte du toit, son bras mort traînant sur le béton. Doom le regarde partir.
 @Doom: (aux sorcières) Un dieu qui recule. Retenez ça aussi.
 Il se détourne. Ça ne l'intéresse pas.
-Walker et Red Guardian, eux, ne fuient pas. Ils ont vu ce que tout le monde a compris : sans Owen, Doom n'a rien. Ils foncent vers lui, de deux côtés à la fois.
-@Walker: Le petit ! On prend le petit !
-Owen les voit arriver. Il panique. Il lève les mains, comme on se protège d'un coup.
-De l'autre côté de la rue, la tour voisine, soixante étages de verre et d'acier, s'arrache du sol. Ses fondations sortent de terre dans une pluie de bitume. Elle monte. Elle bascule au-dessus de la Watchtower, à l'horizontale, et cache le ciel.
-@Shuri: (radio, la voix blanche) Ce truc pèse… je n'ai même pas de chiffre.
-Owen ferme les yeux. Il lâche.
-La tour tombe sur le toit.
-Une ombre verte jaillit sous elle. Banner. Il plante les pieds dans le béton, qui se fend jusqu'au trentième étage, et il la reçoit sur les épaules.
-La tour s'arrête. À trois mètres au-dessus de Steve, de Yelena, de Walker, de Red Guardian, de tous ceux qui sont encore sur le toit.
-Banner hurle. Ses genoux plient. Ils ne cèdent pas.
-@Banner: (entre ses dents) Victor !
-Doom pose la main sur l'épaule d'Owen.
-@Doom: Owen. Regardez-moi. Personne ne vous touchera. Remettez-la.
-Owen rouvre les yeux. Il tremble. La tour s'élève, quitte les épaules de Banner, retourne au-dessus de la rue et redescend sur ses fondations, doucement, comme si rien ne s'était passé. Une seule vitre tombe et se brise.
-Banner tombe à genoux. Il respire comme un homme qui a porté une montagne.
-Walker le regarde. Il ne comprend plus de quel côté est ce type.
-@Red Guardian: (tout bas) Il nous a sauvés.
-@Doom: (sans se retourner) Ne touchez plus jamais à Owen. La prochaine fois, je ne l'arrêterai pas.
 = EXT. WATCHTOWER — TOIT — CONTINU
 Le ciel est entièrement blanc, maintenant. Plus de bleu. Les formes immenses sont presque nettes. On ne peut pas les regarder longtemps.
 Le combat s'est arrêté tout seul. Personne n'a plus la force de frapper.
@@ -275,9 +253,7 @@ Steve s'accroupit à côté d'Owen. Les deux hommes face à face.
 @Owen: Il en faut bien un.
 Steve ne trouve rien à répondre à ça.
 @Steve: Vous n'êtes pas obligé de l'aider.
-@Owen: Vous savez combien de temps je suis resté seul ? Là où il n'y avait plus rien ?
-@Steve: Non.
-@Owen: Moi non plus. Il n'y avait plus de temps. Juste moi. J'ai parlé tout seul. J'ai chanté. J'ai oublié des chansons.
+@Owen: Vous savez combien de temps je suis resté seul, là où il n'y avait plus rien ? (un temps) Moi non plus.
 @Owen: Et un jour, il est arrivé. Il m'a dit mon nom. Je l'avais oublié.
 @Owen: Il m'a promis que je reverrais Marsha. (un temps) J'ai lâché sa main, une fois. Je lâcherai pas la sienne.
 Il regarde Steve. Il a les yeux mouillés.
@@ -332,7 +308,7 @@ Dans toute la tour, en même temps, chaque ampoule, chaque réacteur, chaque asc
 Reed fixe un écran. Une courbe dépasse encore toutes les autres.
 @Reed: Ça ne suffit pas. Le Radeau, il ne le voit plus. Mais dès qu'America ouvre, il verra la porte.
 @Shuri: Il nous faut plus de bruit. Beaucoup plus.
-Thor détache sa sangle. Il pose Stormbreaker sur son siège, avec soin, comme on couche un enfant, et serre la sangle par-dessus.
+Thor détache sa sangle. De sa main de chair, il casse une petite branche au bout de son bras mort. Il la pose sur son siège, avec soin, comme on couche un enfant, et serre la sangle par-dessus.
 @Sam: Thor. Assieds-toi.
 @Thor: Il vous faut un orage. Et là-haut, il y a des choses qui effacent des mondes. Personne ne les a jamais frappées.
 @Sam: Personne ne peut.
@@ -350,8 +326,8 @@ Thor le regarde. Ce garçon qui sourit trop poliment.
 @Bob: Je pensais que vous saviez.
 Thor éclate de rire. Le premier depuis des semaines.
 @Shuri: (aux écrans, la voix serrée) Dix passagers. La coque tient. Les calculs tiennent.
-Sam se lève. Il serre la main unique de Thor. Longtemps.
-@Thor: Construis-leur quelque chose, Sam. Un endroit où mon frère pourra venir, un jour.
+Sam se lève. Il serre la main de Thor, celle qui est encore de chair. Longtemps.
+@Thor: Construis-leur quelque chose, Sam. (il montre la branche) Et plante ça. Il faudra un arbre, là-bas, pour que mon frère puisse venir un jour.
 @Thor: (à tous) Laissez les deux places vides. Que quelqu'un, là-bas, se souvienne qu'il en manquait deux.
 Shuri rouvre la porte. Ils sortent de la coque. Elle la referme derrière eux. Dans le hangar, Red Guardian les voit passer. Il attrape Bob par le bras.
 @Red Guardian: Mon garçon… qu'est-ce que tu fais ?
@@ -365,19 +341,21 @@ Tout le monde se retourne. Steve. Bucky. Yelena, qui soutient Walker. Namor, à 
 @Yelena: Bob ? Qu'est-ce que tu fais là ? Tu devrais être…
 @Bob: Je sais.
 Elle comprend. Elle ne dit plus rien.
-Thor marche jusqu'à Mjolnir, toujours là où il est tombé. Il referme la main sur le manche. Il tire. Rien.
-@Doom: (sans se retourner) Toujours pas.
+Steve s'avance. Il tend Mjolnir à Thor.
+@Steve: Prends-le.
+@Thor: Non. Il est où il doit être. (un temps) Toi, tu restes en bas. Tu auras encore besoin de te battre.
+@Doom: (sans se retourner) Ton bras est mort, fils d'Odin. Tu n'as plus rien à tenir.
 Thor se tourne vers le marteau noir, au bord du cercle d'Owen. Il s'approche.
 @Steve: Thor. Non.
 @Doom: Prends-le. Il est fait pour toi, maintenant. Pour ceux qui savent qu'ils ne sont plus dignes de rien.
-Thor s'agenouille. Il referme la main sur le manche noir. Il tire.
+Thor s'agenouille. Il referme sa main de chair sur le manche noir. Il tire.
 Le marteau ne bouge pas.
 Il tire plus fort. Les veines de son cou ressortent. Rien. Le marteau de l'indigne reste collé au toit.
 Un silence.
 Thor regarde sa main. Puis le marteau noir. Puis, doucement, il se met à rire. Un rire qui monte, énorme, qui roule sur tout le toit.
 Doom se retourne enfin.
 @Thor: Il ne veut pas de moi. (il rit) Tu entends, Victor ? Il ne veut pas de moi !
-Il se relève et tend la main, sans regarder. Mjolnir s'arrache du béton et vient se loger dans sa paume, dans un coup de tonnerre qui fait trembler toute la ville.
+Il rit encore. Et dans le bois mort de son bras, quelque chose craque. Pas une fissure : un bourgeon. Une feuille sort de l'écorce grise. Verte. Puis une autre. Le bois reprend sa couleur, de l'épaule jusqu'aux doigts. Les doigts se referment. Au bout, la lame de Stormbreaker se rallume, dans un coup de tonnerre qui fait trembler toute la ville.
 @Bucky: (un souffle) Il est digne.
 @Thor: (à Doom) Tu t'es trompé de marteau.
 À côté de lui, Bob ferme les yeux. La lumière monte en lui : de l'or, éblouissant, la lumière du Sentry, celle qu'il a toujours eu peur de montrer. Et derrière lui, son ombre s'étend : le Néant, immense, qui pour une fois ne lui fait plus peur. Les deux ensemble. Enfin d'accord.
@@ -425,7 +403,7 @@ Elle ouvre les yeux. Elle le voit.
 @America: …C'est qui, lui ?
 @Scott: (à bout de souffle) Le prof. Avec quarante ans de moins. Je peux expliquer. Enfin, non.
 @Charles: (il touche son visage) J'avais oublié cet homme-là. (un temps) Il faisait beaucoup d'erreurs.
-Ben pose sa grosse main de pierre sur le siège de Bob, vide. À côté, le siège de Thor, avec Stormbreaker attaché dessus.
+Ben pose sa grosse main de pierre sur le siège de Bob, vide. À côté, le siège de Thor, avec la petite branche attachée dessus.
 Deux places vides.
 Un long silence. Personne ne sait quoi faire de ses mains.
 Sam sort la liste de sa poche. Il la retourne. Au dos, il n'y a rien. Il la regarde quand même.
@@ -443,7 +421,7 @@ Tout le monde se tourne vers Charles. Il a les yeux fermés.
 @Charles: Erik. (un temps) Et des milliards d'autres. Je les ai tous entendus. (il rouvre les yeux) On a le temps. Je vais commencer.
 = EXT. CIEL AU-DESSUS DE NEW YORK — CONTINU
 Thor et Bob montent. Plus haut que les nuages. Plus haut que le ciel blanc. Les formes des Beyonders sont si grandes qu'on ne voit pas où elles finissent.
-Thor frappe. Ce n'est plus la Force d'Odin : c'est Mjolnir, qui l'a jugé digne, et sa propre vie, qu'il brûle d'un seul coup. L'éclair entre dans une des formes. Pour la première fois, quelque chose se fend dans leur géométrie : une ligne noire.
+Thor frappe. Ce n'est plus la Force d'Odin : c'est son bras vivant, qui l'a jugé digne, et sa propre vie, qu'il brûle d'un seul coup. L'éclair entre dans une des formes. Pour la première fois, quelque chose se fend dans leur géométrie : une ligne noire.
 Bob s'y jette, or et nuit à la fois. La forme se brise comme du verre. Des éclats gris pleuvent sur Manhattan, gros comme des immeubles, et s'effacent avant de toucher le sol.
 Sur le toit, tout le monde lève la tête.
 @Walker: Ils les touchent…
@@ -460,8 +438,8 @@ Thor est seul. Le gris monte le long de son bras. Il frappe une dernière fois, 
 @Thor: Attends-moi, Robert. C'est toi qui paies.
 Un éclair blanc. Puis plus rien.
 Silence.
-Très haut, un point rouge tombe à travers les nuages, en feu. Mjolnir. Il traverse le ciel et se plante dans le toit de la Watchtower, à un mètre de Steve. Un cratère.
-Steve le regarde. Il pose la main sur le manche. Il pourrait le soulever. Il ne le fait pas.
+Très haut, quelque chose descend à travers les nuages. Lentement. Une feuille. Verte. La dernière couleur du ciel.
+Elle se pose sur le toit, aux pieds de Steve. Il la ramasse. Il la glisse dans la poche de sa chemise.
 Yelena fixe le ciel vide.
 @Yelena: (la voix cassée) Idiot.
 Namor baisse la tête, comme devant un roi.
@@ -489,7 +467,7 @@ Puis le son. Les sirènes s'arrêtent. Le vent s'arrête.
 Doom pose la main sur l'épaule d'Owen.
 @Doom: Maintenant.
 Owen ferme les yeux. Autour de lui, sur le toit, un cercle de trois mètres garde ses couleurs. Un petit cercle de couleurs, de béton ordinaire, au milieu d'un monde qui s'efface.
-Doom fait un pas et entre dans le cercle. Strange, Clea, les trois sorcières et Banner y entrent derrière lui, sans un mot. Banner en dernier. Il se retourne une seconde vers Mjolnir, planté dans le toit. Puis il baisse les yeux.
+Doom fait un pas et entre dans le cercle. Strange, Clea, les trois sorcières et Banner y entrent derrière lui, sans un mot. Banner en dernier. Il se retourne une seconde vers Steve, Mjolnir à la main. Puis il baisse les yeux.
 Au-dessus de lui, les Beyonders s'arrêtent. Quelque chose dans leur géométrie change. Ils regardent. Peut-être.
 Doom lève les deux mains vers eux.
 Leur lumière se plie. Elle descend vers lui en spirale, comme de l'eau vers un siphon. Elle passe dans ses gants, ceux que Banner a dessinés, puis dans ses bras, dans le masque fissuré. Le masque se répare.
@@ -503,7 +481,7 @@ Doom tourne la tête vers eux. Sa voix est différente. Plus calme. Immense.
 @Steve: Chez moi, celui qui choisit se met en dernier. (un temps) Toi, tu t'es mis en premier.
 Doom le regarde. Longtemps.
 @Doom: Tu es le seul ici que je n'ai jamais vu venir, Rogers.
-Steve ne répond pas. Devant un homme qui vient d'avaler des dieux, il tourne le dos. Il marche vers l'escalier. Il rentre chez lui. Bucky le suit, sans un mot.
+Steve ne répond pas. Il pose Mjolnir sur le béton, debout, le manche vers le ciel. Devant un homme qui vient d'avaler des dieux, il tourne le dos. Il marche vers l'escalier. Il rentre chez lui. Bucky le suit, sans un mot.
 Le blanc arrive.
 = INT. WATCHTOWER — QUARTIERS DE STEVE — CONTINU
 La petite cuisine de service. Il n'y a plus de bruit dehors.
@@ -541,7 +519,7 @@ Un bruit. Le premier bruit de ce monde.
 Dans le ciel, une étoile de lumière s'ouvre.
 Une coque noire et argent en tombe. Elle frappe le sol, rebondit, glisse sur cent mètres dans la poussière, et s'arrête au pied de la colline.
 Doom lève lentement la tête.
-La porte de la coque s'ouvre en grinçant. De la fumée. Puis une silhouette, qui sort en titubant, le bouclier au bras. Sam. Derrière lui, Reed. Puis Cyclope, qui porte dans ses bras un Charles Xavier de quarante ans. Puis Ben, qui porte Stormbreaker dans ses deux bras, comme on porte quelqu'un.
+La porte de la coque s'ouvre en grinçant. De la fumée. Puis une silhouette, qui sort en titubant, le bouclier au bras. Sam. Derrière lui, Reed. Puis Cyclope, qui porte dans ses bras un Charles Xavier de quarante ans. Puis Ben, qui porte dans ses deux mains de pierre la branche de Thor, comme on porte quelqu'un.
 Doom se lève.
 Pour la première fois du film, il ne dit rien. Il n'avait pas prévu ça.
 Reed lève les yeux vers lui. Il ne dit rien non plus.

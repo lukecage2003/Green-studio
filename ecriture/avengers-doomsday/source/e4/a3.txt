@@ -142,13 +142,17 @@ Il pose un verre. Il regarde Steve.
 @Steve: Tu restes où ?
 @Bucky: Là où il y a mon assiette.
 Peggy ne se retourne pas. Mais elle a arrêté de laver.
-On frappe. Steve ouvre. Thor, dans le couloir, trop grand pour la porte. La manche droite vide.
+On frappe. Steve ouvre. Thor, dans le couloir, trop grand pour la porte. Son bras droit est en bois, la hache au bout ; il la tient baissée pour ne pas rayer le mur.
 @Thor: Mon frère te répond.
 @Steve: Entre.
 @Thor: Non. C'est court. (un temps) Le fil ne se coupe pas. Il se donne. Une fois. À une seule chose. Ce que tu toucheras laissera sa trace ici, et partira sans elle.
 @Steve: Et nous ?
 @Thor: Tout le monde vous verra. Toi. Ta femme. Ton fils. (un temps) Il a dit que tu le ferais quand même. Que c'était pour ça qu'il t'avait caché.
-Thor s'en va. Il retourne au pied de l'arbre, monter la garde près de son frère. Steve referme la porte. Il garde la main sur la poignée.
+Thor décroche Mjolnir de sa ceinture. Il le tend à Steve, par-dessus le seuil.
+@Thor: Depuis Jane, il n'est jamais vraiment revenu vers moi. Il cherchait quelqu'un. (un temps) Il t'a déjà choisi une fois.
+@Steve: Je ne m'en servirai pas contre des gens.
+@Thor: Alors garde-le pour ce qui n'en est pas.
+Thor s'en va. Il retourne au pied de l'arbre, monter la garde près de son frère. Steve referme la porte. Il garde la main sur la poignée. Dans l'autre, le marteau d'un dieu.
 Derrière lui, Peggy s'essuie les mains. Elle a tout entendu.
 @Peggy: Onze ans.
 @Steve: Onze ans et quatre mois.

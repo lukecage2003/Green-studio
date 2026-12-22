@@ -24,9 +24,6 @@ Un silence. Shuri s'est mise en garde.
 @Shuri: Le Wakanda en prendra cinq cent mille. Plus, s'il le faut.
 Namor, à la porte. Personne ne l'a entendu entrer.
 @Namor: Talokan en prendra autant. Sous l'eau, il y a de la place pour ceux qu'on ne veut pas ailleurs.
-@Reed: Et New York ?
-@Sam: (arrivant) New York a déjà accueilli pire.
-Reed regarde la carte. Les points rouges. Trois camps : New York, le Wakanda, Talokan.
 @Reed: Alors on y va.
 = EXT. TERRE DES X-MEN — L'ÉVACUATION — JOUR
 Un hôpital de Boston, sur l'autre Terre. Le ciel au-dessus, c'est la nôtre, la tête en bas.
@@ -101,7 +98,7 @@ Puis il disparaît, avec les deux derniers enfants.
 = INT. LA CITADELLE, AU-DELÀ DU TEMPS — CONTINU
 Le trône. Les branches de lumière vertes qui montent tout autour. Beaucoup sont éteintes. Plus qu'avant.
 Loki, assis. Le visage tiré. Devant lui, sans un bruit, une branche se ternit, puis une autre.
-Au pied du trône, Thor, assis sur une marche, Stormbreaker sur les genoux. Il est là depuis des semaines. Il ne s'est pas rasé. Le bandeau sur son œil, la manche vide.
+Au pied du trône, Thor, assis sur une marche, son bras de bois posé sur les genoux. Il est là depuis des semaines. Il ne s'est pas rasé. Le bandeau sur son œil. Sur l'écorce, la mousse a commencé à pousser.
 @Loki: Ils ont besoin de toi.
 @Thor: Toi aussi.
 @Loki: Moi, j'ai besoin que tu arrêtes de me regarder comme si j'allais tomber.
@@ -117,7 +114,7 @@ Thor se lève.
 = EXT. TERRE DES X-MEN — L'ÉVACUATION — CONTINU
 Le tonnerre. Pas dans le ciel : partout.
 Une colonne de lumière s'abat au milieu de la rue. Quand elle disparaît, THOR est là, un genou à terre.
-Le bus scolaire tombe. Thor tend son unique main. Mjolnir file de nulle part, frappe le dessous du bus, le retient. Le bus redescend doucement sur ses quatre roues. La porte s'ouvre. Des enfants en sortent en pleurant.
+Le bus scolaire tombe. Thor plante son bras de bois dans le bitume. Des racines jaillissent de la chaussée, s'enroulent autour du bus, le rattrapent à un mètre du sol et le reposent doucement sur ses quatre roues. La porte s'ouvre. Des enfants en sortent en pleurant.
 Steve regarde Thor.
 @Steve: Tu as pris ton temps.
 @Thor: J'étais occupé à être un dieu. C'est plus long qu'on croit.
@@ -126,7 +123,7 @@ Thor regarde Stormbreaker. Il fixe le ciel, l'autre Terre, la nôtre.
 @Thor: Un.
 @Steve: Ça ne suffira pas.
 @Thor: Un seul. Mais très grand.
-Thor lève Stormbreaker vers le ciel. Mjolnir tourne autour de lui, seul, comme une lune. La Force d'Odin passe dans son corps : ses veines s'allument, l'orbite vide sous le bandeau brille à travers le tissu.
+Thor lève Stormbreaker vers le ciel. La Force d'Odin passe dans son corps : ses veines s'allument, l'écorce de son bras brille de l'intérieur, l'orbite vide sous le bandeau brille à travers le tissu.
 Le ciel se fend. Une colonne d'arc-en-ciel s'ouvre entre les deux Terres. Pas un pont étroit : un fleuve de lumière, large comme une ville.
 @America: (radio, au loin, incrédule) Ah, ok. Lui, il triche.
 Des milliers de gens s'y engouffrent. Puis des dizaines de milliers.
@@ -136,7 +133,7 @@ Thor tient. Ses genoux plient. Le sang coule de sa bouche. Il tient.
 @Thor: (entre ses dents) Plus vite. Je ne suis pas éternel. Plus maintenant.
 Steve court vers les immeubles, vers ceux qui restent. Sam plonge dans le fleuve de lumière avec deux familles accrochées à ses bras.
 Le temps passe. Le soleil tourne. La colonne de lumière faiblit. Les villes, de l'autre côté, se vident. Pas toutes.
-Quand Thor baisse enfin les bras, il tombe face contre le bitume. Mjolnir tombe à côté de lui.
+Quand Thor baisse enfin les bras, il tombe face contre le bitume. Son bras de bois craque sur le sol.
 Steve le relève.
 @Thor: Combien ?
 @Steve: Beaucoup.
@@ -171,7 +168,16 @@ Cyclope pousse le fauteuil de Charles vers le portail. Charles se retourne une d
 Le vide. Le silence. L'endroit où le haut et le bas s'inversent.
 Magneto flotte seul, comme dans le prologue. Mais cette fois, sa Terre est sous lui.
 Il tend la main vers le bas. Il ferme les yeux. Il sent le métal d'une planète entière. Ses villes vides. Ses ponts. Ses voitures abandonnées. Le cylindre, sous le manoir.
-@Magneto: (pour lui seul) Pas une de plus.
+Et, quelque part en Pologne, une vieille grille de fer, rouillée, que personne n'a jamais fondue. Ses doigts tremblent.
+@Magneto: (pour lui seul) J'avais quatorze ans. Ils ont fermé cette grille entre ma mère et moi. J'ai tordu le métal. Pas assez.
+Un temps.
+@Magneto: Pour dire le Kaddish, il faut être dix. Ce jour-là, il ne restait personne pour le dire.
+Ses lèvres bougent. Les mots reviennent, ceux d'un garçon de quatorze ans.
+@Magneto: Yitgadal v'yitkadash sh'mé rabba…
+Il dit la prière des morts jusqu'au bout. Seul. Pour des milliards de gens qui n'auront personne pour la dire. La dernière phrase, il la dit plus lentement.
+@Magneto: Celui qui fait la paix dans les hauteurs… qu'Il la fasse sur nous.
+Il regarde autour de lui. Il est dans les hauteurs. Il n'y a personne d'autre.
+@Magneto: Pas une de plus.
 Il serre le poing.
 Sous lui, sa Terre devient blanche. Pas d'explosion. Pas de bruit. Le manoir, le parc, le continent, l'océan. Blanc, puis rien.
 L'onde arrive. Elle le frappe de plein fouet, comme la première fois. Elle le projette vers l'autre ciel. Vers nous.
