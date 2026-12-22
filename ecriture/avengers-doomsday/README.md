@@ -12,8 +12,8 @@ Texte de démonstration écrit à titre personnel, sans but commercial. Les pers
 | `pdf/Avengers-Doomsday-scenario-final-v20.pdf` | Le scénario complet, dans sa dernière version. |
 | `pdf/Avengers-Doomsday-dossier-final-v18.pdf` | Le dossier final de travail : les moments qui marquent, les coupes, le minutage, les personnages, les douze places, la continuité, les changements et les décisions. |
 | `pdf/Avengers-Secret-Wars-scenario-v4-2h50.pdf` | Le scénario complet de *Secret Wars*, v4 : cinq actes et la scène post-générique, 2 h 50 avec titre et générique. T'Challa vient de la même Terre que Reed : le Wakanda y vivait caché, il a étudié à l'étranger avec Reed et Victor ; le dernier soir, il est sorti du Wakanda pour aller aider Reed, et c'est pour ça qu'il est le seul survivant. |
-| `pdf/Avengers-Secret-Wars-sequencier-v2.pdf` | Le séquencier de *Secret Wars* (étape 5) : les 54 séquences détaillées en temps forts, avec les répliques qui donnent le ton et ce que chaque scène change. C'est une proposition à valider avant l'écriture. |
-| `pdf/Avengers-Secret-Wars-plan-scene-par-scene-v8.pdf` | Le plan scène par scène de *Secret Wars* (étape 4) : 54 scènes en cinq actes et une scène post-générique, avec le minutage visé (≈ 2 h 50) et les fils tenus. C'est une proposition à valider. |
+| `pdf/Avengers-Secret-Wars-sequencier-v3.pdf` | Le séquencier de *Secret Wars*, mis à jour sur le scénario v4 : les 97 scènes regroupées en 31 séquences, avec leurs temps forts et ce que chaque séquence fait avancer. |
+| `pdf/Avengers-Secret-Wars-plan-scene-par-scene-v9.pdf` | Le plan scène par scène de *Secret Wars*, mis à jour sur le scénario v4 : 97 scènes en cinq actes et une scène post-générique, avec le minutage mesuré de chacune et les fils tenus (Young Avengers, T'Challa, Bob, le Radeau…). |
 | `pdf/Avengers-Secret-Wars-roadmap-v17.pdf` | La roadmap v17 de la suite, *Avengers : Secret Wars* : toutes les décisions validées, la bible de Battleworld et la police des Gobelins, Sentry à la place de Thanos, la confrontation Reed et Doom, T'Challa roi des morts, le plan de Reed et T'Challa avec le rôle de chaque personnage, une trame en cinq actes, les sacrifices et les points à valider. Ce qui n'a pas été décidé par l'auteur est marqué « proposition ». |
 | `pdf/archives/` | Toutes les versions précédentes, étape par étape (audit, bible, plan, rapports, anciennes versions du scénario). |
 
@@ -28,7 +28,7 @@ Texte de démonstration écrit à titre personnel, sans but commercial. Les pers
   - toute autre ligne : action.
 - `source/gen_full.py` : assemble les deux parties dans `full.html`, le scénario complet.
 - `source/presentation.html` : la source du dossier de présentation.
-- `source/roadmap17.html` : la source de la roadmap v17 de *Secret Wars* ; `source/sw_plan.py` génère `source/sw_plan.html`, le plan scène par scène, et `source/sw_seq.py` génère `source/sw_seq.html`, le séquencier (les versions précédentes sont dans `pdf/archives/`).
+- `source/roadmap17.html` : la source de la roadmap v17 de *Secret Wars* ; `source/sw_docs/build_docs.py` génère, à partir de `plan_data.py`, `seq_data.py` et des minutages de `source/sw_timing.json`, le plan (`source/sw_plan.html`) et le séquencier (`source/sw_seq.html`) (les versions précédentes sont dans `pdf/archives/`).
 - `source/sw_e/a1.txt` à `a5.txt` : les cinq actes de *Secret Wars*, dans le même format, avec en plus `!! ` pour un carton ; `source/sw_script.py a1 a2 a3 a4 a5` les met en page dans `source/sw_scenario.html`.
 - `source/annexes/` : les sources HTML des documents de travail.
 - `outils/` : les scripts de modification (`e9.py` à `e38.py`), le calcul de la durée (`std.py`, `timing.py`) et la génération du dossier (`dossier.py`). Leurs chemins pointent vers l'ancien dossier de travail et sont à adapter avant de les relancer.
