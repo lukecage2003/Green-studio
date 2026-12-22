@@ -68,7 +68,7 @@ def build(out):
     h = ['<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Kit de production – Teasers animés</title>',
          '<link rel="stylesheet" href="../logo.css"><style>', css, '</style></head><body>']
     # Couverture
-    h.append(f'''<section class="cover"><div class="ck">KIT DE PRODUCTION · v6</div>
+    h.append(f'''<section class="cover"><div class="ck">KIT DE PRODUCTION · v7</div>
 <div class="cl">{logo("dd",150)}</div><div class="cl">{logo("sw",150)}</div>
 <div class="ct">Deux teasers façon blockbuster</div>
 <div class="cs">Analyse du teaser d'Infinity War · découpage plan par plan · prompts image et animation · fiches personnages · voix · musique · montage</div>
@@ -87,7 +87,7 @@ def build(out):
 <h2>Les outils</h2>
 <table class="ov"><tr><th>Étape</th><th>Outils courants</th><th>Ce qui compte</th></tr>
 <tr><td>Images</td><td>Nano Banana, Midjourney, Flux</td><td>Pouvoir joindre une image de référence pour garder le même visage.</td></tr>
-<tr><td>Animation</td><td>Kling, Hailuo (MiniMax), Runway, Veo, Seedance</td><td>Le mode « image vers vidéo ».</td></tr>
+<tr><td>Animation</td><td>Google Flow (Veo), Kling, Hailuo (MiniMax), Runway, Seedance</td><td>Le mode « image vers vidéo ».</td></tr>
 <tr><td>Voix</td><td>ElevenLabs (Voice Design)</td><td>Créer des voix <b>originales</b> à partir d'une description.</td></tr>
 <tr><td>Musique</td><td>Suno, ou un son tendance dans TikTok</td><td>Un morceau instrumental original.</td></tr>
 <tr><td>Montage</td><td>Moi, ou CapCut</td><td>Les minutages et cartons de ce kit.</td></tr></table>
@@ -110,6 +110,52 @@ def build(out):
 <li>Pas de clonage de voix d'acteurs ou de doubleurs : uniquement des voix créées de zéro.</li>
 <li>Les prompts sont en anglais parce que les outils le comprennent mieux. Les répliques restent en français.</li>
 <li>Les répliques marquées <span class="prop ok">VALIDÉ</span> ont été écrites pour le teaser de Doomsday et acceptées. Toutes les autres viennent des scénarios.</li></ul></section>''')
+    # Google Flow
+    KEY = {'dd': ['D01','D02','D06','D13','D15','D24','D25','D26','D27','D28'],
+           'sw': ['S03','S04','S07','S08','S16','S17','S18','S28','S29','S30']}
+    def first(t):
+        t = t.split('. ')[0].rstrip('.')
+        return t if len(t) < 90 else t[:87].rsplit(' ', 1)[0] + '…'
+    def budget(T, film):
+        rows, tot = [], 0
+        for sh in gen_shots(T):
+            k = sh[0] in KEY[film]
+            c = 2 * 20 if k else 3 * 10
+            tot += c
+            rows.append((sh[0], first(sh[4]), 'Fast' if k else 'Lite', 2 if k else 3, c, k))
+        return rows, tot
+    h.append("""<section class="pb"><h1>Faire le teaser avec Google Flow</h1>
+<p class="lead">Avec l'abonnement Google AI Pro, tu as tout ce qu'il faut : <b>Nano Banana</b> dans Gemini pour les images, et <b>Flow</b> (le modèle vidéo Veo) pour les animer. Un teaser complet tient dans les crédits d'un mois.</p>
+<h2>Ce que donne l'abonnement</h2>
+<table class="ov"><tr><th>Modèle dans Flow</th><th>Crédits par vidéo</th><th>Vidéos possibles par mois</th><th>Pour quoi</th></tr>
+<tr><td><b>Veo 3.1 Lite</b></td><td>10</td><td>environ 100</td><td>Les plans simples et les essais.</td></tr>
+<tr><td><b>Veo 3.1 Fast</b></td><td>20</td><td>environ 50</td><td>Les plans clés : visages, Doom, les grandes actions.</td></tr>
+<tr><td><b>Veo 3.1 Quality</b></td><td>100</td><td>environ 10</td><td>À garder pour refaire un seul plan qui compte beaucoup.</td></tr></table>
+<p>1 000 crédits par mois avec Google AI Pro. Ils ne se reportent pas au mois suivant. Les prix et la liste des modèles changent : vérifie dans Flow ce qui est proposé avant de commencer.</p>
+<h2>Les étapes</h2>
+<ol class="steps">
+<li><b>Les fiches personnages, dans Gemini.</b> Demande à Nano Banana chaque fiche de la page « Fiches personnages ». Garde la meilleure image de chacun : elle sert de référence pour tous ses plans.</li>
+<li><b>L'image de départ de chaque plan, dans Gemini.</b> Colle le prompt IMAGE du plan, puis le bloc STYLE du film, et joins la fiche du ou des personnages. Demande le format paysage 16:9.</li>
+<li><b>L'animation, dans Flow.</b> Crée un projet, choisis « Frames to Video » (vidéo à partir d'une image), mets l'image de départ et colle le prompt ANIMATION. Format 16:9. Si le modèle ne propose pas de partir d'une image, colle le prompt IMAGE puis le prompt ANIMATION.</li>
+<li><b>Ajoute toujours à la fin du prompt :</b> <code class="in">no dialogue, no speech, no music, no text, no subtitles</code>. Veo fabrique son propre son et peut faire parler les personnages : les voix viennent d'ElevenLabs et je fais le son au montage.</li>
+<li><b>Choisis la meilleure prise,</b> télécharge-la et nomme-la avec son numéro : <code class="in">D01.mp4</code>. Envoie-la-moi : le montage la met à sa place tout de suite.</li></ol>
+<p class="note">Les vidéos de Veo durent 8 s alors que nos plans en font 2 à 8. Ce n'est pas un problème : le montage garde le début. Pour un plan court, mets l'action importante dans les premières secondes, par exemple en ajoutant <code class="in">the action happens immediately</code> au prompt.</p>
+<h2>Les pièges</h2>
+<ul class="dots">
+<li><b>Les noms Marvel.</b> Flow peut refuser « Doom », « Thor » ou « Avengers ». Les prompts du kit décrivent les personnages sans les nommer : garde-les comme ils sont.</li>
+<li><b>Les visages.</b> Ne joins jamais la photo d'un acteur. Les visages viennent des fiches personnages, inventées.</li>
+<li><b>Le même personnage d'un plan à l'autre.</b> Repars toujours de la même fiche. Si un visage dérive, refais l'image de départ dans Gemini plutôt que la vidéo : une image coûte bien moins cher qu'une vidéo.</li>
+<li><b>Les plans à plusieurs personnages</b> (D11, D26, D30). Joins les fiches de chacun dans Gemini pour l'image de départ, puis anime-la normalement.</li>
+<li><b>Une prise ratée.</b> Change une seule chose dans le prompt à la fois : le mouvement, la lumière ou le cadrage.</li></ul></section>""")
+    for T, film, num, name in ((DD,'dd',1,'Doomsday'),(SW,'sw',2,'Secret Wars')):
+        rows, tot = budget(T, film)
+        nk = sum(1 for r in rows if r[5])
+        h.append(f'<section class="pb"><h1>Le budget Flow · {name}</h1><p class="lead">{len(rows)} plans à générer. Les {nk} plans clés en Veo Fast avec 2 essais, les autres en Veo Lite avec 3 essais. Total : <b>{tot} crédits</b>, soit un mois d\'abonnement{"" if num==1 else " (le mois suivant celui de Doomsday)"}.</p>')
+        h.append('<table class="ov"><tr><th>Plan</th><th>Ce qu\'on voit</th><th>Modèle</th><th>Essais</th><th>Crédits</th></tr>')
+        for sid, a, m, n, c, k in rows:
+            h.append(f'<tr><td><b>{sid}</b></td><td>{E(a)}</td><td>{"<b>Fast</b>" if k else "Lite"}</td><td>{n}</td><td>{c}</td></tr>')
+        h.append(f'<tr><td></td><td><b>Total</b></td><td></td><td></td><td><b>{tot}</b></td></tr></table>')
+        h.append('<p class="note">Ce budget prend tout le mois, sans marge. Commence par les plans clés : ce sont eux qui font le teaser. Si un plan simple réussit du premier coup, ne fais pas les autres essais : les crédits gardés serviront à refaire un plan clé. Si Veo Fast n\'est plus proposé, fais les plans clés en Lite avec 4 essais.</p></section>')
     # Analyse
     h.append("""<section class="pb"><h1>Ce qu'on apprend du teaser d'Infinity War</h1>
 <p class="lead">J'ai mesuré la vidéo que tu m'as envoyée : les coupes, le volume du son seconde par seconde et chaque réplique. Voici ce qui la rend efficace, et où on le reprend dans nos deux teasers.</p>

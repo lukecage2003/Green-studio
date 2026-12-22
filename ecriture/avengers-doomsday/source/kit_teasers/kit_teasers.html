@@ -56,7 +56,7 @@ ul.dots{padding-left:18px;margin:4px 0}ul.dots li{margin:0 0 4px}
 .prop.ok{background:#1f5f3a;color:#fff}
 
 </style></head><body>
-<section class="cover"><div class="ck">KIT DE PRODUCTION · v6</div>
+<section class="cover"><div class="ck">KIT DE PRODUCTION · v7</div>
 <div class="cl"><div class="logo dd" style="--s:150px"><div class="av">AVENGERS</div><div class="sw2"><div class="sub">DOOMSDAY</div><div class="rule"></div></div></div></div><div class="cl"><div class="logo sw" style="--s:150px"><div class="av">AVENGERS</div><div class="sw2"><div class="sub">SECRET WARS</div><div class="rule"></div></div></div></div>
 <div class="ct">Deux teasers façon blockbuster</div>
 <div class="cs">Analyse du teaser d'Infinity War · découpage plan par plan · prompts image et animation · fiches personnages · voix · musique · montage</div>
@@ -74,7 +74,7 @@ ul.dots{padding-left:18px;margin:4px 0}ul.dots li{margin:0 0 4px}
 <h2>Les outils</h2>
 <table class="ov"><tr><th>Étape</th><th>Outils courants</th><th>Ce qui compte</th></tr>
 <tr><td>Images</td><td>Nano Banana, Midjourney, Flux</td><td>Pouvoir joindre une image de référence pour garder le même visage.</td></tr>
-<tr><td>Animation</td><td>Kling, Hailuo (MiniMax), Runway, Veo, Seedance</td><td>Le mode « image vers vidéo ».</td></tr>
+<tr><td>Animation</td><td>Google Flow (Veo), Kling, Hailuo (MiniMax), Runway, Seedance</td><td>Le mode « image vers vidéo ».</td></tr>
 <tr><td>Voix</td><td>ElevenLabs (Voice Design)</td><td>Créer des voix <b>originales</b> à partir d'une description.</td></tr>
 <tr><td>Musique</td><td>Suno, ou un son tendance dans TikTok</td><td>Un morceau instrumental original.</td></tr>
 <tr><td>Montage</td><td>Moi, ou CapCut</td><td>Les minutages et cartons de ce kit.</td></tr></table>
@@ -97,6 +97,97 @@ ul.dots{padding-left:18px;margin:4px 0}ul.dots li{margin:0 0 4px}
 <li>Pas de clonage de voix d'acteurs ou de doubleurs : uniquement des voix créées de zéro.</li>
 <li>Les prompts sont en anglais parce que les outils le comprennent mieux. Les répliques restent en français.</li>
 <li>Les répliques marquées <span class="prop ok">VALIDÉ</span> ont été écrites pour le teaser de Doomsday et acceptées. Toutes les autres viennent des scénarios.</li></ul></section>
+<section class="pb"><h1>Faire le teaser avec Google Flow</h1>
+<p class="lead">Avec l'abonnement Google AI Pro, tu as tout ce qu'il faut : <b>Nano Banana</b> dans Gemini pour les images, et <b>Flow</b> (le modèle vidéo Veo) pour les animer. Un teaser complet tient dans les crédits d'un mois.</p>
+<h2>Ce que donne l'abonnement</h2>
+<table class="ov"><tr><th>Modèle dans Flow</th><th>Crédits par vidéo</th><th>Vidéos possibles par mois</th><th>Pour quoi</th></tr>
+<tr><td><b>Veo 3.1 Lite</b></td><td>10</td><td>environ 100</td><td>Les plans simples et les essais.</td></tr>
+<tr><td><b>Veo 3.1 Fast</b></td><td>20</td><td>environ 50</td><td>Les plans clés : visages, Doom, les grandes actions.</td></tr>
+<tr><td><b>Veo 3.1 Quality</b></td><td>100</td><td>environ 10</td><td>À garder pour refaire un seul plan qui compte beaucoup.</td></tr></table>
+<p>1 000 crédits par mois avec Google AI Pro. Ils ne se reportent pas au mois suivant. Les prix et la liste des modèles changent : vérifie dans Flow ce qui est proposé avant de commencer.</p>
+<h2>Les étapes</h2>
+<ol class="steps">
+<li><b>Les fiches personnages, dans Gemini.</b> Demande à Nano Banana chaque fiche de la page « Fiches personnages ». Garde la meilleure image de chacun : elle sert de référence pour tous ses plans.</li>
+<li><b>L'image de départ de chaque plan, dans Gemini.</b> Colle le prompt IMAGE du plan, puis le bloc STYLE du film, et joins la fiche du ou des personnages. Demande le format paysage 16:9.</li>
+<li><b>L'animation, dans Flow.</b> Crée un projet, choisis « Frames to Video » (vidéo à partir d'une image), mets l'image de départ et colle le prompt ANIMATION. Format 16:9. Si le modèle ne propose pas de partir d'une image, colle le prompt IMAGE puis le prompt ANIMATION.</li>
+<li><b>Ajoute toujours à la fin du prompt :</b> <code class="in">no dialogue, no speech, no music, no text, no subtitles</code>. Veo fabrique son propre son et peut faire parler les personnages : les voix viennent d'ElevenLabs et je fais le son au montage.</li>
+<li><b>Choisis la meilleure prise,</b> télécharge-la et nomme-la avec son numéro : <code class="in">D01.mp4</code>. Envoie-la-moi : le montage la met à sa place tout de suite.</li></ol>
+<p class="note">Les vidéos de Veo durent 8 s alors que nos plans en font 2 à 8. Ce n'est pas un problème : le montage garde le début. Pour un plan court, mets l'action importante dans les premières secondes, par exemple en ajoutant <code class="in">the action happens immediately</code> au prompt.</p>
+<h2>Les pièges</h2>
+<ul class="dots">
+<li><b>Les noms Marvel.</b> Flow peut refuser « Doom », « Thor » ou « Avengers ». Les prompts du kit décrivent les personnages sans les nommer : garde-les comme ils sont.</li>
+<li><b>Les visages.</b> Ne joins jamais la photo d'un acteur. Les visages viennent des fiches personnages, inventées.</li>
+<li><b>Le même personnage d'un plan à l'autre.</b> Repars toujours de la même fiche. Si un visage dérive, refais l'image de départ dans Gemini plutôt que la vidéo : une image coûte bien moins cher qu'une vidéo.</li>
+<li><b>Les plans à plusieurs personnages</b> (D11, D26, D30). Joins les fiches de chacun dans Gemini pour l'image de départ, puis anime-la normalement.</li>
+<li><b>Une prise ratée.</b> Change une seule chose dans le prompt à la fois : le mouvement, la lumière ou le cadrage.</li></ul></section>
+<section class="pb"><h1>Le budget Flow · Doomsday</h1><p class="lead">30 plans à générer. Les 10 plans clés en Veo Fast avec 2 essais, les autres en Veo Lite avec 3 essais. Total : <b>1000 crédits</b>, soit un mois d'abonnement.</p>
+<table class="ov"><tr><th>Plan</th><th>Ce qu'on voit</th><th>Modèle</th><th>Essais</th><th>Crédits</th></tr>
+<tr><td><b>D01</b></td><td>La Terre vue de l&#x27;orbite, dans le silence</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D02</b></td><td>Le visage de Reed sort du noir, éclairé d&#x27;un seul côté</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D03</b></td><td>Au-dessus d&#x27;un océan, deux ciels se touchent : l&#x27;atmosphère d&#x27;une autre Terre frôle la…</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D04</b></td><td>Shuri regarde deux Terres se toucher dans un hologramme</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D05</b></td><td>Loin dans l&#x27;espace, deux planètes se touchent</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D06</b></td><td>New York au crépuscule</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D07</b></td><td>Une cuisine des années 50, la nuit</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D08</b></td><td>Sam rattrape le bouclier d&#x27;une main sur un toit au coucher du soleil</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D09</b></td><td>Thor, minuscule, face à un arbre colossal dont les branches portent des mondes</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D10</b></td><td>Peter dans une rue en ruines, des gens derrière lui</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D11</b></td><td>Charles en haut des marches, Erik à côté de lui</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D12</b></td><td>Le Radeau dans un hangar</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D13</b></td><td>Noir presque complet</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D14</b></td><td>Vingt ans plus tôt</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D15</b></td><td>Un gantelet de fer se referme sur une lumière impossible</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D16</b></td><td>Steve, dans une salle de crise</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D17</b></td><td>Johnny, le corps qui s&#x27;allume, une tablette pleine de chiffres</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D18</b></td><td>Un mur de lumière blanche avance à travers les étoiles et les efface une par une</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D19</b></td><td>Des statues grises colossales, sans visage, au bord du vide blanc</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D20</b></td><td>Manhattan la nuit : des milliers de gens marchent vers des portails en forme d&#x27;étoile…</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D21</b></td><td>Sous la pluie, une forme verte énorme derrière un château d&#x27;eau qui s&#x27;effondre</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D22</b></td><td>Au-dessus de la ville, le ciel devient noir</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D23</b></td><td>Des doigts de bois et d&#x27;écorce se referment sur le manche d&#x27;une hache</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D24</b></td><td>Thor sur le toit d&#x27;une tour, de dos, lève la hache</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D25</b></td><td>Doom au bord d&#x27;un toit, les bras levés</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D26</b></td><td>Le plan où tout le monde charge</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D27</b></td><td>Steve sous la pluie, le visage levé vers quelqu&#x27;un qu&#x27;on ne voit pas</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D28</b></td><td>La foudre frappe le masque de Doom</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>D29</b></td><td>Le petit vaisseau monte seul dans un ciel qui devient entièrement blanc</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>D30</b></td><td>Reed et Doom face à face dans une pièce sombre</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td></td><td><b>Total</b></td><td></td><td></td><td><b>1000</b></td></tr></table>
+<p class="note">Ce budget prend tout le mois, sans marge. Commence par les plans clés : ce sont eux qui font le teaser. Si un plan simple réussit du premier coup, ne fais pas les autres essais : les crédits gardés serviront à refaire un plan clé. Si Veo Fast n'est plus proposé, fais les plans clés en Lite avec 4 essais.</p></section>
+<section class="pb"><h1>Le budget Flow · Secret Wars</h1><p class="lead">30 plans à générer. Les 10 plans clés en Veo Fast avec 2 essais, les autres en Veo Lite avec 3 essais. Total : <b>1000 crédits</b>, soit un mois d'abonnement (le mois suivant celui de Doomsday).</p>
+<table class="ov"><tr><th>Plan</th><th>Ce qu'on voit</th><th>Modèle</th><th>Essais</th><th>Crédits</th></tr>
+<tr><td><b>S02</b></td><td>Le monde, fait de morceaux recousus : une forêt, un désert, une rue au bord d&#x27;un océan</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S03</b></td><td>Doom tire des deux mains sur un vieux marteau planté dans un bloc de béton</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S04</b></td><td>Doom lève les mains</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S05</b></td><td>Une place de village</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S06</b></td><td>Sur les remparts, la pierre se fend</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S07</b></td><td>Un jardin parfait, avec une balançoire</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S08</b></td><td>Reed pousse la balançoire</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S09</b></td><td>Le Radeau couché entre des tombeaux sculptés de panthères</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S10</b></td><td>Parmi les tombeaux, Reed se retourne</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S11</b></td><td>Reed monte seul les marches du palais vers d&#x27;immenses portes de bronze</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S12</b></td><td>Doom et Reed de chaque côté d&#x27;une longue table, devant un grand tableau couvert…</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S13</b></td><td>Wanda, à genoux, serre deux petits garçons contre elle</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S14</b></td><td>Billy devant les portes du palais, la nuit</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S15</b></td><td>Strange au milieu de dizaines d&#x27;avenirs lumineux</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S16</b></td><td>Une salle immense dans le noir</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S17</b></td><td>Un gantelet de fer</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S18</b></td><td>Entre les tombeaux, un jeune arbre en fleurs</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S19</b></td><td>Au-dessus d&#x27;une ville, des centaines de silhouettes sur des planeurs plongent et…</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S20</b></td><td>Sur un pont, les gens ne courent pas</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S21</b></td><td>Johnny en flammes fonce vers un mur de ténèbres</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S22</b></td><td>Un désert de verre sous une lumière blanche</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S23</b></td><td>Bob, seul au bout d&#x27;une allée de tombeaux</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S24</b></td><td>Shuri, collée à un cercle de runes qui brûlent, un petit appareil dans les mains</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S25</b></td><td>Ben, bras écartés, debout devant l&#x27;arbre en feu</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S26</b></td><td>Doom lève les deux gantelets</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S27</b></td><td>Sur une colline à l&#x27;aube, la silhouette encapuchonnée, de dos, plante une lance dans…</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td><b>S28</b></td><td>Sur la pente de la colline, de bas en haut, les morts apparaissent</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S29</b></td><td>Le plan où tout le monde charge : les héros et l&#x27;armée des morts dévalent la colline…</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S30</b></td><td>Le masque de fer tombe dans l&#x27;herbe</td><td><b>Fast</b></td><td>2</td><td>40</td></tr>
+<tr><td><b>S31</b></td><td>Sur la colline, Doom de dos</td><td>Lite</td><td>3</td><td>30</td></tr>
+<tr><td></td><td><b>Total</b></td><td></td><td></td><td><b>1000</b></td></tr></table>
+<p class="note">Ce budget prend tout le mois, sans marge. Commence par les plans clés : ce sont eux qui font le teaser. Si un plan simple réussit du premier coup, ne fais pas les autres essais : les crédits gardés serviront à refaire un plan clé. Si Veo Fast n'est plus proposé, fais les plans clés en Lite avec 4 essais.</p></section>
 <section class="pb"><h1>Ce qu'on apprend du teaser d'Infinity War</h1>
 <p class="lead">J'ai mesuré la vidéo que tu m'as envoyée : les coupes, le volume du son seconde par seconde et chaque réplique. Voici ce qui la rend efficace, et où on le reprend dans nos deux teasers.</p>
 <h2>Les chiffres</h2>
