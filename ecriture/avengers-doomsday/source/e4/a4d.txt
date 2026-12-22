@@ -211,9 +211,10 @@ Thor le fixe de son seul œil.
 Sam recule d'un pas. Strange ferme les yeux.
 @Doom: Non.
 Il ramasse la moitié du masque. Il la regarde, elle, pas eux.
-@Doom: Mon visage, je l'ai laissé dans un laboratoire, à vingt ans. Celui-là, je l'ai pris chez vous. Le seul homme du multivers qui ait claqué des doigts contre la fin de tout.
-@Steve: Il en est mort.
-@Doom: Je voulais son visage. Pas sa fin.
+@Doom: Mon visage, je l'ai laissé dans un laboratoire, à vingt ans. Le sien, je l'ai trouvé chez vous, dans les ruines où il a claqué des doigts. Son armure y était encore. Elle attendait quelqu'un à protéger.
+@Doom: Je l'ai posée sur mes brûlures. Elle ne connaissait qu'un visage.
+@Steve: Enlève-le.
+@Doom: Elle ne lâche pas. (un temps) Je voulais sa force. Pas sa fin.
 Il remet le métal en place. Il se referme mal. Une fissure reste, du front au menton.
 Il se redresse.
 @Doom: Je savais que tu garderais celui-là.
